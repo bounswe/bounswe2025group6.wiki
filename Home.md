@@ -1,0 +1,66 @@
+# 🌟 Welcome to Our Project Wiki! 🌟
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/73e64ba0-7ba6-4f3f-9f2e-d5411404aa19" alt="Cmpe 352 Cat" width="500" />
+</p>
+
+Welcome to the home of our project wiki! This page serves as a central hub where you can find essential information, resources, and introductions to the fantastic team members working together. Let's embark on this exciting journey of collaboration and growth! 🚀
+
+---
+
+## 📚 Table of Contents
+- [Meet the Team](#-meet-the-team)
+- [Key Resources](#-key-resources)
+- [Important Dates](#-important-dates)
+- [Get Involved!](#-get-involved)
+- [Thank You!](#-thank-you)
+
+---
+
+## 👥 Meet the Team
+
+We are a passionate and diverse group of individuals with unique skills and backgrounds, all working towards a common goal. Click on each team member's name to view their personal introduction page, where you can learn more about their experiences and roles in the project. (Pages are not created yet)
+
+- [@ahmeterthacioglu](link_to_ahmeterthacioglu_page)  
+- [@ahmetselcukersoy](link_to_ahmetselcukersoy_page)  
+- [@aligokcek1](link_to_aligokcek1_page)  
+- [@bahadirdemirel](link_to_bahadirdemirel_page)  
+- [@celilozknn](link_to_celilozknn_page)  
+- [@ekincimuhammed](link_to_ekincimuhammed_page)  
+- [@OzgurSavascioglu](link_to_OzgurSavascioglu_page)  
+- [@seyitm](link_to_seyitm_page)
+
+>  🌊 **"Individually, we are one drop. Together, we are an ocean."** 🌊  
+> _— Ryunosuke Satoro_
+
+---
+
+## 📝 Key Resources
+
+Below are links to important resources to keep everyone informed and aligned:
+
+- [Meeting Notes](link_to_meeting_notes) - A collection of all our team meeting notes, where we discuss progress, roadblocks, and future tasks.  
+- [Lecture Notes](link_to_lecture_notes) - Materials and notes from the lectures relevant to our project.  
+- [Team Member Introductions](link_to_team_introductions) - Each team member’s individual introduction page, where they share their background, interests, and vision for the project.  
+
+---
+
+## 📅 Important Dates
+
+Stay up-to-date with key milestones and deadlines for our project:
+
+- **Project Kick-off:** 12 Feb 2025
+- **First Milestone Review:** *??-??-????* **(TBA)**
+- **Final Submission Deadline:** *??-??-????* **(TBA)**
+
+---
+
+## 💬 Get Involved!
+
+We encourage collaboration and open feedback. If you have suggestions or want to contribute, feel free to reach out or add your thoughts to the respective pages!
+
+---
+
+## 🎉 Thank You!
+
+Thank you for being a part of this journey. Together, we will achieve great things! 🚀
