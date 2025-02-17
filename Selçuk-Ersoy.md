@@ -1,5 +1,3 @@
-# Selçuk Ersoy
-
 <img src="https://github.com/user-attachments/assets/ead80361-a6ae-4a80-a2ac-299d6b628ab3" alt="pp" width="300" />
 
 ## 👋 Introduction
