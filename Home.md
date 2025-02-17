@@ -12,6 +12,7 @@ Welcome to the home of our project wiki! This page serves as a central hub where
 - [Meet the Team](#-meet-the-team)
 - [Key Resources](#-key-resources)
 - [Important Dates](#-important-dates)
+- [Communication Plan](#-communication-plan)
 - [Get Involved!](#-get-involved)
 - [Thank You!](#-thank-you)
 
@@ -52,6 +53,17 @@ Stay up-to-date with key milestones and deadlines for our project:
 - **Project Kick-off:** 12 Feb 2025
 - **First Milestone Review:** *??-??-????* **(TBA)**
 - **Final Submission Deadline:** *??-??-????* **(TBA)**
+
+---
+
+## 📢 Communication Plan
+
+| Platform  | Purpose(s) | Time | Participants |
+|-----------|-----------|------|-------------|
+| **Face to face**  | (PS hour) | Wednesday 15:00 - 16:00 | Team members |
+| **Face to face**  | (Lecture hour) | Thursday 13:00 - 15:00 | Team members |
+| **Whatsapp**  | Casual communication platform | Anytime needed | Team members |
+| **GitHub**  | Organizing project development | Anytime needed | Team members |
 
 ---
 
