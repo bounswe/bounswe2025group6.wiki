@@ -1,6 +1,6 @@
 # Name Surname
 
-![Your Image](path/to/your/image.jpg)
+![Add Your Image (optional)](https://picsum.photos/id/1/200/300)
 
 ## 👋 Introduction
 Provide a brief summary of your background, experience, and interests.
