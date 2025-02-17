@@ -30,8 +30,9 @@ Outside of coding, I enjoy:
 ### 📅 Week 1
 | Task               | Type of Work   | Duration  | Related Issue |
 |--------------------|----------------|-----------|---------------|
-| Add labels         | Documentation  | 30 min    | #2            |
-| Create Issue Template | Documentation | 1 hour    | #3            |
-| Create Wiki Home   | Documentation  | 30 min    | #4            |
-| Create Wiki Home   | Documentation  | 30 min    | #4            |
-
+| Add labels         | Documentation  | 30 min    | [#2](https://github.com/bounswe/bounswe2025group6/issues/2) |
+| Create Issue Template | Documentation | 1 hour    | [#3](https://github.com/bounswe/bounswe2025group6/issues/3) |
+| Create Wiki Home   | Documentation  | 30 min    | [#4](https://github.com/bounswe/bounswe2025group6/issues/4) |
+| Lecture Notes Template | Documentation | 30 min    | [#6](https://github.com/bounswe/bounswe2025group6/issues/6) |
+| Lecture Notes Week 1 | Documentation | 1 hour    | [#7](https://github.com/bounswe/bounswe2025group6/issues/7) |
+| Introduce yourself | Documentation  | 30 min    | [#15](https://github.com/bounswe/bounswe2025group6/issues/15) |
