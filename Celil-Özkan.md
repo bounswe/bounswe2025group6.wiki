@@ -36,3 +36,5 @@ Outside of coding, I enjoy:
 | Lecture Notes Template | Documentation | 30 min    | [#6](https://github.com/bounswe/bounswe2025group6/issues/6) |
 | Lecture Notes Week 1 | Documentation | 1 hour    | [#7](https://github.com/bounswe/bounswe2025group6/issues/7) |
 | Introduce yourself | Documentation  | 30 min    | [#15](https://github.com/bounswe/bounswe2025group6/issues/15) |
+| Small link fix | Dev  | 5 min    | [#22](https://github.com/bounswe/bounswe2025group6/pull/22) |
+| Commenting, reviewing and helping many issues | Documentation  | 1.5 hours    | There were many issues |
