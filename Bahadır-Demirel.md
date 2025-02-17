@@ -21,7 +21,7 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
 ### 📅 Week 1
 | Task | Type of work | Duration | Related issue |
 |------|------|------------|----------------|
-| TASK7:Creating Resources Sidebar | Documentation| 25 min | #1 |
+| TASK7:Creating Resources Sidebar | Documentation| 25 min | #20 |
 | TASK8:Introduction in the Wiki ("Introduce Yourself")  | Documentation | 10 min | #14 |
 | TASK2:Meeting Notes | Review| 5 min | #1 |
 
