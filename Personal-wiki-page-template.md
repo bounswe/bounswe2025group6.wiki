@@ -1,5 +1,7 @@
 # Name Surname
 
+![Your Image](path/to/your/image.jpg)
+
 ## Introduction
 Provide a brief summary of your background, experience, and interests.
 
