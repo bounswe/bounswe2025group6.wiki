@@ -17,7 +17,7 @@ Hi, I'm Selçuk Ersoy. I'm currently a 3rd-year Computer Engineering student, an
 - Cryptography
 - Artificial Intelligence
 
-##  Contact Information
+## 📞 Contact Information
 - [GitHub](https://github.com/ahmetselcukersoy)
 - [Email](mailto:ahmetselcukersoyy@gmail.com)
 
