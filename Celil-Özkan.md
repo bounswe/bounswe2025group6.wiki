@@ -20,21 +20,78 @@ Outside of coding, I enjoy:
 - Playing chess and strategy games  
 - Traveling and experiencing different cultures  
 
-## ✉️ Contact Information
-- **Email:** celilozkan76@gmail.com  
-- **GitHub:** [celilozknn](https://github.com/celilozknn)  
-- **LinkedIn:** [Celil Özkan](https://www.linkedin.com/in/celil-%C3%B6zkan-598142219/)  
+## 📜 Experience
+- **Pisano**  
+  *Position:* Backend Developer (Ruby on Rails)  
+  *Duration:* 06/2024 - 08/2024  
+- **Madlen**  
+  *Position:* Backend - LLM  
+  *Technologies:* Python, Spring Boot, React  
+  *Duration:* 11/2025 - Present
 
 ## 📊 Weekly Progress
+<details>
+  <summary>📅 Week 1</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Add labels</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/2">#2</a></td>
+      </tr>
+      <tr>
+        <td>Create Issue Template</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/3">#3</a></td>
+      </tr>
+      <tr>
+        <td>Create Wiki Home</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/4">#4</a></td>
+      </tr>
+      <tr>
+        <td>Lecture Notes Template</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/6">#6</a></td>
+      </tr>
+      <tr>
+        <td>Lecture Notes Week 1</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/7">#7</a></td>
+      </tr>
+      <tr>
+        <td>Introduce yourself</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/15">#15</a></td>
+      </tr>
+      <tr>
+        <td>Small link fix</td>
+        <td>Dev</td>
+        <td>5 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/pull/22">#22</a></td>
+      </tr>
+      <tr>
+        <td>Commenting, reviewing and helping many issues</td>
+        <td>Documentation</td>
+        <td>1.5 hours</td>
+        <td>There were many issues</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
-### 📅 Week 1
-| Task               | Type of Work   | Duration  | Related Issue |
-|--------------------|----------------|-----------|---------------|
-| Add labels         | Documentation  | 30 min    | [#2](https://github.com/bounswe/bounswe2025group6/issues/2) |
-| Create Issue Template | Documentation | 1 hour    | [#3](https://github.com/bounswe/bounswe2025group6/issues/3) |
-| Create Wiki Home   | Documentation  | 30 min    | [#4](https://github.com/bounswe/bounswe2025group6/issues/4) |
-| Lecture Notes Template | Documentation | 30 min    | [#6](https://github.com/bounswe/bounswe2025group6/issues/6) |
-| Lecture Notes Week 1 | Documentation | 1 hour    | [#7](https://github.com/bounswe/bounswe2025group6/issues/7) |
-| Introduce yourself | Documentation  | 30 min    | [#15](https://github.com/bounswe/bounswe2025group6/issues/15) |
-| Small link fix | Dev  | 5 min    | [#22](https://github.com/bounswe/bounswe2025group6/pull/22) |
-| Commenting, reviewing and helping many issues | Documentation  | 1.5 hours    | There were many issues |
+
