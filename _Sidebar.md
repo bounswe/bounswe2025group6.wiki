@@ -15,6 +15,9 @@
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
   - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
 
+# 🛠️ Team Best Practices
+  - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices)
+
 # ✍️ Git Guide
   - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
 
