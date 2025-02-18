@@ -39,6 +39,12 @@
 - Always stay **engaged** in the communication channels, whether it's on WP, issues, or PRs.  
 - **Not responding to messages or comments** may slow down the team significantly. Keep the conversation flowing and support each other.
 
+## 🔟 **Tagging for Review or Follow-up**  
+- When your part of the task is complete and you are waiting for a review or need action from someone else, **tag the required people** in the issue or PR.  
+- Clearly mention what is done and what is pending, so others know exactly what to review or follow up on.  
+- If the task requires additional steps or is dependent on another issue, tag the relevant person and provide context for the next steps.
+- **Please include the link** to the relevant issue or PR for easy reference.
+
 ---
 
 ## 💡 Final Note  
