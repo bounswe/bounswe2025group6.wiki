@@ -42,7 +42,9 @@ Below are links to important resources to keep everyone informed and aligned:
 
 - [Meeting Notes](link_to_meeting_notes) - A collection of all our team meeting notes, where we discuss progress, roadblocks, and future tasks.  
 - [Lecture Notes](link_to_lecture_notes) - Materials and notes from the lectures relevant to our project.  
+- [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, branching strategies.
 - [Team Member Introductions](link_to_team_introductions) - Each team member’s individual introduction page, where they share their background, interests, and vision for the project.  
+
 
 ---
 
