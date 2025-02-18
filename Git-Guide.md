@@ -83,7 +83,12 @@ git config --list
 | `git add <file>`          | Stages a specific file for commit                          | `git add filename.txt`       |  
 | `git add .`               | Stages all changes in the working directory               | `git add .`                  |  
 | `git commit -m "message"` | Commits staged changes with a message                     | `git commit -m "Fix bug"`    |  
-| `git commit --amend`      | Modifies the last commit (changes message or adds files)  | `git commit --amend`         |  
+| `git commit --amend`      | Modifies the last commit (changes message or adds files)  | `git commit --amend`         |
+| `git clone <repo_url>`      | Clones a repository to your local machine   | `git clone https://github.com/user/repo.git`         |
+| `git branch`      | Lists all branches in the repository   | `git branch`         |      
+| `git checkout <branch>`      | Switches to a different branch   | `git checkout feature-branch`         |      
+| `git merge <branch>`      | Merges a specified branch into the current branch   | `git merge develop`         | 
+| `git rebase <branch>`      | Applies commits from one branch onto another   | `git rebase main`         | 
 
 ---
 
