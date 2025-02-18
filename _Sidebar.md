@@ -2,13 +2,13 @@
 <details>
   <summary>🔹 Click to Expand</summary>
 
-  - [Ahmet Hacıoğlu](ahmeterthacioglu)
-  - [Ahmet Selçuk Ersoy](ahmetselcukersoy)
-  - [Ali Gökçek](aligokcek1)
-  - [Bahadır Demirel](bahadirdemirel)
-  - [Celil Özkan](celilozknn)
-  - [Muhammed Ekinci](ekincimuhammed)
-  - [Özgür Savaşçıoğlu](OzgurSavascioglu)
-  - [Seyit Mustafa Demir](seyitm)
+  - [Ahmet Hacıoğlu](Ahmet-Hacıoğlu)
+  - [Ahmet Selçuk Ersoy](Ahmet-Selçuk-Ersoy)
+  - [Ali Gökçek](Ali-Gökçek)
+  - [Bahadır Demirel](Bahadır-Demirel)
+  - [Celil Özkan](Celil-Özkan)
+  - [Muhammed Ekinci](Muhammed-Ekinci)
+  - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
+  - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
 
 </details>
