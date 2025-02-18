@@ -1,4 +1,4 @@
-# Name Surname
+# Özgür Savaşcıoğlu
 
 ## 👋 Introduction
 I am an Information Management Associate at the United Nations High Commissioner for Refugees (UNHCR) with a background in computer engineering, political science, and journalism.
