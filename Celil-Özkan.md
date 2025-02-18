@@ -29,6 +29,11 @@ Outside of coding, I enjoy:
   *Technologies:* Python, Spring Boot, React  
   *Duration:* 11/2025 - Present
 
+## ✉️ Contact Information
+- **Email:** celilozkan76@gmail.com  
+- **GitHub:** [celilozknn](https://github.com/celilozknn)  
+- **LinkedIn:** [Celil Özkan](https://www.linkedin.com/in/celil-%C3%B6zkan-598142219/) 
+
 ## 📊 Weekly Progress
 <details>
   <summary>📅 Week 1</summary>
