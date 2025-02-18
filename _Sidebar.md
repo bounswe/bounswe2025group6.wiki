@@ -9,3 +9,187 @@
   - [Muhammed Ekinci](Muhammed-Ekinci)
   - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
   - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
+
+---
+# 🚀 Git Guide & Best Practices
+
+## 📌 Introduction  
+
+---
+## 📜 Git History 
+
+
+---
+## 🎉 Git Fun Facts
+
+---
+
+# 🛠 1️⃣ Setting Up Git  
+
+## 🔹 Install Git  
+Check if Git is installed:  
+```bash
+git --version
+```
+If Git is not installed, download it:  
+- **Windows**: [Git for Windows](https://git-scm.com/download/win)  
+- **Mac**: Install via Homebrew  
+  ```bash
+  brew install git
+  ```
+- **Linux**: Install via package manager  
+  ```bash
+  sudo apt install git  # Debian-based
+  sudo yum install git  # Red Hat-based
+  ```
+
+## 🔹 Configure Git for the First Time  
+Set up your **username** and **email** (important for commits):  
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+```
+Verify configuration:  
+```bash
+git config --list
+```
+
+---
+
+# 📄 2️⃣ Essential Git Commands  
+
+| Command             | Description                                              | Example                  |
+|---------------------|----------------------------------------------------------|--------------------------|
+| `git log --oneline` | Displays a compact commit history                        | `git log --oneline`      |
+| `git stash`        | Temporarily saves uncommitted changes                     | `git stash`              |
+| `git stash show`   | Shows the changes stored in the most recent stash         | `git stash show`         |
+| `git stash pop`    | Restores the most recent stashed changes and removes them from the stash | `git stash pop` |
+| `gcm`             | Shortcut for `git checkout main` (or `git checkout master`, depending on the repo) | `gcm` |
+| `gl`              | Shortcut for `git pull` (alias)                            | `gl`                     |
+| `gp`              | Shortcut for `git push` (alias)                            | `gp`                     |
+| `git checkout -`   | Checkout the previous commit or branch                    | `git checkout -`         |
+
+---
+
+# 🌿 3️⃣ Working with Branches  
+
+## 🔹 Creating a New Branch  
+```bash
+git branch feature-branch
+```
+Switch to the new branch:  
+```bash
+git checkout feature-branch
+```
+Shortcut (create + switch in one command):  
+```bash
+git checkout -b feature-branch
+```
+
+## 🔹 Deleting a Branch  
+After merging, remove the branch:  
+```bash
+git branch -d feature-branch
+```
+
+---
+
+# 🔄 4️⃣ Merging & Rebasing  
+
+## 🔹 Merging a Branch  
+```bash
+git checkout main
+git merge feature-branch
+```
+
+## 🔹 Handling Merge Conflicts  
+1. Git marks conflicts in the affected files.  
+2. **Manually resolve the conflicts** in the code.  
+3. Add the resolved files:  
+   ```bash
+   git add filename
+   ```
+4. Complete the merge:  
+   ```bash
+   git commit -m "Resolved merge conflicts"
+   ```
+
+## 🔹 Rebasing a Branch  
+To **move** feature branch commits on top of `main`:  
+```bash
+git checkout feature-branch
+git rebase main
+```
+If conflicts occur, resolve them, then continue:  
+```bash
+git rebase --continue
+```
+
+---
+
+# ⚠ 5️⃣ Undoing Changes  
+
+## 🔹 Undo the Last Commit (Keep Changes)  
+If you made a commit but want to undo it while keeping the changes in your working directory (i.e., your files aren't lost), use the following command:  
+```bash
+git reset --soft HEAD~1
+```
+- HEAD~1: Refers to the previous commit (one commit before the current one).
+- This command uncommits the last commit, but keeps the changes staged for commit. It's like you didn't commit yet, but your changes are ready to be committed again.
+
+## 🔹 Undo Last Commit (Discard Changes)  
+If you want to completely remove the last commit and discard any changes you made, use this command:
+```bash
+git reset --hard HEAD~1
+```
+- --hard: This option will reset both your staging area and working directory, discarding all changes in the last commit.
+- Be cautious with this command, as any changes made in the last commit will be lost completely.
+
+## 🔹 Revert a Specific Commit
+If you want to undo a specific commit (not necessarily the last one), and create a new commit that undoes it, use:  
+```bash
+git revert commit-hash
+```
+- commit-hash: The hash of the commit you want to revert. (i.e f80e1af)
+- This command doesn't remove the commit from the history but creates a new commit that reverses the changes made in the specified commit.
+- It’s useful when you need to "undo" a commit in a way that’s visible in the commit history, preserving the integrity of your version control.
+
+---
+
+# ⚡ 6️⃣ Git Best Practices  
+
+✔ **Write Meaningful Commit Messages**  
+Example:  
+✅ `"Fixed login issue in user authentication"`  
+❌ `"Update file"`
+
+✔ **Pull Before You Push**  
+Always pull the latest changes before pushing new commits:  
+```bash
+git pull origin main
+```
+
+✔ **Use Branches for Features & Fixes**  
+Always work on a separate feature branch:  
+```bash
+git checkout -b feature-new-ui
+```
+
+✔ **Write Good Pull Requests**  
+- Clearly explain what the changes do.  
+- Attach screenshots if needed.  
+- Assign reviewers before merging.
+
+---
+
+# 🔍 7️⃣ Additional Resources  
+
+📖 **Official Git Documentation**: [https://git-scm.com/doc](https://git-scm.com/doc)  
+📖 **GitHub Documentation**: [https://docs.github.com/en](https://docs.github.com/en)  
+📖 **Git Cheatsheet (PDF)**: [https://education.github.com/git-cheat-sheet-education.pdf](https://education.github.com/git-cheat-sheet-education.pdf)  
+
+---
+
+# 🎯 Next Steps  
+1️⃣ Review this guide and apply these Git practices.  
+2️⃣ Each team member should add **at least one additional Git topic or tip**.  
