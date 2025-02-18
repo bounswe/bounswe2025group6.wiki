@@ -45,7 +45,16 @@ git config --list
 
 # 📄 2️⃣ Essential Git Commands  
 
-| Command | Description | Example |
+| Command             | Description                                              | Example                  |
+|---------------------|----------------------------------------------------------|--------------------------|
+| `git log --oneline` | Displays a compact commit history                        | `git log --oneline`      |
+| `git stash`        | Temporarily saves uncommitted changes                     | `git stash`              |
+| `git stash show`   | Shows the changes stored in the most recent stash         | `git stash show`         |
+| `git stash pop`    | Restores the most recent stashed changes and removes them from the stash | `git stash pop` |
+| `gcm`             | Shortcut for `git checkout main` (or `git checkout master`, depending on the repo) | `gcm` |
+| `gl`              | Shortcut for `git pull` (alias)                            | `gl`                     |
+| `gp`              | Shortcut for `git push` (alias)                            | `gp`                     |
+| `git checkout -`   | Checkout the previous commit or branch                    | `git checkout -`         |
 
 ---
 
@@ -108,19 +117,29 @@ git rebase --continue
 # ⚠ 5️⃣ Undoing Changes  
 
 ## 🔹 Undo the Last Commit (Keep Changes)  
+If you made a commit but want to undo it while keeping the changes in your working directory (i.e., your files aren't lost), use the following command:  
 ```bash
 git reset --soft HEAD~1
 ```
+- HEAD~1: Refers to the previous commit (one commit before the current one).
+- This command uncommits the last commit, but keeps the changes staged for commit. It's like you didn't commit yet, but your changes are ready to be committed again.
 
 ## 🔹 Undo Last Commit (Discard Changes)  
+If you want to completely remove the last commit and discard any changes you made, use this command:
 ```bash
 git reset --hard HEAD~1
 ```
+- --hard: This option will reset both your staging area and working directory, discarding all changes in the last commit.
+- Be cautious with this command, as any changes made in the last commit will be lost completely.
 
-## 🔹 Revert a Specific Commit  
+## 🔹 Revert a Specific Commit
+If you want to undo a specific commit (not necessarily the last one), and create a new commit that undoes it, use:  
 ```bash
 git revert commit-hash
 ```
+- commit-hash: The hash of the commit you want to revert. (i.e f80e1af)
+- This command doesn't remove the commit from the history but creates a new commit that reverses the changes made in the specified commit.
+- It’s useful when you need to "undo" a commit in a way that’s visible in the commit history, preserving the integrity of your version control.
 
 ---
 
