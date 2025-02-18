@@ -4,6 +4,6 @@
 - [@aligokcek1](aligokcek1)
 - [@bahadirdemirel](bahadirdemirel)
 - [@celilozknn](celilozknn)
-- [@ekincimuhammed](ekincimuhammed)
+- [Muhammed Ekinci](ekincimuhammed)
 - [@OzgurSavascioglu](OzgurSavascioglu)
 - [@seyitm](seyitm)
