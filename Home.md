@@ -23,7 +23,7 @@ Welcome to the home of our project wiki! This page serves as a central hub where
 We are a passionate and diverse group of individuals with unique skills and backgrounds, all working towards a common goal. Click on each team member's name to view their personal introduction page, where you can learn more about their experiences and roles in the project. (Pages are not created yet)
 
 - [Ahmet Hacıoglu](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hacıoğlu)  
-- [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Selçuk-Ersoy)  
+- [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)  
 - [Ali Gökçek](https://github.com/bounswe/bounswe2025group6/wiki/Ali-Gökçek)  
 - [Bahadır Demirel](https://github.com/bounswe/bounswe2025group6/wiki/Bahadır-Demirel)  
 - [Celil Özkan](https://github.com/bounswe/bounswe2025group6/wiki/Celil-Özkan)  
@@ -40,11 +40,12 @@ We are a passionate and diverse group of individuals with unique skills and back
 
 Below are links to important resources to keep everyone informed and aligned:
 
-- [Meeting Notes](link_to_meeting_notes) - A collection of all our team meeting notes, where we discuss progress, roadblocks, and future tasks.  
-- [Lecture Notes](link_to_lecture_notes) - Materials and notes from the lectures relevant to our project.  
-- [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, branching strategies.
-- [Team Member Introductions](link_to_team_introductions) - Each team member’s individual introduction page, where they share their background, interests, and vision for the project.  
-
+- [Meeting Notes](link_to_meeting_notes) - A collection of all our team meeting notes, where we discuss progress, challenges, and upcoming tasks. (Link not available yet)
+- **Lecture Notes**: Materials and notes from the lectures relevant to our project:
+  - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
+- [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices) - Team best practices.
+- [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, and branching strategies.
+- [Resources](https://github.com/bounswe/bounswe2025group6/wiki/Resources) - Resources we used during development processes.
 
 ---
 
