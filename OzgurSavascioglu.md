@@ -1,7 +1,5 @@
 # Name Surname
 
-![Add Your Image (optional)](https://picsum.photos/id/1/200/300)
-
 ## 👋 Introduction
 I am an Information Management Associate at the United Nations High Commissioner for Refugees (UNHCR) with a background in computer engineering, political science, and journalism.
 
@@ -17,7 +15,7 @@ Before starting work at UNHCR, I worked as a journalist for soL Newspaper and il
 - Science fiction and fantasy literature
 
 ## ✉️ Contact Information
-- **Email:** [savasciogluozgur@gmail.com] (savasciogluozgur@gmail.com)
+- **Email:** [savasciogluozgur@gmail.com]
 
 ## 📊 Weekly progress
 
