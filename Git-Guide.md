@@ -55,6 +55,13 @@ git config --list
 | `gl`              | Shortcut for `git pull` (alias)                            | `gl`                     |
 | `gp`              | Shortcut for `git push` (alias)                            | `gp`                     |
 | `git checkout -`   | Checkout the previous commit or branch                    | `git checkout -`         |
+| `git status`              | Shows the status of changes in the working directory       | `git status`                 |  
+| `git diff`                | Displays differences between the working directory and the last commit | `git diff`         |  
+| `git diff --staged`       | Shows differences between staged files and the last commit | `git diff --staged`         |  
+| `git add <file>`          | Stages a specific file for commit                          | `git add filename.txt`       |  
+| `git add .`               | Stages all changes in the working directory               | `git add .`                  |  
+| `git commit -m "message"` | Commits staged changes with a message                     | `git commit -m "Fix bug"`    |  
+| `git commit --amend`      | Modifies the last commit (changes message or adds files)  | `git commit --amend`         |  
 
 ---
 
