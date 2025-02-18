@@ -2,7 +2,7 @@
 
 
   - [Ahmet Hacıoğlu](Ahmet-Hacıoğlu)
-  - [Ahmet Selçuk Ersoy](Selçuk-Ersoy)
+  - [Ahmet Selçuk Ersoy](Ahmet-Selçuk-Ersoy)
   - [Ali Gökçek](Ali-Gökçek)
   - [Bahadır Demirel](Bahadır-Demirel)
   - [Celil Özkan](Celil-Özkan)
