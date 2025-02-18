@@ -1,7 +1,7 @@
 # Ahmet Ertuğrul Hacıoğlu
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/your-profile-photo" alt="Profile Photo" width="300">
+  <img src="https://avatars.githubusercontent.com/u/128293263?s=400&u=8a35cf1729c39b7941fe9cb27f4abd3f4a86b3d9&v=4" alt="Profile Photo" width="300">
 </p>
 
 ## 👋 Introduction
