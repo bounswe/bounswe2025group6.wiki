@@ -11,6 +11,8 @@
   - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
   - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
 
+# 📅 Meeting Notes
+  - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
 
 # 📚 Lecture Notes
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
@@ -24,4 +26,5 @@
 
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
+
 
