@@ -84,6 +84,12 @@ Outside of coding, I enjoy:
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/15">#15</a></td>
       </tr>
       <tr>
+        <td>Create best practices</td>
+        <td>Documentation</td>
+        <td>30 minutes </td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/pull/21">#21</a></td>
+      </tr>
+      <tr>
         <td>Small link fix</td>
         <td>Dev</td>
         <td>5 min</td>
@@ -92,7 +98,7 @@ Outside of coding, I enjoy:
       <tr>
         <td>Commenting, reviewing and helping many issues</td>
         <td>Documentation</td>
-        <td>1.5 hours</td>
+        <td>2 hours</td>
         <td>There were many issues</td>
       </tr>
     </tbody>
