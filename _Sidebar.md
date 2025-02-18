@@ -1,6 +1,5 @@
 ## 👥 Team Members
-<details>
-  <summary>🔹 Click to Expand</summary>
+
 
   - [Ahmet Hacıoğlu](Ahmet-Hacıoğlu)
   - [Ahmet Selçuk Ersoy](Ahmet-Selçuk-Ersoy)
@@ -10,5 +9,3 @@
   - [Muhammed Ekinci](Muhammed-Ekinci)
   - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
   - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
-
-</details>
