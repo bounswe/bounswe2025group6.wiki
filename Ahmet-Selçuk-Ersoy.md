@@ -28,10 +28,10 @@ Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
 
 ### 📅 Week 1
 
-| Task                                                                                           | Type of Work       | Duration | Related Issue | 
-|------------------------------------------------------------------------------------------------|--------------------|----------|---------------|
-| **TASK3:** Create & set up Scrum Board                                                         | Board Setup | 15 min   | #18            |
-| **TASK8:** Add your introduction in the Wiki ("Introduce Yourself")                            | Documentation      | 5 min    | #12            |
-| **TASK5:** Contribute to GitHub Commands Documentation                                         | Documentation      | 10 min   | #            |
-| **TASK7:** Review Resources Sidebar Template                                                   | Review             | 5 min    | #            |
+| Task                                                                                           | Type of Work       | Duration | Related Issue                                                                           |
+|------------------------------------------------------------------------------------------------|--------------------|----------|-----------------------------------------------------------------------------------------|
+| Create & set up Scrum Board                                                         | Board Setup        | 15 min   | [#18](https://github.com/bounswe/bounswe2025group6/issues/18)                             |
+| Add your introduction in the Wiki ("Introduce Yourself")                            | Documentation      | 5 min    | [#12](https://github.com/bounswe/bounswe2025group6/issues/12)                             |
+| Contribute to GitHub Commands Documentation                                         | Documentation      | 10 min   | [#27](https://github.com/bounswe/bounswe2025group6/issues/27)                             |
+| Review Resources Sidebar Template                                                   | Review             | 5 min    | [#20](https://github.com/bounswe/bounswe2025group6/issues/20)                             |
 
