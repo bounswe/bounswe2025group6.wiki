@@ -9,3 +9,15 @@
   - [Muhammed Ekinci](Muhammed-Ekinci)
   - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
   - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
+
+
+# 📚 Lecture Notes
+  - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
+  - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
+
+# ✍️ Git Guide
+  - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
+
+# 📁 Resources
+  - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
+
