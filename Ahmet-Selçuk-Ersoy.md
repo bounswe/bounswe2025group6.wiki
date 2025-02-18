@@ -1,7 +1,7 @@
 <img src="https://github.com/user-attachments/assets/ead80361-a6ae-4a80-a2ac-299d6b628ab3" alt="pp" width="300" />
 
 ## 👋 Introduction
-Hi, I'm Selçuk Ersoy. I'm currently a 3rd-year Computer Engineering student, and I love discovering new ways to learn and create. Every project I work on feels like an exciting journey into the unknown! 🚀
+Hi, I'm Selçuk. I'm currently a 3rd-year Computer Engineering student, and I love discovering new ways to learn and create. Every project I work on feels like an exciting journey into the unknown! 🚀
 
 ## 💻 Skills
 
