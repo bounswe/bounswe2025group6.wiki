@@ -22,14 +22,14 @@ Welcome to the home of our project wiki! This page serves as a central hub where
 
 We are a passionate and diverse group of individuals with unique skills and backgrounds, all working towards a common goal. Click on each team member's name to view their personal introduction page, where you can learn more about their experiences and roles in the project. (Pages are not created yet)
 
-- [@ahmeterthacioglu](link_to_ahmeterthacioglu_page)  
-- [@ahmetselcukersoy](link_to_ahmetselcukersoy_page)  
-- [@aligokcek1](link_to_aligokcek1_page)  
-- [@bahadirdemirel](link_to_bahadirdemirel_page)  
-- [@celilozknn](link_to_celilozknn_page)  
-- [@ekincimuhammed](link_to_ekincimuhammed_page)  
-- [@OzgurSavascioglu](link_to_OzgurSavascioglu_page)  
-- [@seyitm](link_to_seyitm_page)
+- [Ahmet Erthacioglu](https://github.com/bounswe/bounswe2025group6/wiki/ahmeterthacioglu)  
+- [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/ahmetselcukersoy)  
+- [Ali Gökçek](https://github.com/bounswe/bounswe2025group6/wiki/aligokcek1)  
+- [Bahadır Demirel](https://github.com/bounswe/bounswe2025group6/wiki/bahadirdemirel)  
+- [Celil Özkan](https://github.com/bounswe/bounswe2025group6/wiki/celilozknn)  
+- [Muhammed Ekinci](https://github.com/bounswe/bounswe2025group6/wiki/ekincimuhammed)  
+- [Özgür Savaşçıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/OzgurSavascioglu)  
+- [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/seyitm)  
 
 >  🌊 **"Individually, we are one drop. Together, we are an ocean."** 🌊  
 > _— Ryunosuke Satoro_
