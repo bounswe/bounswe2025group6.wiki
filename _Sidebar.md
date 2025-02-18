@@ -2,7 +2,7 @@
 <details>
   <summary>🔹 Click to Expand</summary>
 
-  - [Ahmet Erthacioglu](ahmeterthacioglu)
+  - [Ahmet Hacıoğlu](ahmeterthacioglu)
   - [Ahmet Selçuk Ersoy](ahmetselcukersoy)
   - [Ali Gökçek](aligokcek1)
   - [Bahadır Demirel](bahadirdemirel)
