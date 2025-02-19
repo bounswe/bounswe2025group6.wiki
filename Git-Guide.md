@@ -226,7 +226,7 @@ Examples:
 # files with .o extension (sub-directories are also affected)
 *.o
 
-# foo.o is excluded
+# don't ignore foo.o
 !foo.o
 
 # ignore only in this directory (don't ignore in sub-directories)
@@ -234,7 +234,7 @@ Examples:
 /bar.out
 ```
 
-**Important!**: Make sure to include files that has sensitive information (like passwords) to .gitignore, or while staging exclude them yourself.
+**Important!**: Make sure to append file names that has sensitive information (like passwords) to .gitignore, or while staging exclude them yourself.
 
 ---
 
