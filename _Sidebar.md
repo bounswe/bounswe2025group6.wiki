@@ -13,6 +13,7 @@
 
 # 📅 Meeting Notes
   - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
+  - [Meeting Notes 1 (16.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
 
 # 📚 Lecture Notes
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
