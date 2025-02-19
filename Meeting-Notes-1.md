@@ -35,7 +35,7 @@ Participants:
 ## Action Items
 
 
-| # | Details | Assignee(s) | Reviewers(s) | Due | Issue |
+| # | Details | Assignee(s) | Reviewer(s) | Due | Issue |
 | - | - | - | - | - | - |
 | 1 | Create meeting notes template | Cem Sarpkaya | Muhammed Ekinci, Bahadir Demirel | 18.2.2025 | [#31](https://github.com/bounswe/bounswe2025group6/issues/31) |
 | 2 | Add notes of meeting 1 | Cem Sarpkaya | Muhammed Ekinci, Bahadir Demirel | 18.2.2025 | [#33](https://github.com/bounswe/bounswe2025group6/issues/33) |
