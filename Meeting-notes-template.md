@@ -16,6 +16,6 @@ Participants:
 
 ## Action Items
 
-| # | Details | Assignee(s) | Reviewers(s) | Due | Issue |
+| # | Details | Assignee(s) | Reviewer(s) | Due | Issue |
 | - | - | - | - | - | - |
 | 1 | X | X | X, Y | dd.mm.yyyy @ hh.mm | #link |
