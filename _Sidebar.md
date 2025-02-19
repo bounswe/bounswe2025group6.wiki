@@ -27,4 +27,6 @@
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
-
+# ❗ Issues
+ - [Issue Template](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Template)
+ - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
