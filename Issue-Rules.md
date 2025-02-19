@@ -98,7 +98,7 @@ Example: The application **only supports light mode**.
 - **Reviewers** are assigned.
 - **Labels** are set.
 - **Reviewer Deadline** is set.
-- **Oath** is included.
+- **Footer** is included.
 - **Screenshots** are included if applicable.
 
 ## Team Members
