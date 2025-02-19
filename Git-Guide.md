@@ -216,8 +216,29 @@ git revert commit-hash
 - It’s useful when you need to "undo" a commit in a way that’s visible in the commit history, preserving the integrity of your version control.
 
 ---
+# 🙈 6️⃣ Excluding files while staging: `.gitignore`
 
-# ⚡ 6️⃣ Git Best Practices  
+While working locally, you might use some files in your working directory that you don't want to stage (like object files, executables, `.env` files with passwords in it, etc.). You can make `git` not see those files by putting their names into files with `.gitignore` extension.
+
+Examples:
+
+```
+# files with .o extension (sub-directories are also affected)
+*.o
+
+# foo.o is excluded
+!foo.o
+
+# ignore only in this directory (don't ignore in sub-directories)
+# for example if there exists another bar.out in a sub-folder named b, b/bar.out will be staged but ./bar.out won't.
+/bar.out
+```
+
+**Important!**: Make sure to include files that has sensitive information (like passwords) to .gitignore, or while staging exclude them yourself.
+
+---
+
+# ⚡ 7️⃣ Git Best Practices  
 
 ✔ **Write Meaningful Commit Messages**  
 Example:  
@@ -243,7 +264,7 @@ git checkout -b feature-new-ui
 
 ---
 
-# 🔍 7️⃣ Additional Resources  
+# 🔍 8️⃣ Additional Resources  
 
 📖 **Official Git Documentation**: [https://git-scm.com/doc](https://git-scm.com/doc)  
 📖 **GitHub Documentation**: [https://docs.github.com/en](https://docs.github.com/en)  
