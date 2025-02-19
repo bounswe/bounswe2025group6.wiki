@@ -54,6 +54,11 @@ This guide will take you through Git’s fundamental concepts, key commands, and
 - **🎭 April Fools' Day Prank in GitHub**  
   GitHub once played a prank where **every user's contribution graph turned into a 3D perspective view** on April 1st.
 
+- **🐙 The Five-Armed Octocat**  
+  GitHub’s mascot is an **Octocat**—a cat with five octopus-like arms!
+
+- **📈 Over 420 Million Repositories**  
+  The platform hosts **more than 420 million** Git repositories created by developers worldwide!
 
 ---
 
