@@ -10,13 +10,13 @@ After that issue is completed, we will have an example issue template that will 
 - 1 hour
 
 ### 📌 Deadline: 
-- dd-mm-yyyy ()
+- dd-mm-yyyy 
 
 ### 📌 Reviewers:
--
+- @reviewer_name
 
 ### 📌 Reviewer Deadline:
-- dd-mm-yyyy (Monday)
+- dd-mm-yyyy 
 
 ---
 
