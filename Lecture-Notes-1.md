@@ -1,5 +1,7 @@
 # CMPE 352 - Lecture Notes 1
 
+Date: 13.2.2025
+
 ## 📚 Lecture Overview
 This lecture covers the basics of Git, version control, best practices, issue tracking, and communication within software development teams.
 
