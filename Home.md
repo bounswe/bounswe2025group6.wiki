@@ -40,12 +40,13 @@ We are a passionate and diverse group of individuals with unique skills and back
 
 Below are links to important resources to keep everyone informed and aligned:
 
-- [Meeting Notes](link_to_meeting_notes) - A collection of all our team meeting notes, where we discuss progress, challenges, and upcoming tasks. (Link not available yet)
+- **Meeting Notes**: A collection of all our team meeting notes, where we discuss progress, challenges, and upcoming tasks:
+  - [Meeting Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
 - **Lecture Notes**: Materials and notes from the lectures relevant to our project:
   - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
 - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices) - Team best practices.
 - [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, and branching strategies.
-- [Resources](https://github.com/bounswe/bounswe2025group6/wiki/Resources) - Resources we used during development processes.
+- [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources) - Resources we used during development processes.
 
 ---
 
