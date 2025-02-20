@@ -17,7 +17,7 @@
 
 # 📚 Lecture Notes
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
-  - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
+  - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1-(13.2.2025))
 
 # 🛠️ Team Best Practices
   - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices)
