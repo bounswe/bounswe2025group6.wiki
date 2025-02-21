@@ -23,14 +23,5 @@ Hey, I'm Seyit Mustafa Demir, and I'm currently diving deep into Computer Engine
 * GitHub: [seyitm](https://github.com/seyitm)
 
 
-## 📊 Weekly Progress
 
-### 📅 Week 1
-
-| Task | Type of work | Duration | Related issue |
-|------|-------------|-----------|---------------|
-| **TASK6**:Creating Communication Plan|Documentation | 15 min | [#19](https://github.com/bounswe/bounswe2025group6/issues/19)|
-| **TASK8**:Introduction in the Wiki ("Introduce Yourself")|Documentation| 10 min | [#17](https://github.com/bounswe/bounswe2025group6/issues/17)|
-| **TASK5**: Contribute to GitHub Commands Documentation | Documentation | 5 min | [#27](https://github.com/bounswe/bounswe2025group6/issues/27)|
-| **TASK4**:Creating Introduce Yourself Wiki Sidebar & Template | Review | 5 min | [#9](https://github.com/bounswe/bounswe2025group6/issues/9) |
 
