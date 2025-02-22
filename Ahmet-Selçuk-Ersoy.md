@@ -23,9 +23,6 @@ Hi, I'm Selçuk. I'm currently a 3rd-year Computer Engineering student, and I lo
 
 Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
 
-
-## 📊 Weekly progress
-
 ### 📅 Week 1
 
 | Task                                                                                           | Type of Work       | Duration | Related Issue                                                                           |
