@@ -131,6 +131,15 @@ This lecture covers team communication, GitHub usage, issue tracking, software p
 
 ---
 
+
+## 8. Use Cases vs. Scenarios
+- **Use Cases**: Defines **interactions between actors and the system**.
+- **Scenario**: A **real-life example** of how a user interacts with the system.
+
+
+---
+
+
 ## 📝 **Action Items:**
 - Draft the Software Requirements Specification (SRS).
 - Develop requirement elicitation questions.
