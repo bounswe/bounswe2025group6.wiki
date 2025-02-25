@@ -80,7 +80,7 @@ Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
       <tr>
         <td>Create Non-Functional Requirements</td>
         <td>Documentation</td>
-        <td>45 min</td>
+        <td>1 hour</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/49">#49</a></td>
       </tr>
       <tr>
