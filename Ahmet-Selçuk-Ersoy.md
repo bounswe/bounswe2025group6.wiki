@@ -87,7 +87,7 @@ Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
         <td>Agenda Template</td>
         <td>Documentation</td>
         <td>15 min</td>
-        <td></a></td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/48">#48</a></td>
       </tr>
       <tr>
         <td>Discussion Update</td>
