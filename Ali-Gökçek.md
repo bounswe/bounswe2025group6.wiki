@@ -30,3 +30,43 @@ Outside of coding, I enjoy:
 - **Email:** [aligokcek1@gmail.com](mailto:aligokcek1@gmail.com)  
 - **GitHub:** [aligokcek1](https://github.com/aligokcek1)  
 - **LinkedIn:** [Ali Gökçek](https://www.linkedin.com/in/aligokcek1/)
+
+## 📊 Weekly Progress
+<details>
+  <summary>📅 Week 1</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+        <td>Introduce yourself</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/11">#11</a></td>
+      </tr>
+      <tr>
+        <td>Weekly Meeting Organization</td>
+        <td>Team Management</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/26">#26</a></td>
+      </tr>
+      <tr>
+        <td>Git Documentation</td>
+        <td>Documentation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/27">#27</a></td>
+      </tr>
+      <tr>
+        <td>Commenting, reviewing issues</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td>NA</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
