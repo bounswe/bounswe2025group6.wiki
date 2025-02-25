@@ -48,13 +48,13 @@ Participants:
 
 | # | Details | Assignee(s) | Reviewer(s) | Due | Issue |
 | - | - | - | - | - | - |
-| 1 | Create the project concept selection issue | Ahmet Hacıoğlu | Muhammed Ekinci | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 1 | Create the project concept selection issue | Ahmet Hacıoğlu | Muhammed Ekinci | TBD | [#51](https://github.com/bounswe/bounswe2025group6/issues/51) |
 | 2 | Add notes of meeting 2 | Özgür Savaşçıoğlu | Ahmet Hacıoğlu | 24.2.2025 | [#44](https://github.com/bounswe/bounswe2025group6/issues/44) |
 | 3 | Discuss the agenda of the upcoming meeting | Muhammed Ekinci | Seyit Mustafa Demir | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 4 | Create agenda template | Ahmet Selcuk Ersoy | Ali Gokcek | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 5 | GitHub group page Discussions tab template update | Ali Gokcek | Ahmet Selcuk Ersoy | TBD  | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
-| 6 | Create draft functional requirements | Özgür Savaşçıoğlu | Cem Sarpkaya, Seyit Mustafa Demir | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 6 | Create draft functional requirements | Özgür Savaşçıoğlu | Cem Sarpkaya, Seyit Mustafa Demir | TBD | [#45](https://github.com/bounswe/bounswe2025group6/issues/45) |
 | 7 | Prepare draft user scenarios for the project | Ahmet Hacıoğlu | Celil Özkan | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 8 | Create draft elicitation questions | Bahadir Demirel | Ali Gokcek | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
-| 9 | Create draft non-functional requirements | Ahmet Selcuk Ersoy | Muhammed Ekinci | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 9 | Create draft non-functional requirements | Ahmet Selcuk Ersoy | Muhammed Ekinci | TBD | [#49](https://github.com/bounswe/bounswe2025group6/issues/49) |
 | 10 | Update glossary | Muhammed Ekinci | Seyit Mustafa Demir | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
