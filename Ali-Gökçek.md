@@ -47,18 +47,18 @@ Outside of coding, I enjoy:
         <td>Introduce yourself</td>
         <td>Documentation</td>
         <td>30 min</td>
-        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/11">#11</a></td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/13">#13</a></td>
       </tr>
       <tr>
-        <td>Weekly Meeting Organization</td>
+        <td>Get Github Education Licence</td>
         <td>Team Management</td>
-        <td>30 min</td>
-        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/26">#26</a></td>
+        <td>10 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/29">#29</a></td>
       </tr>
       <tr>
         <td>Git Documentation</td>
         <td>Documentation</td>
-        <td>2 hours</td>
+        <td>30 minutes</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/27">#27</a></td>
       </tr>
       <tr>
@@ -66,6 +66,33 @@ Outside of coding, I enjoy:
         <td>Documentation</td>
         <td>30 min</td>
         <td>NA</td>
+      </tr>
+      <tr>
+        <td>Creating Discussion Tab</td>
+        <td>Feature</td>
+        <td>1 Hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/24">#24</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+<details>
+  <summary>📅 Week 2</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+        <td>Update Discussion Tab</td>
+        <td>Documentation</td>
+        <td>30 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/47">#47</a></td>
       </tr>
     </tbody>
   </table>
