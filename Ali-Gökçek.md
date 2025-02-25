@@ -4,7 +4,7 @@
 Hello! I'm **Ali Gökçek**, a computer engineering student at **Boğaziçi University**. I love solving problems, collaborating with teams, and exchanging ideas. I’m also interested in financial markets (4+ years of experience) and enjoy team sports, swimming, tennis, snowboarding, dancing, and scuba diving.
 
 ## 💻 Skills
-- **Programming Languages:** C, C++, Java, Python (Basic)  
+- **Programming Languages:** C, C++, Java, Python  
 - **Frameworks & Tools:** Qt/Qt Creator, HDL (SystemVerilog, VHDL, Verilog), Solidity, Low-level programming (RISC-V, AVR, PIC, x86)  
 - **Other:** Strong problem-solving, communication, and teamwork skills
 
