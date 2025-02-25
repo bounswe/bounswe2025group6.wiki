@@ -53,7 +53,7 @@ Participants:
 | 3 | Discuss the agenda of the upcoming meeting | Muhammed Ekinci | Seyit Mustafa Demir | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 4 | Create agenda template | Ahmet Selcuk Ersoy | Ali Gokcek | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 5 | GitHub group page Discussions tab template update | Ali Gokcek | Ahmet Selcuk Ersoy | TBD  | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
-| 6 | Create draft system requirements | Özgür Savaşçıoğlu | Cem Sarpkaya, Seyit Mustafa Demir | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 6 | Create draft functional requirements | Özgür Savaşçıoğlu | Cem Sarpkaya, Seyit Mustafa Demir | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 7 | Prepare draft user scenarios for the project | Ahmet Hacıoğlu | Celil Özkan | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 8 | Create draft elicitation questions | Bahadir Demirel | Ali Gokcek | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
 | 9 | Create draft non-functional requirements | Ahmet Selcuk Ersoy | Muhammed Ekinci | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
