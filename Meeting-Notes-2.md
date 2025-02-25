@@ -26,6 +26,8 @@ Participants:
 - Publishing Meeting Agendas in Advance
 - Removal of status labels
 - Project requirements discussion - task allocation
+- Elicitation questions discussion - task allocation
+- User scenarios discussion - task allocation
 
 ## Discussion
 
@@ -35,7 +37,11 @@ Participants:
 - We agreed to assign a different team member each week to create a GitHub issue for discussing the upcoming meeting agenda.
 - To prepare agendas for upcoming meetings, we decided to create an agenda template
 - We rediscussed the deleting status labels and using the labels on the scrum board to track the status of the tasks. We decided to proceed with using the scrum board labels only. 
-- We have assigned the roles to create functional requirements for the project. We have assigned 3 team members (Cem Sarpkaya, Özgür Savaşçıoğlu, Seyit Mustafa Demir) to create the system requirements. We have assigned 2 team members (Celil Özkan, Ahmet Hacıoğlu) to prepare user scenarios for the project. We have assigned 2 team members (Bahadır Demirel, Ali Gökçek) to create elicitation questions. We have assigned 2 team members (Selçuk Ersoy, Muhammed Ekinci) to create non-functional requirements. Updating the glossary is assigned to everyone. 
+- We have assigned 3 team members (Cem Sarpkaya, Özgür Savaşçıoğlu, Seyit Mustafa Demir) to create the functional requirements. 
+- We have assigned 2 team members (Selçuk Ersoy, Muhammed Ekinci) to create non-functional requirements. 
+- We have assigned 2 team members (Celil Özkan, Ahmet Hacıoğlu) to prepare user scenarios for the project. 
+- We have assigned 2 team members (Bahadır Demirel, Ali Gökçek) to create elicitation questions. 
+- Updating the glossary is assigned to everyone. 
 
 ## Action Items
 
