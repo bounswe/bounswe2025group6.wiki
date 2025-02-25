@@ -23,12 +23,80 @@ Hi, I'm Selçuk. I'm currently a 3rd-year Computer Engineering student, and I lo
 
 Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
 
-### 📅 Week 1
+## 📊 Weekly Progress
 
-| Task                                                                                           | Type of Work       | Duration | Related Issue                                                                           |
-|------------------------------------------------------------------------------------------------|--------------------|----------|-----------------------------------------------------------------------------------------|
-| Create & set up Scrum Board                                                         | Board Setup        | 15 min   | [#18](https://github.com/bounswe/bounswe2025group6/issues/18)                             |
-| Add your introduction in the Wiki ("Introduce Yourself")                            | Documentation      | 5 min    | [#12](https://github.com/bounswe/bounswe2025group6/issues/12)                             |
-| Contribute to GitHub Commands Documentation                                         | Documentation      | 10 min   | [#27](https://github.com/bounswe/bounswe2025group6/issues/27)                             |
-| Review Resources Sidebar Template                                                   | Review             | 5 min    | [#20](https://github.com/bounswe/bounswe2025group6/issues/20)                             |
+<details>
+  <summary>📅 Week 1</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Create & set up Scrum Board</td>
+        <td>Board Setup</td>
+        <td>15 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/18">#18</a></td>
+      </tr>
+      <tr>
+        <td>Add your introduction in the Wiki ("Introduce Yourself")</td>
+        <td>Documentation</td>
+        <td>5 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/12">#12</a></td>
+      </tr>
+      <tr>
+        <td>Contribute to GitHub Commands Documentation</td>
+        <td>Documentation</td>
+        <td>10 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/27">#27</a></td>
+      </tr>
+      <tr>
+        <td>Review Resources Sidebar Template</td>
+        <td>Review</td>
+        <td>5 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/20">#20</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+<details>
+  <summary>📅 Week 2</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Create Non-Functional Requirements</td>
+        <td>Documentation</td>
+        <td>45 min</td>
+        <td></a></td>
+      </tr>
+      <tr>
+        <td>Agenda Template</td>
+        <td>Documentation</td>
+        <td>15 min</td>
+        <td></a></td>
+      </tr>
+      <tr>
+        <td>Discussion Update</td>
+        <td>Review</td>
+        <td>15 min</td>
+        <td></a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
 
