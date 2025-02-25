@@ -42,6 +42,7 @@ Below are links to important resources to keep everyone informed and aligned:
 
 - **Meeting Notes**: A collection of all our team meeting notes, where we discuss progress, challenges, and upcoming tasks:
   - [Meeting Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
+  - [Meeting Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
 - **Lecture Notes**: Materials and notes from the lectures relevant to our project:
   - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
   - [Lecture Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
