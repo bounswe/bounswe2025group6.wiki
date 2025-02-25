@@ -93,7 +93,7 @@ Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
         <td>Discussion Update</td>
         <td>Review</td>
         <td>15 min</td>
-        <td></a></td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/47">#47</a></td>
       </tr>
     </tbody>
   </table>
