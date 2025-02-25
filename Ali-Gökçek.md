@@ -10,7 +10,7 @@ Hello! I'm **Ali Gökçek**, a computer engineering student at **Boğaziçi Univ
 
 ## 🎯 Personal Interests
 Outside of coding, I enjoy:  
-- Team sports (swimming, tennis, snowboarding)  
+- Doing sports (football, swimming, tennis, snowboarding)  
 - Scuba diving and freediving  
 - Exploring financial markets  
 - Dancing and social activities  
