@@ -36,8 +36,9 @@
  - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
 
 # 🚀 Project
+  - [Project Concept Desing](https://github.com/bounswe/bounswe2025group6/wiki/Project-Concept-Design-(Draft))
   - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
-
+  
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
