@@ -69,6 +69,7 @@ Stay up-to-date with key milestones and deadlines for our project:
 | **Face to face**  | (PS hour) | Wednesday 15:00 - 16:00 | Team members |
 | **Face to face**  | (Lecture hour) | Thursday 13:00 - 15:00 | Team members |
 | **Teams Meeting**  | Weekly meeting | Monday 21:00 - 22:00 | Team members |
+| **Teams Meeting**  | Weekly 2nd meeting | TBA | Team members |
 | **Whatsapp**  | Casual communication platform | Anytime needed | Team members |
 | **GitHub**  | Organizing project development | Anytime needed | Team members |
 
