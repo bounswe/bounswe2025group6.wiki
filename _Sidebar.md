@@ -36,7 +36,7 @@
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
-# Templates 
+# 🗂️ Templates 
   - [Meeting Agenda Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Template)
   - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
