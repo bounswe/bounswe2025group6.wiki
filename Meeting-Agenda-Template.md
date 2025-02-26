@@ -1,24 +1,18 @@
-# 📋 Meeting Agenda Template
-
-**Meeting Title:**  
-*(Enter the meeting title here)*
+# 📋 Meeting Agenda (Number)
 
 **Date & Time:**  
-*(DD-MM-YYYY, HH:MM)*
+*(DD-MM-YYYY, HH.MM-HH.MM)*
 
 **Location:**  
-*(e.g., Google Meet, Zoom, Office Room, etc.)*
+*(eg. Google Meet, Zoom, Lounge, etc.)*
 
 ---
 
 ## 📌 Agenda Topics
-1. **💡 Topic 1:**  
-   *Brief description or objectives for Topic 1.*  
+*  Topic 1
+   
+*  Topic 2
+ 
+*  Topic 3
 
-2. **💡 Topic 2:**  
-   *Brief description or objectives for Topic 2.*  
- 
-3. **💡 Topic 3:**  
-   *Brief description or objectives for Topic 3.*  
- 
-- *(Add more topics as needed)*
+- *(Add more topics or explanations as needed)*
