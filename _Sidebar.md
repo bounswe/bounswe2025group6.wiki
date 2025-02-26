@@ -37,4 +37,7 @@
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
+# 🚀 Project
+  - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+
 
