@@ -21,40 +21,44 @@
 ----------
 
 ### **1.1.2 Profile Management**
-
- - #### **1.1.1.2 Account Management Requirements** 
-   - 1.1.2.1 Users shall have a profile page.  
-   - 1.1.2.2 Users shall be able to view and edit their profile information.  
-   - 1.1.2.3 Users shall be able to set dietary preferences for personalized recommendations.  
-   - 1.1.2.4 Users shall be able to upload, update, and remove their profile photo.  
-   - 1.1.2.5 Users should be able to change their username and password.  
-   - 1.1.2.6 Users shall be able to update their email address.
-   - 1.1.2.7 Users shall be able to manage their notification preferences.
-   - 1.1.2.8 Users shall have the option to set their profile visibility to public or private.
-   - 1.1.2.9 Users should have the option to display achievements or badges on their profile.
-   - 1.1.2.10 Users shall be able to permanently delete their account through account settings.
-   - 1.1.2.11 Users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
+   - #### **1.1.2.1 Account Management Requirements**
+     - 1.1.2.1.1 Users shall have a profile page.  
+     - 1.1.2.1.2 Users shall be able to view and edit their profile information.  
+     - 1.1.2.1.3 Users shall be able to set dietary preferences for personalized recommendations.  
+     - 1.1.2.1.4 Users shall be able to upload, update, and remove their profile photo.  
+     - 1.1.2.1.5 Users should be able to change their username and password.  
+     - 1.1.2.1.6 Users shall be able to update their email address.
+     - 1.1.2.1.7 Users shall be able to manage their notification preferences.
+     - 1.1.2.1.8 Users shall have the option to set their profile visibility to public or private.
+     - 1.1.2.1.9 Users should have the option to display achievements or badges on their profile.
+     - 1.1.2.1.10 Users shall be able to permanently delete their account through account settings.
+     - 1.1.2.1.11 Users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
 
 ----------
 
-### **1.1.3 User Types**
+### **1.1.3 User Types and Permissions**
 
- - #### **1.1.3.1 Registered User**
+ - #### **1.1.3.1 Non Registered User Permissions**
 
-   - 1.1.3.1.1 Shall be able to browse recipes, nutrition tips, and the local resource directory.  
-   - 1.1.3.1.2 Shall be able to comment, rate, or upload content.  
-   - 1.1.3.1.3 Shall be able to create, edit, and delete personal meal plans.  
-   - 1.1.3.1.4 Shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
-   - 1.1.3.1.5 Shall be able to bookmark recipes and meal plans.  
-   - 1.1.3.1.6 Shall be able to comment on and rate recipes.  
-   - 1.1.3.1.7 Shall be able to access personalized nutrition tips based on dietary preferences.
+   - 1.1.3.1.1 Users shall be able to register. 
+   - 1.1.3.1.2 Users shall be able to see Terms of Use and Privacy Policy.
 
- - #### **1.1.3.2 Admin** _(Includes Registered User privileges)_
+ - #### **1.1.3.2 Registered User Permissions**
 
-   - 1.1.3.2.1 Shall be able to manage user accounts, including removing or banning accounts when necessary.  
-   - 1.1.3.2.2 Shall be able to approve, edit, or remove user-generated content.  
-   - 1.1.3.2.3 Shall be able to update local resource listings (food banks, farmers' markets).  
-   - 1.1.3.2.4 Shall be able to manage reported content and user issues.
+   - 1.1.3.2.1 Users shall be able to browse recipes, nutrition tips, and the local resource directory.  
+   - 1.1.3.2.2 Users shall be able to comment, rate, or upload content.  
+   - 1.1.3.2.3 Users shall be able to create, edit, and delete personal meal plans.  
+   - 1.1.3.2.4 Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
+   - 1.1.3.2.5 Users shall be able to bookmark recipes and meal plans.  
+   - 1.1.3.2.6 Users shall be able to comment on and rate recipes.  
+   - 1.1.3.2.7 Users shall be able to access personalized nutrition tips based on dietary preferences.
+
+ - #### **1.1.3.3 Admin Permissions** _(Includes Registered User privileges)_
+
+   - 1.1.3.3.1 Users shall be able to manage user accounts, including removing or banning accounts when necessary.  
+   - 1.1.3.3.2 Users shall be able to approve, edit, or remove user-generated content.  
+   - 1.1.3.3.3 Users shall be able to update local resource listings (food banks, farmers' markets).  
+   - 1.1.3.3.4 Users shall be able to manage reported content and user issues.
 
 ----------
 
