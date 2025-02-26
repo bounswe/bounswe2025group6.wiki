@@ -24,7 +24,7 @@
 
 ## 6️⃣ **Scrum Board Management**  
 - Always ensure your tasks are in the correct **status** on our scrum board.  
-- **Don’t have issues only in your mind**, make sure every task is visible in the scrum backlog.  
+- **Don’t have issues only in your mind**, make sure every task is visible in the scrum board.  
 
 ## 7️⃣ **Taking Action**  
 - Don’t hesitate to take action when necessary. Almost every problem can be **reverted** or **solved**, but problems arise when you don’t start the task in the first place.  
