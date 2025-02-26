@@ -11,6 +11,9 @@
   - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
   - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
 
+# 💬 Communication Plan
+  - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
+
 # 📋 Meeting Agendas
 
 # 📅 Meeting Notes
@@ -26,7 +29,7 @@
 
 # ✍️ Git Guide
   - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
-
+  
 # ❗ Issues
  - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
 
