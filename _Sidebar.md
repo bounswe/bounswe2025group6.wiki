@@ -45,6 +45,7 @@
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
   - [Issue Template](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Template)
   - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Effort-Template)
+  - [User Scenario Template](https://github.com/bounswe/bounswe2025group6/wiki/User-Scenario-Template)
 
 
 
