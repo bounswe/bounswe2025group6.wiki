@@ -15,6 +15,8 @@
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
 # 📋 Meeting Agendas
+  - [Meeting Agenda 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-1)
+  - [Meeting Agenda 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-2)
   - [Meeting Agenda 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-3)
 # 📅 Meeting Notes
   - [Meeting Notes 1 (16.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
