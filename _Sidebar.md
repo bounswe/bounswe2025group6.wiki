@@ -41,7 +41,7 @@
   - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
   - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
   - [Issue Template](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Template)
-
+  - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Effort-Template)
 
 
 
