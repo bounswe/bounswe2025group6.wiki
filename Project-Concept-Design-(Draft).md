@@ -123,6 +123,20 @@ Gidip personal receipes de get atçam. Gelenlerden seçecek ya da random seççe
 
 12. How do we define budget-friendly grocery? Is that an automatically added tag near the name for some constarints that grocery has, or users can vote for a grocery?
 - user budget constraints her seferinde mi seçmeli profilde mi olsun, yada profilde bir sayı olsun, her seferinde o gelsin, opsiyonel değiştirilebilsin eğer o sefer aşacaksa
+
+13. Should the dishes and ingredients include fields for nutritional information such as fat, protein, etc., in addition to calories?
+14. Should we retrieve the sales data? If not, please note that it may be challenging to obtain this information from alternative sources.
+15. I am uncertain about how to obtain current pricing; is this functionality necessary?
+16. Should the system provide functionality to suggest which dishes can be prepared given a set of available ingredients?
+17. Should there be a history page where users can view their previous meals?
+18. Should users be allowed to view each other’s meal lists?
+19. Should the meal planner operate on a daily basis, or should it allow users to select meals based on a specific budget (for example, for dinner)?
+20. If the meal planner is intended to operate on a daily basis, should users provide separate budget allocations for breakfast, lunch, and dinner, or should the system allocate funds based on a predetermined ratio?
+21. For example, if one liter of milk costs 20 Turkish Lira and a recipe requires 0.5 liters—but milk is not sold in 0.5-liter quantities—should the system calculate the cost proportionally as if 0.5 liters were purchased, thereby ensuring accurate monthly accounting?
+22. Have we appropriately defined the functionality and underlying logic of the meal planner, and have we ensured that the other pages are designed consistently?
+23. Will the meal planner be designed solely for daily or single-meal planning, or should it also include a weekly planning option?
+24. Should our data be stored on an individual basis or at the family level (for example, for a family of four), particularly with regard to recipes, meal plans, and similar content?
+
 - yemekler ve malzemelerin kalori dışındaki yağ, protein vs gibi fieldları olmalı mı
 - saleleri çekmeli miyiz, çekmesek pls. (nerden bulcaz bilmiyom zor olur)
 - Güncel pricing nasıl alcaz bilmiyom, gerekli mi?
