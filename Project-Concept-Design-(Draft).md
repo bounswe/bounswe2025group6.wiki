@@ -85,20 +85,43 @@ https://marketfiyati.org.tr/kategori/K%C4%B1rm%C4%B1z%C4%B1%20Et
 - user types: non reg, reg (can be anything, maybe experienced), admin, diyetisyen (which extends a reg user)
 
 ## Elicition questions:
+1. Should we import a feature that takes data from web for big gross markets?
 - find and compare local market pricingsi doğru mu anladık (a101, bim, migros bunları netten scrapele, diğerleri kendi account açsın)
+
+2. Which informations and features do dietition personal page include?
 - diyetisyen detayları (hangi infolar olmalı)
+
+3. What are the differences between registered and non-registered page display?
 - user rolelarda, non register, registered  account, admin, 
 local market hesapları -> kendi fiyatlarını koyabilecek
 farmer's market account -> same, 
+
+4. How often should we update the prices?
 - ürün fiyatlarının güncelliği
+
+5. How does budget meal planner work? Should we offer price range options on searching bar? (ie. 100-200 TL, 200-500 TL etc.)
 - budgetmeal planner with shopping lists ne demek? 100 liram var bana ne yemeklere yapabilirsin diyecek.
 Gidip personal receipes de get atçam. Gelenlerden seçecek ya da random seççem. Sonra listeyi parasıyla vericem kullanıcıya.
+
+6. Should we allow writer to edit or delete the comment that the person wrote?
 - Receiplere comment kısımları koyduk, sadece admin mi silsin, oluşturan kişi de silebilmeli mi?
+
+7. Do receipes have meal tags like breakfast, dinner etc.?
 - ara öğün diye bir şey lazım mı? Kahvaltı, öğlen yemeği, akşam yemeği mi?
-- amdin lazım mı, genel izlemek için
+
+8. What are the roles in database? Admin, user, grocery owner?
+- admin lazım mı, genel izlemek için
+
+9. Are comments allowed for a specific market and its items?
 - market structureları comment almalı mı? (a101'i falan ben admin ekleyecek localler kendi hesaplarını açacak)
+
+10. Should we implement the nearest market to me? (I hope we don't)
 - adresime yakın marketlere ihtiyacım var mı, bence olmamalı, zor
+
+11. Warning tag for allergen?
 - alerjenler vesaire yemekler için
+
+12. How do we define budget-friendly grocery? Is that an automatically added tag near the name for some constarints that grocery has, or users can vote for a grocery?
 - user budget constraints her seferinde mi seçmeli profilde mi olsun, yada profilde bir sayı olsun, her seferinde o gelsin, opsiyonel değiştirilebilsin eğer o sefer aşacaksa
 - yemekler ve malzemelerin kalori dışındaki yağ, protein vs gibi fieldları olmalı mı
 - saleleri çekmeli miyiz, çekmesek pls. (nerden bulcaz bilmiyom zor olur)
