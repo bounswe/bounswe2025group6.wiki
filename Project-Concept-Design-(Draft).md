@@ -15,6 +15,14 @@
 - For them i become follower (is a requirment)
 - User have a following list (is a requirement)
 
+# Ideas:
+ - yemeklerin sağlık diyetisyenler veriyo 5lik scale, kullanıcı tat, zorluk 5 lik sclae
+ - birim fiyatı mı tutmalıyız, ürünler için süt
+ - üye olurken doğru bilgi vermesi için adımlar olacak mı ticaret sicil numarası falan
+ - Leaderboard haftanın en çok yorum yıldız alan tarifi 
+ - meal plan oluştururken sadece fiyata göre opsiyonlar sunup onlardan mı seçtirmeliyim. Yoksa proteini karbonhidratı yağına göre de seçim yapmalı mı? Yine aynı opsionlar geldi ama sorted proteine göre geldi en yukarda falan.
+ - alerjiyi kullanıcının bir fielda olarak alalım ona hiç o recipeleri göstermeyelim
+ 
 # Requirments:
  - registered accountların içinde kaç yıldır yemek yaptığım infosu gömülecek R6'da lazım
  - receipler yorum atılabilecek. 
