@@ -8,7 +8,12 @@
    - Community recipe-sharing with cost breakdowns R5 (reciepe hub)
    - Nutrition tips from dietitians and experienced home cooks R6 (comm forum)
 
-Kişi sayısı muhabbetleri bir düşünülmeli ne nasıl tutulacak sorgular nasıl atılacak tek kişi bazlı mı vs
+# Think about these:
+- Kişi sayısı muhabbetleri bir düşünülmeli ne nasıl tutulacak sorgular nasıl atılacak tek kişi bazlı mı vs
+- We should define experirnced home cook
+- Follow and rate other people is a bad requirment divide each action (one for follow, one for rate, describe these events)
+- For them i become follower (is a requirment)
+- User have a following list (is a requirement)
 
 # Requirments:
  - registered accountların içinde kaç yıldır yemek yaptığım infosu gömülecek R6'da lazım
@@ -107,6 +112,7 @@ Gidip personal receipes de get atçam. Gelenlerden seçecek ya da random seççe
 Çünkü açlıktan ölmüyorsa alabilir ay sonunda hesabı düzgün tutulmuş olacak çünkü I guess idk.
 - Meal planner dediğim şey çalışma mantığını düzgün mü kurmuşuz, diğer sayfalar düzgün mü soralım
 - Meal planner sadece günlük veya bir öğün için mi olacak? Haftalık da olmalı mı?
+- Should we have a password reset system with getting an email?
 - Should we store our data per one person or per family (4 people for example)? For recipes, meal plans, etc.
 
 
