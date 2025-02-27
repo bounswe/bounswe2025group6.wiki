@@ -25,6 +25,7 @@
 # 📚 Lecture Notes
   - [Lecture Notes 1 (13.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
   - [Lecture Notes 2 (20.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
+  - [Lecture Notes 3 (27.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-3)
 
 # 🛠️ Team Best Practices
   - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices)
