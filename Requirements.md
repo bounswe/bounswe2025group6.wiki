@@ -63,6 +63,19 @@
 ----------
 
 ## **1.2 System Requirements**
+- ### **1.2.1 Budget Grocery Search & Comparison**
+  - 1.2.1.1: The system shall allow users to search for grocery products across multiple retailers.  
+  - 1.2.1.2: The system shall allow users to compare the prices of grocery products among retailers.  
+  - 1.2.1.3: The system shall update and display real-time stock availability for each product.  
+  - 1.2.1.4: The system shall display real-time pricing data for each product.  
+  - 1.2.1.5: The system shall allow users to filter search results based on location, dietary restrictions, special preferences, and budget limits.  
+
+- ### **1.2.2 Meal Preparation & Nutrition Education**
+  - 1.2.2.1: The system shall provide step-by-step guides for meal preparation.  
+  - 1.2.2.2: The system shall display detailed ingredient lists for each meal recipe.  
+  - 1.2.2.3: The system shall present nutrition tips and guides approved by dietitians and experienced chefs.  
+  - 1.2.2.4: The system shall offer video tutorials demonstrating meal preparation techniques.  
+  - 1.2.2.5: The system shall provide visual aids to support the meal preparation guides.  
 
 # **2. Non-Functional Requirements**
  - #### **2.x Privacy & Security**
