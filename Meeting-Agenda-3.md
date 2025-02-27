@@ -17,4 +17,4 @@
 
 * Structuring Weekly Meetings 
 
-- *(Add more topics as needed)*
+* Should we create a separate wiki page for the elicitation questions?
