@@ -85,72 +85,63 @@ https://marketfiyati.org.tr/kategori/K%C4%B1rm%C4%B1z%C4%B1%20Et
 - user types: non reg, reg (can be anything, maybe experienced), admin, diyetisyen (which extends a reg user)
 
 ## Elicition questions:
-1. Should we import a feature that takes data from web for big gross markets?
-- find and compare local market pricingsi doğru mu anladık (a101, bim, migros bunları netten scrapele, diğerleri kendi account açsın)
+0. Briefly explain our schema, pages.
+0.1. Have we appropriately defined the functionality and underlying logic of the meal planner, and have we ensured that the other pages are designed consistently?
 
-2. Which informations and features do dietition personal page include?
-- diyetisyen detayları (hangi infolar olmalı)
+1. Should we import a feature that takes data from web for big gross markets? We've though that we can scrape the data from a101, bim and migros. And for the local markets they can open and account and put their informations. Is this a correct logic? Or we don't need to scrape any information from the web and all the markets (even a101, bim and so on) should open their account and put their info themselves?
 
-3. What are the differences between registered and non-registered page display?
-- user rolelarda, non register, registered  account, admin, 
-local market hesapları -> kendi fiyatlarını koyabilecek
-farmer's market account -> same, 
+2. I am uncertain about how to obtain current pricing; is this functionality necessary? The question is should we update the prices on a regular basis (if yes in which period)? Or we can simply get the data once and stick to these prices. (Assuming we get the market data with scraping)
 
-4. How often should we update the prices?
-- ürün fiyatlarının güncelliği
+3. Which informations and features do dietition personal page include? Maybe name, University/College name where they obtained their degree(s), Areas of expertise, phone number, email, location of clinic, website link
 
-5. How does budget meal planner work? Should we offer price range options on searching bar? (ie. 100-200 TL, 200-500 TL etc.)
-- budgetmeal planner with shopping lists ne demek? 100 liram var bana ne yemeklere yapabilirsin diyecek.
-Gidip personal receipes de get atçam. Gelenlerden seçecek ya da random seççem. Sonra listeyi parasıyla vericem kullanıcıya.
+4. We have constructed the following structure for our possible users: 
+- User role types: Non registered user, registered account (user), admin
+- User might be experienced cook, cook, dietition or simply a user. (all of them are user entity)
+- Market type: local market account (BUKOOP), farmer's market account, supermarket account (bim, a101) (all actually nothing but a market entity)
+Is this user structure correct?
 
-6. Should we allow writer to edit or delete the comment that the person wrote?
-- Receiplere comment kısımları koyduk, sadece admin mi silsin, oluşturan kişi de silebilmeli mi?
+5. How often should we update the prices? Or do we even do that? Can we simply scrape data for one time and keep going with this data? (This questions assumes a101 and so on don't create their accounts and put their prices themselves)
 
-7. Do receipes have meal tags like breakfast, dinner etc.?
-- ara öğün diye bir şey lazım mı? Kahvaltı, öğlen yemeği, akşam yemeği mi?
+6. How does budget meal planner work? Should we offer price range options on searching bar? (ie. 100-200 TL, 200-500 TL etc.) Should I search on my receipes page that satisfy this budget constraint? And then simply return the shopping list with its cost?
 
-8. What are the roles in database? Admin, user, grocery owner?
-- admin lazım mı, genel izlemek için
+7. Should we allow writer to edit or delete the comment that the person wrote? Or only the admin user can delete them? (Assuming we have said admin is a must, o/w only ask for writer)
 
-9. Are comments allowed for a specific market and its items?
-- market structureları comment almalı mı? (a101'i falan ben admin ekleyecek localler kendi hesaplarını açacak)
+8. Do recipes have meal tags like breakfast, dinner etc.? Assuming they have, will there only be breakfast, lunch, dinner or we should also cover snacks?
+
+9. Are comments allowed for a specific market and its items? (For A101, it may not make sense, but for locals, we thought it could be logical to implement, in that case all the markets will have or only the local ones?)
 
 10. Should we implement the nearest market to me? (I hope we don't)
-- adresime yakın marketlere ihtiyacım var mı, bence olmamalı, zor
 
-11. Warning tag for allergen?
-- alerjenler vesaire yemekler için
+11. Should we include warning tag for allergen? If yes where? Only in recipes, or also in meal plans?
 
-12. How do we define budget-friendly grocery? Is that an automatically added tag near the name for some constarints that grocery has, or users can vote for a grocery?
-- user budget constraints her seferinde mi seçmeli profilde mi olsun, yada profilde bir sayı olsun, her seferinde o gelsin, opsiyonel değiştirilebilsin eğer o sefer aşacaksa
+12. How do we define budget-friendly grocery? Is that an automatically added tag near the name for some constarints that grocery has, or its related to users ratings for a grocery?
 
-13. Should the dishes and ingredients include fields for nutritional information such as fat, protein, etc., in addition to calories?
-14. Should we retrieve the sales data? If not, please note that it may be challenging to obtain this information from alternative sources.
-15. I am uncertain about how to obtain current pricing; is this functionality necessary?
-16. Should the system provide functionality to suggest which dishes can be prepared given a set of available ingredients?
-17. Should there be a history page where users can view their previous meals?
-18. Should users be allowed to view each other’s meal lists?
-19. Should the meal planner operate on a daily basis, or should it allow users to select meals based on a specific budget (for example, for dinner)?
-20. If the meal planner is intended to operate on a daily basis, should users provide separate budget allocations for breakfast, lunch, and dinner, or should the system allocate funds based on a predetermined ratio?
-21. For example, if one liter of milk costs 20 Turkish Lira and a recipe requires 0.5 liters—but milk is not sold in 0.5-liter quantities—should the system calculate the cost proportionally as if 0.5 liters were purchased, thereby ensuring accurate monthly accounting?
-22. Have we appropriately defined the functionality and underlying logic of the meal planner, and have we ensured that the other pages are designed consistently?
-23. Will the meal planner be designed solely for daily or single-meal planning, or should it also include a weekly planning option?
-24. Should our data be stored on an individual basis or at the family level (for example, for a family of four), particularly with regard to recipes, meal plans, and similar content?
+13. About user budget constraints, do we have a parameter in user's account so that when he searches for a recipe he only sees recipes below that constraint? Or user choses a number (or an interval) every time he want to search for recipes or meal plans?
 
-- yemekler ve malzemelerin kalori dışındaki yağ, protein vs gibi fieldları olmalı mı
-- saleleri çekmeli miyiz, çekmesek pls. (nerden bulcaz bilmiyom zor olur)
-- Güncel pricing nasıl alcaz bilmiyom, gerekli mi?
-- elimde bu malzemeler var, hangi yemekleri yapabilirim olsun mu?
-- kullanıcıların önceki yemeklerinin tutulduğu bir history sayfası olmalı mı?
-- userlar birbirleinin yemek listelerine bakabilir mi?
-- meal planner dediğim şey günlük mü olacak direkt? Yoksa akşam yemeği seçicem şu kadar param var mı?
-- eğer meal planner günlükse, kahvaltı öğlen yemeği ve akşam yemeği için fiyatları kullanıcıdan mı alacağım? 3'e bölmek kötü gibi (bir oran bulup ona göre mi bölelim)
-- markette sütün litresi 20 tl. Ve benim receipe için 0.5 litre süt laızm. 0.5 litre süt satılmıyor?? Bölüp sanki alabiliyormuş gibi fiyatını mı vereyim. 
-Çünkü açlıktan ölmüyorsa alabilir ay sonunda hesabı düzgün tutulmuş olacak çünkü I guess idk.
-- Meal planner dediğim şey çalışma mantığını düzgün mü kurmuşuz, diğer sayfalar düzgün mü soralım
-- Meal planner sadece günlük veya bir öğün için mi olacak? Haftalık da olmalı mı?
-- Should we have a password reset system with getting an email?
-- Should we store our data per one person or per family (4 people for example)? For recipes, meal plans, etc.
+14. Should the recipes and ingredients include fields for nutritional information such as fat, protein, etc., in addition to calories?
+
+15. Should we retrieve the sales data? (Apple is %30 percent of for one week (BIM)) If not, please note that it may be challenging to obtain this information from alternative sources. We hope markets should log their information about their sales.
+
+16. Should the system provide functionality to suggest which recipes can be prepared given a set of available ingredients?
+
+17. Should there be a history page where users can view their previous meal plans?
+
+18. Should there be a recorded recipes where users can view their recorded recipes?
+
+19. Should users be allowed to view each other’s meal plans? (What we think of as a meal plan is that we fetch the recipes within a valid range of budget constraint and give them, so I guess there is no private thing in this context)
+
+20. Should the meal planner be designed solely for daily or single-meal planning, or should it also include a weekly planning option?
+
+21. If the meal planner is intended to operate on a daily basis, should users provide separate budget allocations for breakfast, lunch, and dinner, or should the system allocate funds based on a predetermined ratio? (For example user give 100 dollars, 30 dollar for breakfast, 30 dollars for lunch and 40 dollars for dinner or user able to give these numbers)
+
+22. For example, if one liter of milk costs 20 Turkish Lira and a recipe requires 0.5 liters—but milk is not sold in 0.5-liter quantities—should the system calculate the cost proportionally as if 0.5 liters were purchased, thereby ensuring accurate monthly accounting?
+
+23. Should our data be stored on an individual basis or at the family level (for example, for a family of four), particularly with regard to recipes, meal plans, and similar content?
+
+24. Should we have a password reset system with getting an email?
+
+
+
 
 
 # Affordable & Healthy Eating Hub - Draft Requirements: 
