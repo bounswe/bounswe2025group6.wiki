@@ -43,7 +43,7 @@ Participants:
 
 | # | Details | Assignee(s) | Reviewer(s) | Due | Issue |
 | - | - | - | - | - | - |
-| 1 | Update system requirements with new concepts discussed in meeting | Seyit Demir | Muhammed Ekinci | 29.02.2025 | [#](https://github.com/bounswe/bounswe2025group6/issues/) |
-| 2 | Add notes of meeting 3 | Muhammed Ekinci | Özgür Savaşçıoğlu | 28.02.2025 | [#68](https://github.com/bounswe/bounswe2025group6/issues/68) |
-| 3 | Create separate page for questions to ask in upcoming meeting with instructor | Ali Gökçek | Bahadir Demirel | 29.02.2025 | [#](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 1 | Update system requirements with new concepts discussed in meeting | Seyit Demir | Muhammed Ekinci | 02.03.2025 | [#](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 2 | Create separate page for questions to ask in upcoming meeting with instructor | Ali Gökçek | Celil Özkan | 02.03.2025 | [#](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 3 | Add notes of meeting 3 | Muhammed Ekinci | Özgür Savaşçıoğlu | 28.02.2025 | [#68](https://github.com/bounswe/bounswe2025group6/issues/68) |
 
