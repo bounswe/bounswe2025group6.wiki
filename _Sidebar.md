@@ -39,6 +39,8 @@
 # 🚀 Project
   - [Project Concept Desing](https://github.com/bounswe/bounswe2025group6/wiki/Project-Concept-Design-(Draft))
   - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
+
   
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
