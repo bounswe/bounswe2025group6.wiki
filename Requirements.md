@@ -64,34 +64,32 @@
 
 ## **1.2 System Requirements**
 - ### **1.2.1 Budget Grocery Search & Comparison**
-  - 1.2.1.1: The system shall allow users to search for grocery products across multiple retailers.  
+  - 1.2.1.1: The system shall allow users to search for grocery products across multiple retailers by category,name or price.  
   - 1.2.1.2: The system shall allow users to compare the prices of grocery products among retailers.  
-  - 1.2.1.3: The system shall update and display real-time stock availability for each product.  
-  - 1.2.1.4: The system shall display real-time pricing data for each product.  
-  - 1.2.1.5: The system shall allow users to filter search results based on location, dietary restrictions, special preferences, and budget limits.  
+  - 1.2.1.3: The system shall update real-time stock availability for each product.  
+  - 1.2.1.4: The system shall display real-time stock availability for each product.  
+  - 1.2.1.5: The system shall display real-time pricing data for each product.  
+  - 1.2.1.6: The system shall allow users to filter search results based on location, dietary restrictions, special preferences, and budget limits.
+  - ⁠1.2.3.7: The system shall maintain a searchable directory of local food banks, farmers' markets.
 
-- ### **1.2.2 Meal Preparation & Nutrition Education**
-  - 1.2.2.1: The system shall provide step-by-step guides for meal preparation.  
-  - 1.2.2.2: The system shall display detailed ingredient lists for each meal recipe.  
-  - 1.2.2.3: The system shall present nutrition tips and guides approved by dietitians and experienced chefs.  
-  - 1.2.2.4: The system shall offer video tutorials demonstrating meal preparation techniques.  
-  - 1.2.2.5: The system shall provide visual aids to support the meal preparation guides.
+- ### **1.2.2 Nutrition Education**
+  - 1.2.2.1: The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.
+  - 1.2.2.2: The system shall allow verified dietitians to respond to user questions on the Q&A page, with their answers highlighted or prioritized
+  - 1.2.2.3: The system shall allow verified dietitians to rate uploaded recipe based on nutrition values.
 
-- ### **1.2.3 Community Recipe Sharing & Local Resources**
+- ### **1.2.3 Community Recipe Sharing**
   - ⁠1.2.3.1: The system shall allow users to upload recipes.
   - 1.2.3.2: The system shall allow users to share recipes.
-  - ⁠1.2.3.3: The system shall display detailed cost breakdowns per serving for each recipe.
-  - ⁠1.2.3.4: The system shall maintain a searchable directory of local food banks, farmers' markets, and subsidized grocery programs.
-  - ⁠1.2.3.5: The system shall have a map interface to visualize nearby food suppliers and community events.
-
-- ### **1.2.4 Meal Planning & Shopping Tools**
-  - 1.2.4.1: The system shall allow users to create weekly meal plans.
-  - 1.2.4.2: The system shall allow users to create monthly meal plans.
-  - 1.2.4.3: The system shall offer meal plans according to the user preferences and budget.
-  - 1.2.4.4: If a user has selected a meal plan, the system shall display their current meal plan.
-  - 1.2.4.5: The system shall offer an option to filter through possible meal plans.
-  - 1.2.4.6: The system shall generate consolidated shopping lists based on the selected meal plans.
-  - 1.2.4.7: The system shall calculate and display the estimated total cost of the meal plan and the associated shopping list.
+  - 1.2.3.3: The system shall provide step-by-step guides for meal preparation for each recipe.
+  - ⁠1.2.3.4: The system shall display detailed cost breakdowns per serving for each recipe.
+  - 1.2.3.5: The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen information, and market-specific prices
+- ### **1.2.4 Meal Planning**
+  - 1.2.4.1: The system shall allow users to create daily meal plans.
+  - 1.2.4.2: The system shall offer meal plans according to the user preferences and budget.
+  - 1.2.4.3: If a user has selected a meal plan, the system shall display their current meal plan.
+  - 1.2.4.4: The system shall offer an option to filter through possible meal plans.
+  - 1.2.4.5: The system shall generate consolidated shopping lists based on the selected meal plans.
+  - 1.2.4.6: The system shall calculate and display the estimated total cost of the meal plan and the associated shopping list.
 
 ----------
 
