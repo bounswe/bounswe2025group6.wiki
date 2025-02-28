@@ -19,13 +19,13 @@
   - [Meeting Agenda 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-2)
   - [Meeting Agenda 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-3)
 # 📅 Meeting Notes
-  - [Meeting Notes 1 (16.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
-  - [Meeting Notes 2 (24.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
-
+  - [Meeting Notes 1 (16.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
+  - [Meeting Notes 2 (24.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
+  - [Meeting Notes 3 (27.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-3)
 # 📚 Lecture Notes
-  - [Lecture Notes 1 (13.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
-  - [Lecture Notes 2 (20.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
-  - [Lecture Notes 3 (27.2.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-3)
+  - [Lecture Notes 1 (13.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
+  - [Lecture Notes 2 (20.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
+  - [Lecture Notes 3 (27.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-3)
 
 # 🛠️ Team Best Practices
   - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices)
