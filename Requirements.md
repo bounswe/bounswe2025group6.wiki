@@ -75,24 +75,28 @@
   - 1.2.2.2: The system shall display detailed ingredient lists for each meal recipe.  
   - 1.2.2.3: The system shall present nutrition tips and guides approved by dietitians and experienced chefs.  
   - 1.2.2.4: The system shall offer video tutorials demonstrating meal preparation techniques.  
-  - 1.2.2.5: The system shall provide visual aids to support the meal preparation guides.  
+  - 1.2.2.5: The system shall provide visual aids to support the meal preparation guides.
 
-# **2. Non-Functional Requirements (DRAFT!!!)**  
+- ### **1.2.3 Community Recipe Sharing & Local Resources**
+  - ⁠1.2.3.1: The system shall allow users to upload recipes.
+  - 1.2.3.2: The system shall allow users to share recipes.
+  - ⁠1.2.3.3: The system shall display detailed cost breakdowns per serving for each recipe.
+  - ⁠1.2.3.4: The system shall maintain a searchable directory of local food banks, farmers' markets, and subsidized grocery programs.
+  - ⁠1.2.3.5: The system shall have a map interface to visualize nearby food suppliers and community events.
 
-### **2.1 Performance and Responsiveness**  
-   - 2.1.1 The main website page shall load within 1 second under normal network conditions.  
-   - 2.1.2 The mobile app shall launch within 2 seconds.  
-   - 2.1.3 The system shall handle up to 1000 concurrent users.  
+- ### **1.2.4 Meal Planning & Shopping Tools**
+  - 1.2.4.1: The system shall allow users to create weekly meal plans.
+  - 1.2.4.2: The system shall allow users to create monthly meal plans.
+  - 1.2.4.3: The system shall offer meal plans according to the user preferences and budget.
+  - 1.2.4.4: If a user has selected a meal plan, the system shall display their current meal plan.
+  - 1.2.4.5: The system shall offer an option to filter through possible meal plans.
+  - 1.2.4.6: The system shall generate consolidated shopping lists based on the selected meal plans.
+  - 1.2.4.7: The system shall calculate and display the estimated total cost of the meal plan and the associated shopping list.
 
-### **2.2 Security and Privacy**  
-   - 2.2.1 Passwords shall be stored securely using hashing.  
-   - 2.2.2 Credit card information must be encrypted by xxxx.  
-   - 2.2.3 Access to user information shall be protected by a secure authentication method - xxxx.  
-   - 2.2.4 The system shall comply with applicable data protection regulations (e.g., GDPR, KVKK).  
+----------
 
-### **2.3 Usability and Accessibility**  
-   - 2.3.1 There shall be a simple help section to assist users in navigating the platform.  
-   - 2.3.2 There shall be a FAQ page ???  
+# **2. Non-Functional Requirements**
+ - #### **2.x Privacy & Security**
 
-
-
+   - 2.x.1 Users’ personal data shall be stored securely in compliance with privacy regulations.  
+   - 2.x.2 Passwords shall be encrypted using industry-standard protocols.  
