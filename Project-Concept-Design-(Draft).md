@@ -92,68 +92,57 @@ https://marketfiyati.org.tr/kategori/K%C4%B1rm%C4%B1z%C4%B1%20Et
 - market types: (Biz gömeceğiz: bim, a101, migros), local market
 - user types: non reg, reg (can be anything, maybe experienced), admin, diyetisyen (which extends a reg user)
 
-## Elicitation questions:
-0. Briefly explain our schema, pages.
-0.1. Have we appropriately defined the functionality and underlying logic of the meal planner, and have we ensured that the other pages are designed consistently?
+## Elicitation Questions:
 
-1. Should we import a feature that takes data from web for big gross markets? We've though that we can scrape the data from a101, bim and migros. And for the local markets they can open and account and put their informations. Is this a correct logic? Or we don't need to scrape any information from the web and all the markets (even a101, bim and so on) should open their account and put their info themselves?
+### 1. Meal Planner Functionality
+1. Have we appropriately defined the functionality and underlying logic of the meal planner, and ensured that the other pages are designed consistently?  
+2. Should the meal planner be designed solely for daily or single-meal planning?  
+3. If the meal planner is intended to operate on a daily basis, should users provide separate budget allocations for breakfast, lunch, and dinner, or should the system allocate funds based on a predetermined ratio?  
+4. How does the budget meal planner work? For example, should we offer price range options on the search bar (e.g., 100–200 TL, 200–500 TL), and should the search return recipes that satisfy this budget constraint along with their corresponding shopping list and cost?  
+5. Should recommendations be based solely on budget, or should nutritional aspects also be considered?
 
-2. I am uncertain about how to obtain current pricing; is this functionality necessary? The question is should we update the prices on a regular basis (if yes in which period)? Or we can simply get the data once and stick to these prices. (Assuming we get the market data with scraping)
+### 2. Data Import and Pricing Functionality
+6. Should we implement a feature to import data from the web for large grocery markets (for example, by scraping data from A101, Bim, and Migros) while allowing local markets to register and input their own information? Is this approach acceptable?  
+7. I am uncertain about how to obtain current pricing; is this functionality necessary? Should prices be updated on a regular basis (if so, at what interval), or should we capture pricing data once and use those static prices (assuming we obtain market data via scraping)?  
+8. For instance, if one liter of milk costs 20 Turkish Lira and a recipe requires 0.5 liters—but milk is not sold in 0.5-liter quantities—should the system calculate the cost proportionally as if 0.5 liters were purchased, thereby ensuring accurate monthly accounting?
 
-3. Which informations and features do dietition personal page include? Maybe name, University/College name where they obtained their degree(s), Areas of expertise, phone number, email, location of clinic, website link
+### 3. Recipe and Ingredient Management
+9. Should recipes and ingredients include fields for nutritional information (e.g., fat, protein, etc.) in addition to calories?  
+10. Should the system provide functionality to suggest which recipes can be prepared given a set of available ingredients?  
+11. When a recipe is provided, should the system automatically generate a shopping list?
 
-4. We have constructed the following structure for our possible users: 
-- User role types: Non registered user, registered account (user), admin
-- User might be experienced cook, cook, dietition or simply a user. (all of them are user entity)
-- Market type: local market account (BUKOOP), farmer's market account, supermarket account (bim, a101) (all actually nothing but a market entity)
-Is this user structure correct?
+### 4. User Roles, Registration, and Profile Information
+12. We have constructed the following user structure:
+    - **User roles:** Non-registered user, registered user, admin.
+    - **User types:** Experienced cook, home cook, dietitian, or casual user (all falling under the user entity).
+    - **Market types:** Local market account (BUKOOP), farmer’s market account, supermarket account (e.g., A101, Bim) – all considered market entities.  
+    Is this user structure acceptable?  
+13. How detailed should the registration process be? For example, should a market owner be required to provide an identification number?  
+14. Should we include a password reset system that utilizes email verification?  
+15. Which information and features should a dietitian’s personal page include (e.g., name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, website link)?  
+16. Should there be a reviewer role (for example, dietitians reviewing home cooks)?
 
-5. Should the system provide functionality to suggest which recipes can be prepared given a set of available ingredients?
-6. When a recipe is provided, should the system automatically generate a shopping list?
+### 5. User Interaction and Social Features
+17. Should users have the ability to follow other users? Are we envisioning a Twitter-like application or a static cookbook-style application?  
+18. Should users be allowed to view each other’s meal plans? (Note: Our meal plan functionality retrieves recipes based on budget constraints and is considered public.)  
+19. Should users be allowed to edit or delete their own comments, or should only an admin have the capability to delete them?  
+20. On the Q&A page, should responses be limited to dietitians only, or should all users be able to answer?
 
-7. How does budget meal planner work? Should we offer price range options on searching bar? (ie. 100-200 TL, 200-500 TL etc.) Should I search on my receipe page that satisfy this budget constraint? And then simply return the shopping list with its cost? Should recommendations be based solely on budget, or should nutritional aspects also be considered?
+### 6. Market and Community Features
+21. Is a food bank feature necessary? Given potential communication challenges, would a demonstration market be sufficient?  
+22. Should there be a dedicated market page displaying details such as address, telephone number, and operating hours, or should it only present a general list of items?  
+23. Should there be a section for recorded recipes where users can view recipes they have submitted previously?
 
-8. Should the meal planner be designed solely for daily or single-meal planning?
+### 7. Additional Functionalities and Considerations
+24. Do recipes include meal tags (such as breakfast, lunch, dinner, or snacks), and if so, should these be limited to a few categories or be more comprehensive?  
+25. Should we include a warning tag for allergens on recipes or ingredients?  
+26. How should we define a “budget-friendly” grocery? Should it be an automatically added tag based on predefined constraints, or should it be influenced by user ratings?  
+27. Regarding user budget constraints, should the system store a parameter in the user’s account so that searches for recipes only display those within the specified budget, or should the user specify a budget (or an interval) each time they search for recipes or meal plans?  
+28. Should there be a history page where users can view their previous meal plans?
 
-9. Should we allow writer to edit or delete the comment that the person wrote? Or only the admin user can delete them? (Assuming we have said admin is a must, o/w only ask for writer)
-
-8. Do recipes have meal tags like breakfast, dinner etc.? Assuming they have, will there only be breakfast, lunch, dinner or we should also cover snacks?
-
-9. Are comments allowed for a specific market (For A101, it may not make sense, but for locals, we thought it could be logical to implement, in that case all the markets will have or only the local ones?)
-
-11. Should we include warning tag for allergen?
-
-12. How do we define budget-friendly grocery? Is that an automatically added tag near the name for some constraints that grocery has, or its related to users ratings for a grocery?
-
-13. About user budget constraints, do we have a parameter in user's account so that when he searches for a recipe he only sees recipes below that constraint? Or user choses a number (or an interval) every time he want to search for recipes or meal plans?
-
-14. Should the recipes and ingredients include fields for nutritional information such as fat, protein, etc., in addition to calories?
-
-
-17. Should there be a history page where users can view their previous meal plans?
-
-18. Should there be a recorded recipes where users can view their recorded recipes?
-
-19. Should users be allowed to view each other’s meal plans? (What we think of as a meal plan is that we fetch the recipes within a valid range of budget constraint and give them, so I guess there is no private thing in this context)
-
-21. If the meal planner is intended to operate on a daily basis, should users provide separate budget allocations for breakfast, lunch, and dinner, or should the system allocate funds based on a predetermined ratio? (For example user give 100 dollars, 30 dollar for breakfast, 30 dollars for lunch and 40 dollars for dinner or user able to give these numbers)
-
-22. For example, if one liter of milk costs 20 Turkish Lira and a recipe requires 0.5 liters—but milk is not sold in 0.5-liter quantities—should the system calculate the cost proportionally as if 0.5 liters were purchased, thereby ensuring accurate monthly accounting?
-
-23. Should our data be stored on an individual basis or at the family level (for example, for a family of four), particularly with regard to recipes, meal plans, and similar content?
-
-24. Should we have a password reset system with getting an email?
-
-25. Should users have the ability to follow other users? Are we envisioning a Twitter-like application or a static cookbook-style application?
-26. Should there be a reviewer role, such as dietitians who review home cooks?
-27. Is a food bank feature necessary? Given the potential difficulty in establishing communication, would a demonstration market be sufficient?
-28. Should there be a scale feature, and if so, which categories should it cover (e.g., nutrition, budget, taste, difficulty)?
-30. How detailed should the registration process be? For example, should a market owner be required to provide an identification number?
-31. Should the system plan for three meals per day, or would planning for a single meal suffice?
-32. On the QA page, should responses be limited to dietitians only, or should all users have the ability to answer?
-33. What level of administrative privileges should be granted to the admin?
-34. Should there be a market page displaying details such as address, telephone number, and operating hours, or should it only present a general list of items?
-
+### 8. Administrative and Scale Features
+29. What level of administrative privileges should be granted to the admin?  
+30. Should there be a scale feature, and if so, which categories should it cover (e.g., nutrition, budget, taste, difficulty)?
 
 ### Additional Questions:
 1. How often should we update the prices? Or do we even do that? Can we simply scrape data for one time and keep going with this data? (This questions assumes a101 and so on don't create their accounts and put their prices themselves)
