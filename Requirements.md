@@ -77,8 +77,22 @@
   - 1.2.2.4: The system shall offer video tutorials demonstrating meal preparation techniques.  
   - 1.2.2.5: The system shall provide visual aids to support the meal preparation guides.  
 
-# **2. Non-Functional Requirements**
- - #### **2.x Privacy & Security**
+# **2. Non-Functional Requirements (DRAFT!!!)**  
 
-   - 2.x.1 Users’ personal data shall be stored securely in compliance with privacy regulations.  
-   - 2.x.2 Passwords shall be encrypted using industry-standard protocols.  
+### **2.1 Performance and Responsiveness**  
+   - 2.1.1 The main website page shall load within 1 second under normal network conditions.  
+   - 2.1.2 The mobile app shall launch within 2 seconds.  
+   - 2.1.3 The system shall handle up to 1000 concurrent users.  
+
+### **2.2 Security and Privacy**  
+   - 2.2.1 Passwords shall be stored securely using hashing.  
+   - 2.2.2 Credit card information must be encrypted by xxxx.  
+   - 2.2.3 Access to user information shall be protected by a secure authentication method - xxxx.  
+   - 2.2.4 The system shall comply with applicable data protection regulations (e.g., GDPR, KVKK).  
+
+### **2.3 Usability and Accessibility**  
+   - 2.3.1 There shall be a simple help section to assist users in navigating the platform.  
+   - 2.3.2 There shall be a FAQ page ???  
+
+
+
