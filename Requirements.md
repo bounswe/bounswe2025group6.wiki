@@ -1,5 +1,26 @@
 
-# **Glossary**
+# **Glossary(Draft!!)**
+
+* ????meal planner: A concept that system provides to the user for a day? or for a meal?
+* ???allergen information????
+* ??Budget Grocery?? 
+- **Large Grocery Markets:** Big supermarket chains that offer a wide range of food products and ingredients.
+- **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
+- **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
+- **Shopping List:** A list generated for a selected meal, detailing the necessary ingredients.  
+- **Non-Registered User:** A guest user who can access limited features of the platform without signing up.  
+- **Log In:** An action that allows users to pass the security phase and interact with the platform.  
+- **Registered User:** A signed-up member with access to personalized features like saving recipes and creating meal plans.  
+- **Dietitians:** Nutrition experts who provide guidance on healthy eating and verify nutrition-related content.  
+- **Username:** A unique identifier chosen by the user to access the system.  
+- **Secure Password:** A password with a minimum of 8 characters, including at least one uppercase letter, one lowercase letter, and one number.  
+- **Valid Email Address:** A real, working email address required for account registration and communication.  
+- **Terms of Use and Privacy Policy:** Legal agreements outlining the platform’s rules, data handling policies, and user rights, which must be accepted before using the service.  
+- **Profile Page:** A section where registered users can view and modify their personal details and settings.  
+- **Ingredient Lists:** A list of ingredients required for a specific recipe.
+- **Comment:** A textual response to a recipe, market or meal added by registered users.
+- **Q&A Page:** A community-driven platform within the system where users can post nutrition-related questions and receive answers from verified dietitians.  
+
 
 # **1. Functional Requirements**
 
