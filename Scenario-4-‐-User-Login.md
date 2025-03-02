@@ -4,10 +4,10 @@
 - User Login
 
 ## **User Profile**  
-Emily is a busy professional who values maintaining a balanced diet and staying on top of her nutrition. She enjoys experimenting with new recipes and meal planning to fit her health goals. Emily frequently uses the platform to organize her meal plans and track her progress.
+- Emily is a busy professional who values maintaining a balanced diet and staying on top of her nutrition. She enjoys experimenting with new recipes and meal planning to fit her health goals. Emily frequently uses the platform to organize her meal plans and track her progress.
 
 ## **Use Case**  
-Emily needs to log in to the system in order to access and manage her saved recipes, meal plans.
+- Emily needs to log in to the system in order to access and manage her saved recipes, meal plans.
 
 ## **Precondition**  
 - Emily must be a registered user with valid login credentials.
@@ -31,5 +31,4 @@ Emily needs to log in to the system in order to access and manage her saved reci
   - 1.1.1.2.2 Users shall be able to securely log out from the system.  
 
 ## **Mockups**  
-![Image Not Implemented](https://example.com/login-mockup-web.png)  
-![Image Not Implemented](https://example.com/login-mockup-mobile.png)  
+![User Login](https://github.com/user-attachments/assets/4ca85adf-9755-4e16-ba56-452a4012b673)
