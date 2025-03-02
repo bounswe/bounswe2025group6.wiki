@@ -60,19 +60,26 @@
 ### **1.1.3 User Types and Permissions**
 
  - #### **1.1.3.1 Non Registered User Permissions**
-
-   - 1.1.3.1.1 Users shall be able to register. 
-   - 1.1.3.1.2 Users shall be able to see Terms of Use and Privacy Policy.
+   - #### **1.1.3.1.1 Common User Permissions (All users)**
+     - 1.1.3.1.1.1 Users shall be able to see Terms of Use and Privacy Policy.
+   - #### **1.1.3.1.2 Personal User Permissions**
+      - 1.1.3.1.2.1 Users shall be able to register as a specific user type, including "Personal User".
+   - #### **1.1.3.1.3 Dietitian User Permissions**
+      - 1.1.3.1.3.1 Users shall be able to register as a specific user type, including "Dietitian".
+      - 1.1.3.1.3.2 Users shall be able to provide additional credentials relevant to their selected user type (e.g., dietitian's license number).
+   - #### **1.1.3.1.4 Market User Permissions**
+      - 1.1.3.1.4.1 Users shall be able to register as a specific user type, including "Market".
+      - 1.1.3.1.4.2 Users shall be able to provide additional credentials relevant to their selected user type (e.g., market's license number).
 
  - #### **1.1.3.2 Registered User Permissions**
-
-   - 1.1.3.2.1 Users shall be able to browse recipes, nutrition tips, and the local resource directory.  
-   - 1.1.3.2.2 Users shall be able to comment, rate, or upload content.  
-   - 1.1.3.2.3 Users shall be able to create, edit, and delete personal meal plans.  
-   - 1.1.3.2.4 Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
-   - 1.1.3.2.5 Users shall be able to bookmark recipes and meal plans.  
-   - 1.1.3.2.6 Users shall be able to comment on and rate recipes.  
-   - 1.1.3.2.7 Users shall be able to access personalized nutrition tips based on dietary preferences.
+   
+      - 1.1.3.2.1.1 Users shall be able to browse recipes, nutrition tips, and the local resource directory.  
+      - 1.1.3.2.1.2 Users shall be able to comment, rate, or upload content.  
+      - 1.1.3.2.1.3 Users shall be able to create, edit, and delete personal meal plans.  
+      - 1.1.3.2.1.4 Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
+      - 1.1.3.2.1.5 Users shall be able to bookmark recipes and meal plans.  
+      - 1.1.3.2.1.6 Users shall be able to comment on and rate recipes.  
+      - 1.1.3.2.1.7 Users shall be able to access personalized nutrition tips based on dietary preferences.
 
  - #### **1.1.3.3 Admin Permissions** _(Includes Registered User privileges)_
 
