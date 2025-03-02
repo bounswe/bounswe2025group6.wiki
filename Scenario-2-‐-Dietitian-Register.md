@@ -29,5 +29,5 @@ Dr. Yıldız needs to register on the platform as a dietitian to offer nutrition
   - If the uploaded license number is not correct, the system will want the user with the message "Incorrect license number". 
   
 ## **Mockups**  
-![Image Not Implemented](https://example.com/dietitian-registration-mockup-web.png)  
-![Image Not Implemented](https://example.com/dietitian-registration-mockup-mobile.png)
+![Image Not Implemented](https://github.com/user-attachments/assets/ef12b203-f114-48f9-9fb2-7d4c5d95d509)  
+
