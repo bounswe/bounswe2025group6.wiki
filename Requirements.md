@@ -54,7 +54,11 @@
      - 1.1.2.1.9 Users should have the option to display achievements or badges on their profile.
      - 1.1.2.1.10 Users shall be able to permanently delete their account through account settings.
      - 1.1.2.1.11 Users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
-
+     - 1.1.2.1.12 Users shall be required to enter their password to verify their identity before account deletion.
+     - 1.1.2.1.13 The system shall display a warning message about the irreversible consequences of deleting the account.
+     - 1.1.2.1.14 The system shall process the account deletion and remove all personal data upon successful deletion.
+     - 1.1.2.1.15 The system shall display a confirmation message once the account is successfully deleted.
+     - 1.1.2.1.16 If the account deletion fails, the system shall display an error message and provide an option to retry or contact support.
 ----------
 
 ### **1.1.3 User Types and Permissions**
@@ -79,7 +83,8 @@
       - 1.1.3.2.1.4 Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
       - 1.1.3.2.1.5 Users shall be able to bookmark recipes and meal plans.  
       - 1.1.3.2.1.6 Users shall be able to comment on and rate recipes.  
-      - 1.1.3.2.1.7 Users shall be able to access personalized nutrition tips based on dietary preferences.
+      - 1.1.3.2.1.7 Users shall be able to access nutrition tips based on dietary preferences.
+      - 1.1.3.2.1.8 Users shall have the option to delete their account via their profile settings.
 
  - #### **1.1.3.3 Admin Permissions** _(Includes Registered User privileges)_
 
@@ -133,7 +138,8 @@
    - 2.2.2 Credit card information must be encrypted using industry-standard encryption (e.g., AES-256).  
    - 2.2.3 Access to user information shall be protected by a secure authentication method (e.g., multi-factor authentication).  
    - 2.2.4 The system shall comply with applicable data protection regulations (e.g., GDPR, KVKK).  
-
+   - 2.2.5 The system shall securely remove all personal information from the platform’s database upon account deletion to ensure user privacy.  
+  - 2.2.6 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process. 
 ### **2.3 Usability and Accessibility**  
    - 2.3.1 There shall be a simple help section to assist users in navigating the platform.  
    - 2.3.2 There shall be a FAQ page
