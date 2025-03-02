@@ -89,10 +89,23 @@ Outside of coding, I enjoy:
       </tr>
     </thead>
     <tbody>
+      <tr>
         <td>Update Discussion Tab</td>
         <td>Documentation</td>
         <td>30 min</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/47">#47</a></td>
+      </tr>
+      <tr>
+        <td>Creating Elicitation Questions</td>
+        <td>Documentation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/65">#65</a></td>
+      </tr>
+      <tr>
+        <td>Creating a Separate Page in Wiki for Elicitation Questions</td>
+        <td>Documentation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/69">#69</a></td>
       </tr>
     </tbody>
   </table>
