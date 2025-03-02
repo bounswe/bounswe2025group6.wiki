@@ -25,5 +25,14 @@
 - **Successful Registration**: Ahmet is shown a confirmation message like “Account successfully created! Welcome, Ahmet!” and redirected to the dashboard where he can begin meal planning, tracking nutrition, and exploring recipes.  
 - **Failed Registration**: If there are errors (e.g., invalid email or weak password), the system displays an error message prompting Ahmet to fix the issue (e.g., “Invalid email format” or “Password must be at least 8 characters with one uppercase letter, one lowercase letter, and one number”).
 
+## **Requirements Covered**
+- **1.1.1: Registration & Login**  
+  - **1.1.1.1.1** Users shall be able to register using a unique username, a valid email address, and a secure password.  
+  - **1.1.1.1.2** User passwords shall comply with security standards, including a minimum length of 8 characters, including at least one uppercase letter, one lowercase letter, and one number.  
+  - **1.1.1.1.3** Users shall accept the Terms of Use and Privacy Policy to complete registration.  
+- **1.1.3: User Types and Permissions** 
+  - **1.1.3.1.1** Users shall be able to register.  
+  - **1.1.3.1.2** Users shall be able to see Terms of Use and Privacy Policy.
+
 ## **Mockups**  
 ![User Register](https://github.com/user-attachments/assets/833d2eaa-35ce-4661-b4d6-fab3f931c66e)
