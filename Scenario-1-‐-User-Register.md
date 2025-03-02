@@ -11,7 +11,7 @@ Ahmet needs to register to access personalized meal plans, recipes, and nutritio
 
 ## **Precondition**  
 - Ahmet is not yet registered on the platform.  
-- The user type toggle is set to “Personal User,” which needs to be confirmed before proceeding.
+- The user type toggle is set to “Personal User” which needs to be confirmed before proceeding.
 
 ## **Flow of Events**  
 1. Ahmet visits the platform's homepage and ensures the user type toggle is set to “Personal User” (default).  
