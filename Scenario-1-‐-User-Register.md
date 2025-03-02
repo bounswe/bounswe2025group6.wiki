@@ -31,8 +31,8 @@
   - **1.1.1.1.2** User passwords shall comply with security standards, including a minimum length of 8 characters, including at least one uppercase letter, one lowercase letter, and one number.  
   - **1.1.1.1.3** Users shall accept the Terms of Use and Privacy Policy to complete registration.  
 - **1.1.3: User Types and Permissions** 
-  - **1.1.3.1.1** Users shall be able to register.  
-  - **1.1.3.1.2** Users shall be able to see Terms of Use and Privacy Policy.
+  - **1.1.3.1.1.1** Users shall be able to see Terms of Use and Privacy Policy.
+  - **1.1.3.1.2.1** Users shall be able to register as a specific user type, including "Personal User".
 
 ## **Mockups**  
 ![User Register](https://github.com/user-attachments/assets/833d2eaa-35ce-4661-b4d6-fab3f931c66e)
