@@ -35,12 +35,8 @@
   - **1.1.1.1.3** Users shall accept the Terms of Use and Privacy Policy to complete registration.  
 
 - **1.1.3: User Types and Permissions**  
-  - **1.1.3.2.1** Users shall be able to register as a specific user type, including "Dietitian".  
-  - **1.1.3.2.2** Users shall be able to provide additional credentials relevant to their selected user type (e.g., dietitian's license number).  
-
-- **1.2.2: Nutrition Education**  
-  - **1.2.2.1** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.  
-  - **1.2.2.2** The system shall allow verified dietitians to respond to user questions on the Q&A page, with their answers highlighted or prioritized.  
+  - **1.1.3.2.2.1** Users shall be able to register as a specific user type, including "Dietitian".  
+  - **1.1.3.2.2.2** Users shall be able to provide additional credentials relevant to their selected user type (e.g., dietitian's license number).  
 
 ## **Mockups**  
 ![Image Not Implemented](https://github.com/user-attachments/assets/ef12b203-f114-48f9-9fb2-7d4c5d95d509)  
