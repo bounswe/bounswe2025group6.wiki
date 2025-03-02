@@ -64,34 +64,57 @@
 ### **1.1.3 User Types and Permissions**
 
  - #### **1.1.3.1 Non Registered User Permissions**
-   - #### **1.1.3.1.1 Common User Permissions (All users)**
-     - 1.1.3.1.1.1 Users shall be able to see Terms of Use and Privacy Policy.
-   - #### **1.1.3.1.2 Personal User Permissions**
-      - 1.1.3.1.2.1 Users shall be able to register as a specific user type, including "Personal User".
-   - #### **1.1.3.1.3 Dietitian User Permissions**
-      - 1.1.3.1.3.1 Users shall be able to register as a specific user type, including "Dietitian".
-      - 1.1.3.1.3.2 Users shall be able to provide additional credentials relevant to their selected user type (e.g., dietitian's license number).
-   - #### **1.1.3.1.4 Market User Permissions**
-      - 1.1.3.1.4.1 Users shall be able to register as a specific user type, including "Market".
-      - 1.1.3.1.4.2 Users shall be able to provide additional credentials relevant to their selected user type (e.g., market's license number).
+   - 1.1.3.1.1 Non-registered users shall be able to register.
+   - 1.1.3.1.2 Non-registered users shall be able to see Terms of Use and Privacy Policy.
+   - 1.1.3.1.3 Non-registered users shall be able to browse a limited selection of recipes, nutrition tips, and the local resource directory.
 
  - #### **1.1.3.2 Registered User Permissions**
-   
-      - 1.1.3.2.1.1 Users shall be able to browse recipes, nutrition tips, and the local resource directory.  
-      - 1.1.3.2.1.2 Users shall be able to comment, rate, or upload content.  
-      - 1.1.3.2.1.3 Users shall be able to create, edit, and delete personal meal plans.  
-      - 1.1.3.2.1.4 Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
-      - 1.1.3.2.1.5 Users shall be able to bookmark recipes and meal plans.  
-      - 1.1.3.2.1.6 Users shall be able to comment on and rate recipes.  
-      - 1.1.3.2.1.7 Users shall be able to access nutrition tips based on dietary preferences.
-      - 1.1.3.2.1.8 Users shall have the option to delete their account via their profile settings.
+   - 1.1.3.2.1.1 Shall have all non-registered user permissions.
+   - 1.1.3.2.1.2 Registered users shall be able to browse recipes, nutrition tips, and the local resource directory.
+   - 1.1.3.2.1.3 Registered users shall be able to comment, rate, or upload content. 
+   - 1.1.3.2.1.3 Users shall have the option to delete their account via their profile settings.
 
- - #### **1.1.3.3 Admin Permissions** _(Includes Registered User privileges)_
+   - #### **1.1.3.2.1 Registered User Roles**
+     - #### **1.1.3.2.1.1 Standard User**
+       - 1.1.3.2.1.1.1 Shall have all general registered user permissions.
+       - 1.1.3.2.1.1.2 Shall be able to participate in community discussions.
+       - 1.1.3.2.1.1.3 Shall be able to create, edit, and delete personal meal plans.  
+       - 1.1.3.2.1.1.4 Shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
+       - 1.1.3.2.1.1.5 Shall be able to bookmark recipes and meal plans.  
+       - 1.1.3.2.1.1.6 Shall be able to comment on and rate recipes.  
+       - 1.1.3.2.1.1.7 Shall be able to access nutrition tips based on dietary preferences.
 
-   - 1.1.3.3.1 Users shall be able to manage user accounts, including removing or banning accounts when necessary.  
-   - 1.1.3.3.2 Users shall be able to approve, edit, or remove user-generated content.  
-   - 1.1.3.3.3 Users shall be able to update local resource listings (food banks, farmers' markets).  
-   - 1.1.3.3.4 Users shall be able to manage reported content and user issues.
+     - #### **1.1.3.2.1.2 Dietitian**
+       - 1.1.3.2.1.2.1 Shall have all Standard User permissions.
+       - 1.1.3.2.1.2.2 Shall be able to provide verified nutrition advice.
+       - 1.1.3.2.1.2.3 Shall have access to a professional dietitian dashboard for managing clients.
+       - 1.1.3.2.1.2.4 Shall be able to create, edit, and delete meal plans.
+       - 1.1.3.2.1.2.5 Shall be able to create, edit, and delete recipes.
+
+     - #### **1.1.3.2.1.3 Home Cook**
+       - 1.1.3.2.1.3.1 Shall have all Standard User permissions.
+       - 1.1.3.2.1.3.2 Shall be able to submit recipes for featured recognition.
+       - 1.1.3.2.1.3.3 Shall be able to provide cooking tips and reviews.
+       - 1.1.3.2.1.3.4 Shall be able to create, edit, and delete meal plans.
+       - 1.1.3.2.1.3.5 Shall be able to create, edit, and delete recipes.
+       - 1.1.3.2.1.3.6 Shall have an experience field to indicate cooking expertise level.
+
+     - #### **1.1.3.2.1.4 Market User**
+       - 1.1.3.2.1.4.1 Shall have all have all general registered user permissions.
+       - 1.1.3.2.1.4.2 Shall be able to list available products or ingredients.
+       - 1.1.3.2.1.4.3 Shall be able to manage inventory and pricing.
+
+     - #### **1.1.3.2.1.5 Market Manager**
+       - 1.1.3.2.1.5.1 Shall have all Market User permissions.
+       - 1.1.3.2.1.5.2 Shall be able to manage multiple vendors.
+       - 1.1.3.2.1.5.3 Shall be able to approve or remove product listings.
+
+ - #### **1.1.3.3 Admin Permissions**
+   - 1.1.3.3.1 Shall have all have all general registered user permissions.
+   - 1.1.3.3.2 Users shall be able to manage user accounts, including removing or banning accounts when necessary.  
+   - 1.1.3.3.3 Users shall be able to approve, edit, or remove user-generated content.  
+   - 1.1.3.3.4 Users shall be able to update local resource listings (food banks, farmers' markets).  
+   - 1.1.3.3.5 Users shall be able to manage reported content and user issues.
 
 ----------
 
