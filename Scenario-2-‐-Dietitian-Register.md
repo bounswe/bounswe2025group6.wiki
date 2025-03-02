@@ -4,10 +4,10 @@
 - Dietitian Registration
 
 ## **User Profile**  
-Dr. Yıldız is a 40-year-old registered dietitian with over 10 years of experience in helping clients improve their nutrition and overall health. She is passionate about leveraging technology to assist a larger number of individuals in achieving their health goals through proper meal planning and diet advice.
+- Dr. Yıldız is a 40-year-old registered dietitian with over 10 years of experience in helping clients improve their nutrition and overall health. She is passionate about leveraging technology to assist a larger number of individuals in achieving their health goals through proper meal planning and diet advice.
 
 ## **Use Case**  
-Dr. Yıldız needs to register on the platform as a dietitian to offer nutritional guidance, create meal plans, and assist clients with their dietary needs.
+- Dr. Yıldız needs to register on the platform as a dietitian to offer nutritional guidance, create meal plans, and assist clients with their dietary needs.
 
 ## **Precondition**  
 - Dr. Yıldız has a document that proves her education and qualifications as a certified dietitian.  
