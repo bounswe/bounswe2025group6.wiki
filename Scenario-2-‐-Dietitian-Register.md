@@ -27,7 +27,21 @@
 - **Failed Registration**:  
   - If any field is missing or incomplete, the system will display an error message: "Please fill in all required fields".  
   - If the uploaded license number is not correct, the system will want the user with the message "Incorrect license number". 
-  
+
+## **Requirements Covered**
+- **1.1.1: Registration & Login**  
+  - **1.1.1.1.1** Users shall be able to register using a unique username, a valid email address, and a secure password.  
+  - **1.1.1.1.2** User passwords shall comply with security standards, including a minimum length of 8 characters, including at least one uppercase letter, one lowercase letter, and one number.  
+  - **1.1.1.1.3** Users shall accept the Terms of Use and Privacy Policy to complete registration.  
+
+- **1.1.3: User Types and Permissions**  
+  - **1.1.3.2.1** Users shall be able to register as a specific user type, including "Dietitian".  
+  - **1.1.3.2.2** Users shall be able to provide additional credentials relevant to their selected user type (e.g., dietitian's license number).  
+
+- **1.2.2: Nutrition Education**  
+  - **1.2.2.1** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.  
+  - **1.2.2.2** The system shall allow verified dietitians to respond to user questions on the Q&A page, with their answers highlighted or prioritized.  
+
 ## **Mockups**  
 ![Image Not Implemented](https://github.com/user-attachments/assets/ef12b203-f114-48f9-9fb2-7d4c5d95d509)  
 
