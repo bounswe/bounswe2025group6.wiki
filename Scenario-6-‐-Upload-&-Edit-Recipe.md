@@ -33,8 +33,8 @@
 ## **Requirements Covered**
 
 - **1.1.3: User Types and Permissions**  
-  - **1.1.3.2.4** Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
-  - **1.1.3.2.6** Users shall be able to comment on and rate recipes.
+  - **1.1.3.2.1.4** Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
+  - **1.1.3.2.1.6** Users shall be able to comment on and rate recipes.
 
 - **1.2.3: Community Recipe Sharing**  
   - **1.2.3.1** The system shall allow users to upload recipes.  
