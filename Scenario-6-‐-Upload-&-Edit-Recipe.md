@@ -4,10 +4,10 @@
 - Recipe Upload and Editing
 
 ## **User Profile**  
-Hilal is a 21 year old electrical engineer who enjoys cooking in her free time. She loves experimenting with recipes and sharing her creations online. Today, she wants to upload her recipe for Mücver (Turkish zucchini fritters) to the platform. After publishing, Hilal sees a comment from one of her friends mentioning that the recipe could use a bit more salt. She decides to edit and update the recipe based on the feedback.
+- Hilal is a 21 year old electrical engineer who enjoys cooking in her free time. She loves experimenting with recipes and sharing her creations online. Today, she wants to upload her recipe for Mücver (Turkish zucchini fritters) to the platform. After publishing, Hilal sees a comment from one of her friends mentioning that the recipe could use a bit more salt. She decides to edit and update the recipe based on the feedback.
 
 ## **Use Case**  
-Hilal needs to upload her Mücver recipe and then edit it to adjust the salt quantity to ensure it tastes just right for others.
+- Hilal needs to upload her Mücver recipe and then edit it to adjust the salt quantity to ensure it tastes just right for others.
 
 ## **Precondition**  
 - Hilal is a registered user and is logged into the platform.  
@@ -30,6 +30,8 @@ Hilal needs to upload her Mücver recipe and then edit it to adjust the salt qua
 - **Successful Edit**: The system displays a confirmation message like “Your recipe has been updated successfully”.  
 - **Failed Upload/Edit**: If there are any issues (e.g., missing ingredients or upload errors), the system displays an error message prompting Hilal to fix the issue (e.g., “Please provide a valid image” or “All ingredient fields must be filled”).
 
-## **Mockups**  
-![Image Not Implemented](https://example.com/recipe-upload-mockup-web.png)  
-![Image Not Implemented](https://example.com/recipe-upload-mockup-mobile.png)
+## **Mockups** 
+### Upload a Recipe
+![Upload Recipe](https://github.com/user-attachments/assets/7fb71776-6763-4293-bf10-1b5190a6ab10)
+### Edit a Recipe
+![Edit Recipe](https://github.com/user-attachments/assets/b3cba1bf-0c5e-43dd-9e18-745afa4f05f8)
