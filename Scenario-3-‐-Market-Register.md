@@ -30,5 +30,4 @@ Ahmet needs to register as a **Market** on the platform to manage his store’s 
   - If the uploaded document number cannot be verified, the system will show: "Document verification failed. Please upload a valid market registration document number."  
   
 ## **Mockups**  
-![Image Not Implemented](https://example.com/market-user-registration-mockup-web.png)  
-![Image Not Implemented](https://example.com/market-user-registration-mockup-mobile.png)
+![Image Not Implemented](https://github.com/user-attachments/assets/eaa333a5-ff72-41e8-937e-c7f6a630ce68)  
