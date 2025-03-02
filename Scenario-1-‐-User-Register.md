@@ -4,7 +4,7 @@
 - User Registration
 
 ## **User Profile**  
-Ahmet Demir is a 32-year-old marketing executive from Istanbul who struggles to maintain a healthy lifestyle due to his demanding career. He’s passionate about fitness and wants to improve his nutrition to match his goals, such as muscle gain and energy enhancement. Ahmet seeks an easy-to-use platform to help plan meals and track his diet.
+Ahmet is a 32-year-old marketing executive from Istanbul who struggles to maintain a healthy lifestyle due to his demanding career. He’s passionate about fitness and wants to improve his nutrition to match his goals, such as muscle gain and energy enhancement. Ahmet seeks an easy-to-use platform to help plan meals and track his diet.
 
 ## **Use Case**  
 Ahmet needs to register to access personalized meal plans, recipes, and nutrition tracking features tailored to his fitness goals.
