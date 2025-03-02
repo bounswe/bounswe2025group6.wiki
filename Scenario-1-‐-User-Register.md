@@ -4,10 +4,10 @@
 - User Registration
 
 ## **User Profile**  
-Ahmet is a 32-year-old marketing executive from Istanbul who struggles to maintain a healthy lifestyle due to his demanding career. He’s passionate about fitness and wants to improve his nutrition to match his goals, such as muscle gain and energy enhancement. Ahmet seeks an easy-to-use platform to help plan meals and track his diet.
+- Ahmet is a 32-year-old marketing executive from Istanbul who struggles to maintain a healthy lifestyle due to his demanding career. He’s passionate about fitness and wants to improve his nutrition to match his goals, such as muscle gain and energy enhancement. Ahmet seeks an easy-to-use platform to help plan meals and track his diet.
 
 ## **Use Case**  
-Ahmet needs to register to access personalized meal plans, recipes, and nutrition tracking features tailored to his fitness goals.
+- Ahmet needs to register to access personalized meal plans, recipes, and nutrition tracking features tailored to his fitness goals.
 
 ## **Precondition**  
 - Ahmet is not yet registered on the platform.  
@@ -26,5 +26,4 @@ Ahmet needs to register to access personalized meal plans, recipes, and nutritio
 - **Failed Registration**: If there are errors (e.g., invalid email or weak password), the system displays an error message prompting Ahmet to fix the issue (e.g., “Invalid email format” or “Password must be at least 8 characters with one uppercase letter, one lowercase letter, and one number”).
 
 ## **Mockups**  
-![Image Not Implemented](https://example.com/registration-mockup-web.png)  
-![Image Not Implemented](https://example.com/registration-mockup-mobile.png)
+![User Register](https://github.com/user-attachments/assets/833d2eaa-35ce-4661-b4d6-fab3f931c66e)
