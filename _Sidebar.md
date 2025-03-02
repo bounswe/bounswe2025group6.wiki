@@ -41,6 +41,11 @@
   - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
 
+# 👩‍💼 User Scenarios
+  - [Scenario 1 - User Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-1-%E2%80%90-User-Register)
+  - [Scenario 2 - Dietitian Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-2-%E2%80%90-Dietitian-Register)
+  - [Scenario 3 - Market Register]()
+  - [Scenario 4 - User Login](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-4-%E2%80%90-Log-in)
   
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
