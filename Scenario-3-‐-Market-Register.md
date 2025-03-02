@@ -28,6 +28,26 @@
 - **Failed Registration**:  
   - If any field is missing or incomplete, the system will display an error message: "Please fill in all required fields."  
   - If the uploaded document number cannot be verified, the system will show: "Document verification failed. Please upload a valid market registration document number."  
-  
+
+## **Requirements Covered**
+- **1.1.1: Registration & Login**  
+  - **1.1.1.1.1** Users shall be able to register using a unique username, a valid email address, and a secure password.  
+  - **1.1.1.1.2** User passwords shall comply with security standards, including a minimum length of 8 characters, including at least one uppercase letter, one lowercase letter, and one number.  
+  - **1.1.1.1.3** Users shall accept the Terms of Use and Privacy Policy to complete registration.  
+
+- **1.1.3: User Types and Permissions**  
+  - **1.1.3.2.3.1** Users shall be able to register as a **Market** user type.  
+  - **1.1.3.2.3.2** Users shall be able to provide official certification details for validation during the registration process.
+
+- **1.2.1: Budget Grocery Search & Comparison**  
+  - **1.2.1.1** The system shall allow users to search for grocery products across multiple retailers by category, name, or price.  
+  - **1.2.1.2** The system shall allow users to compare the prices of grocery products among retailers.  
+  - **1.2.1.3** The system shall update real-time stock availability for each product.  
+  - **1.2.1.4** The system shall display real-time pricing data for each product.  
+
+- **1.2.3: Community Recipe Sharing**  
+  - **1.2.3.2** The system shall allow users to share grocery-related information, including products and promotions, with platform users.  
+  - **1.2.3.5** The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen information, and market-specific prices.  
+
 ## **Mockups**  
 ![Image Not Implemented](https://github.com/user-attachments/assets/eaa333a5-ff72-41e8-937e-c7f6a630ce68)  
