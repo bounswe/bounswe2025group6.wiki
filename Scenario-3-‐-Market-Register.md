@@ -36,8 +36,9 @@
   - **1.1.1.1.3** Users shall accept the Terms of Use and Privacy Policy to complete registration.  
 
 - **1.1.3: User Types and Permissions**  
-  - **1.1.3.2.3.1** Users shall be able to register as a **Market** user type.  
-  - **1.1.3.2.3.2** Users shall be able to provide official certification details for validation during the registration process.
+  - 1.1.3.1.1.1 Users shall be able to see Terms of Use and Privacy Policy.
+  - 1.1.3.1.4.1 Users shall be able to register as a specific user type, including "Market".
+  - 1.1.3.1.4.2 Users shall be able to provide additional credentials relevant to their selected user type (e.g., market's license number).
 
 - **1.2.1: Budget Grocery Search & Comparison**  
   - **1.2.1.1** The system shall allow users to search for grocery products across multiple retailers by category, name, or price.  
