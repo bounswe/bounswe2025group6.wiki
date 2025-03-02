@@ -4,10 +4,10 @@
 - User Deletion
 
 ## **User Profile**  
-Emma is a 35-year-old graphic designer from Berlin who has been using the platform to track her meals. However, she has decided to stop using the service due to personal reasons and wants to delete her account.
+- Emma is a 35-year-old graphic designer from Berlin who has been using the platform to track her meals. However, she has decided to stop using the service due to personal reasons and wants to delete her account.
 
 ## **Use Case**  
-Emma needs to delete her account from the platform to ensure her personal information and data are removed.
+- Emma needs to delete her account from the platform to ensure her personal information and data are removed.
 
 ## **Precondition**  
 - Emma is already registered and logged into the platform.  
@@ -27,5 +27,5 @@ Emma needs to delete her account from the platform to ensure her personal inform
 - **Failed Deletion**: If there is an issue (e.g., incorrect password or system error), the system displays an error message prompting Emma to retry or contact support.
 
 ## **Mockups**  
-![Image Not Implemented](https://example.com/deletion-mockup-web.png)  
-![Image Not Implemented](https://example.com/deletion-mockup-mobile.png)
+![User deletion](https://github.com/user-attachments/assets/4ec7b93a-01b4-4fee-b2f5-cb77ba6f0928)
+
