@@ -30,6 +30,28 @@
 - **Successful Edit**: The system displays a confirmation message like “Your recipe has been updated successfully”.  
 - **Failed Upload/Edit**: If there are any issues (e.g., missing ingredients or upload errors), the system displays an error message prompting Hilal to fix the issue (e.g., “Please provide a valid image” or “All ingredient fields must be filled”).
 
+## **Requirements Covered**
+
+- **1.1.3: User Types and Permissions**  
+  - **1.1.3.2.4** Users shall be able to upload, edit, and delete personal recipes with cost breakdowns.  
+  - **1.1.3.2.6** Users shall be able to comment on and rate recipes.
+
+- **1.2.3: Community Recipe Sharing**  
+  - **1.2.3.1** The system shall allow users to upload recipes.  
+  - **1.2.3.2** The system shall allow users to share recipes.  
+  - **1.2.3.3** The system shall provide step-by-step guides for meal preparation for each recipe.  
+  - **1.2.3.4** The system shall display detailed cost breakdowns per serving for each recipe.  
+  - **1.2.3.5** The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen information, and market-specific prices.  
+  - **1.2.3.6** The system shall allow users to edit their uploaded recipes after publication.  
+  - **1.2.3.7** The system shall notify users when their recipe has been successfully uploaded or edited.
+
+- **1.2.5: Image Handling and Media Uploads**  
+  - **1.2.5.1** The system shall allow users to upload images for their recipes.  
+  - **1.2.5.2** The system shall ensure that images are correctly displayed with recipe details.
+
+- **2.2: Security and Privacy**  
+  - **2.2.1** Passwords shall be stored securely using hashing. (Security for user accounts to ensure recipe uploads are protected.)  
+
 ## **Mockups** 
 ### Upload a Recipe
 ![Upload Recipe](https://github.com/user-attachments/assets/7fb71776-6763-4293-bf10-1b5190a6ab10)
