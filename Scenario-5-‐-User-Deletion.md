@@ -39,7 +39,7 @@
   - **1.1.2.1.16** If the account deletion fails, the system shall display an error message and provide an option to retry or contact support.  
 
 - **1.1.3: User Types and Permissions**  
-  - **1.1.3.2.8** Registered users shall have the option to delete their account via their profile settings.  
+  - **1.1.3.2.1.8** Registered users shall have the option to delete their account via their profile settings.  
 
 - **2.2: Security and Privacy**  
   - **2.2.5** The system shall securely remove all personal information from the platform’s database upon account deletion to ensure user privacy.  
