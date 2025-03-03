@@ -53,6 +53,9 @@
   - [Scenario 9 - Community Forum](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-9:-Community-Forum-Interaction)
   - [Scenario 10 - Recipe Discovery & Filter](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-10:-Recipe-Discovery-and-Filtering)
   - [Scenario 11 - Local Food Discovery](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-11:-Local-Food-Resource-Discovery)
+  - [Scenario 12 - Nutritional Guidance Interaction](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-12:-Nutritional-Guidance-Interaction)
+
+
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
