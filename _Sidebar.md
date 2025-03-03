@@ -55,6 +55,7 @@
   - [Scenario 11 - Local Food Discovery](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-11:-Local-Food-Resource-Discovery)
   - [Scenario 12 - Nutritional Guidance Interaction](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-12:-Nutritional-Guidance-Interaction)
   - [Scenario 13 - Market Inventory Management](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-13:-Market-Inventory-Management)
+  - [Scenario 14 - Profile Management and Preference Settings](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-14:-Profile-Management-and-Preference-Settings)
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
