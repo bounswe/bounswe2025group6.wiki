@@ -1,6 +1,4 @@
 # 👥 Team Members
-
-
   - [Ahmet Hacıoğlu](Ahmet-Hacıoğlu)
   - [Ahmet Selçuk Ersoy](Ahmet-Selçuk-Ersoy)
   - [Ali Gökçek](Ali-Gökçek)
@@ -43,7 +41,7 @@
 
 # 👩‍💼 **User Scenarios**  
 <details>
-  <summary><h3>Click to Expand ⬇️</h3></summary>
+  <summary>Click to Expand ⬇️</summary>
 
   - [Scenario 1 - User Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-1-%E2%80%90-User-Register)
   - [Scenario 2 - Dietitian Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-2-%E2%80%90-Dietitian-Register)
