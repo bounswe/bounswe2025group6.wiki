@@ -142,21 +142,17 @@
   - 1.2.2.3: The system shall allow verified dietitians to rate uploaded recipe based on nutrition values.
 
 - ### **1.2.3 Community Recipe Sharing**
-  - ⁠1.2.3.1: The system shall allow users to upload recipes.
-  - 1.2.3.2: The system shall allow users to share recipes.
-  - 1.2.3.3: The system shall provide step-by-step guides for meal preparation for each recipe.
-  - ⁠1.2.3.4: The system shall display detailed cost breakdowns per serving for each recipe.
-  - 1.2.3.5: The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen 
+  - 1.2.3.1: The system shall provide step-by-step guides for meal preparation for each recipe.
+  - ⁠1.2.3.2: The system shall display detailed cost breakdowns per serving for each recipe.
+  - 1.2.3.3: The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen 
 information, and market-specific prices
-  - 1.2.3.6 The system shall allow users to edit their uploaded recipes after publication.  
-  - 1.2.3.7 The system shall notify users when their recipe has been successfully uploaded or edited.
+  - 1.2.3.4 The system shall notify users when their recipe has been successfully uploaded or edited.
 - ### **1.2.4 Meal Planning**
-  - 1.2.4.1: The system shall allow users to create daily meal plans.
-  - 1.2.4.2: The system shall offer meal plans according to the user preferences and budget.
-  - 1.2.4.3: If a user has selected a meal plan, the system shall display their current meal plan.
-  - 1.2.4.4: The system shall offer an option to filter through possible meal plans.
-  - 1.2.4.5: The system shall generate consolidated shopping lists based on the selected meal plans.
-  - 1.2.4.6: The system shall calculate and display the estimated total cost of the meal plan and the associated shopping list.
+  - 1.2.4.1: The system shall offer meal plans according to the user preferences and budget.
+  - 1.2.4.2: If a user has selected a meal plan, the system shall display their current meal plan.
+  - 1.2.4.3: The system shall offer an option to filter through possible meal plans.
+  - 1.2.4.4: The system shall generate consolidated shopping lists based on the selected meal plans.
+  - 1.2.4.5: The system shall calculate and display the estimated total cost of the meal plan and the associated shopping list.
 - ### **1.2.5: Image Handling and Media Uploads**  
   - **1.2.5.1** The system shall allow users to upload images for their recipes.  
   - **1.2.5.2** The system shall ensure that images are correctly displayed with recipe details.
