@@ -51,8 +51,8 @@
   - [Scenario 7 - Weekly Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-7:-Weekly-Meal-Planning)
   - [Scenario 8 - Grocery Price Comparison](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-8:-Grocery-Price-Comparison)
   - [Scenario 9 - Community Forum](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-9:-Community-Forum-Interaction)
-  - [Scenario 10 - Recipe Discovery&Filter](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-10:-Recipe-Discovery-and-Filtering)
-
+  - [Scenario 10 - Recipe Discovery & Filter](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-10:-Recipe-Discovery-and-Filtering)
+  - [Scenario 11 - Local Food Discovery](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-11:-Local-Food-Resource-Discovery)
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
