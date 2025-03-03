@@ -1,9 +1,9 @@
 
-# **Glossary(Draft!!)**
+# **Glossary**
 
-* ????meal planner: A concept that system provides to the user for a day? or for a meal?
-* ???allergen information????
-* ??Budget Grocery?? 
+-   **Meal Planner:** A system feature that helps users organize their meals for a specific period, such as a day, a week, or a custom timeframe, by selecting and scheduling recipes.
+-   **Allergen Information:** A detailed list of potential allergens present in ingredients and recipes, helping users with dietary restrictions avoid harmful substances.
+-   **Budget Grocery:** A category of groceries that are affordable and cost-effective, offering budget-friendly ingredient options for meals.
 - **Large Grocery Markets:** Big supermarket chains that offer a wide range of food products and ingredients.
 - **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
 - **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
@@ -19,7 +19,15 @@
 - **Profile Page:** A section where registered users can view and modify their personal details and settings.  
 - **Ingredient Lists:** A list of ingredients required for a specific recipe.
 - **Comment:** A textual response to a recipe, market or meal added by registered users.
-- **Q&A Page:** A community-driven platform within the system where users can post nutrition-related questions and receive answers from verified dietitians.  
+- **Q&A Page:** A community-driven platform within the system where users can post nutrition-related questions and receive answers from verified dietitians.
+-   **Standard User:** A general user with basic access to the platform, such as viewing content, saving recipes, and tracking meals.
+-   **Home Cook:** A user who prepares meals at home and may contribute recipes to the platform. Can also use meal planning tools and interact with other users.
+-   **Market User:** A user who operates under a market account, such as a market worker or vendor, responsible for managing inventory, processing orders, and assisting customers within the marketplace.
+-   **Market Manager:** A user responsible for managing a marketplace, including product listings, inventory, and orders. May also interact with suppliers and customers.
+-   **Admin:** A user with the highest level of access, responsible for managing users, content, permissions, and overall platform settings.
+-   **Account:** A user profile that stores personal information, preferences, and access permissions based on the assigned role.
+-   **Recipe:** A structured set of instructions for preparing a dish, including ingredients, quantities, and cooking steps.
+-   **Meal Plan:** A scheduled selection of meals over a specific period, designed for dietary goals, convenience, or budgeting. May be created by users or dietitians.
 
 
 # **1. Functional Requirements**
