@@ -49,6 +49,8 @@
   - [Scenario 5 - User Deletion](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-5-%E2%80%90-User-Deletion)
   - [Scenario 6 - Upload & Edit Recipe](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-6-%E2%80%90-Upload-&-Edit-Recipe)
   - [Scenario 7 - Weekly Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-7:-Weekly-Meal-Planning)
+  - [Scenario 8 - Grocery Price Comparison](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-8:-Grocery-Price-Comparison)
+
 # 📁 Resources
   - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
