@@ -52,9 +52,9 @@ Participants:
 | 2 | Add notes of meeting 2 | Özgür Savaşçıoğlu | Ahmet Hacıoğlu | 24.2.2025 | [#44](https://github.com/bounswe/bounswe2025group6/issues/44) |
 | 3 | Discuss the agenda of the upcoming meeting | Muhammed Ekinci | Seyit Mustafa Demir | 27.02.2025 | [#55](https://github.com/bounswe/bounswe2025group6/issues/55) |
 | 4 | Create agenda template | Ahmet Selcuk Ersoy | Ali Gokcek | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
-| 5 | GitHub group page Discussions tab template update | Ali Gokcek | Ahmet Selcuk Ersoy | TBD  | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 5 | GitHub group page Discussions tab template update | Ali Gokcek | Ahmet Selcuk Ersoy | 25.02.2025  | [#47](https://github.com/bounswe/bounswe2025group6/issues/47) |
 | 6 | Create draft functional requirements | Özgür Savaşçıoğlu | Cem Sarpkaya, Seyit Mustafa Demir | 26.02.2025 | [#45](https://github.com/bounswe/bounswe2025group6/issues/45) |
 | 7 | Prepare draft user scenarios for the project | Ahmet Hacıoğlu | Celil Özkan | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
-| 8 | Create draft elicitation questions | Bahadir Demirel | Ali Gokcek | TBD | [#TBD](https://github.com/bounswe/bounswe2025group6/issues/) |
+| 8 | Create draft elicitation questions | Bahadir Demirel | Ali Gokcek | 27.02.2025 | [#65](https://github.com/bounswe/bounswe2025group6/issues/65) |
 | 9 | Create draft non-functional requirements | Ahmet Selcuk Ersoy | Muhammed Ekinci | 27.02.2025 | [#49](https://github.com/bounswe/bounswe2025group6/issues/49) |
 | 10 | Update glossary | Muhammed Ekinci | Özgür Savaşçıoğlu | 03.03.2025 | [#63](https://github.com/bounswe/bounswe2025group6/issues/63) |
