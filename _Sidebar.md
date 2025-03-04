@@ -16,6 +16,7 @@
   - [Meeting Agenda 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-1)
   - [Meeting Agenda 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-2)
   - [Meeting Agenda 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-3)
+  - [Meeting Agenda 4](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-4)
 # 📅 Meeting Notes
   - [Meeting Notes 1 (16.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
   - [Meeting Notes 2 (24.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
