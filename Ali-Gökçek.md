@@ -112,7 +112,7 @@ Outside of coding, I enjoy:
 </details>
 
 <details>
-  <summary>📅 Week 2</summary>
+  <summary>📅 Week 3</summary>
   <table>
     <thead>
       <tr>
