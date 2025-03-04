@@ -154,7 +154,6 @@ information, and market-specific prices
   - 1.2.4.4: The system shall generate consolidated shopping lists based on the selected meal plans.
   - 1.2.4.5: The system shall calculate and display the estimated total cost of the meal plan and the associated shopping list.
 - ### **1.2.5: Image Handling and Media Uploads**  
-  - **1.2.5.1** The system shall allow users to upload images for their recipes.  
   - **1.2.5.2** The system shall ensure that images are correctly displayed with recipe details.
 ----------
 
