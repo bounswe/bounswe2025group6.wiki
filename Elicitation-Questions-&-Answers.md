@@ -49,15 +49,15 @@
 12. We have constructed the following user structure:
   - User roles:** Non-registered user, registered user, admin.
   - User types:** Experienced cook, home cook, dietitian, or casual user (all falling under the user entity).
-  - Market types:** Local market account (BUKOOP), farmer’s market account, supermarket account (e.g., A101, Bim) – all considered market entities.  
+
     Is this user structure acceptable?  
     - It seems suitable.
     - Dietitians should upload a verification document for validation. Pretend it as validated
-    - Market admins are also should be pretended as valid
+    
 13. How detailed should the registration process be? For example, should a market owner be required to provide an identification number?  
     - Pretend it as someone verified them
 14. Should we include a password reset system that utilizes email verification?  
-    - It would be a good feautre
+    - It would be a good feature
 15. Which information and features should a dietitian’s personal page include (e.g., name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, website link)?
     - Well suitable
 16. Should there be a reviewer role (for example, dietitians reviewing home cooks)?
