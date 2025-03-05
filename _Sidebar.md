@@ -49,9 +49,9 @@
 
   - [Scenario 1 - User Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-1-%E2%80%90-User-Register)
   - [Scenario 2 - Dietitian Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-2-%E2%80%90-Dietitian-Register)
-  - [Scenario 3 - Market Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-3-%E2%80%90-Market-Register)
+  - [Scenario 3 - DELETED WILL BE REPLACED]()
   - [Scenario 4 - User Login](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-4-%E2%80%90-User-Login)
-  - [Scenario 5 - DELETED WILL BE REPLACED]()
+  - [Scenario 5 - User Deletion](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-5-%E2%80%90-User-Deletion)
   - [Scenario 6 - Upload & Edit Recipe](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-6-%E2%80%90-Upload-&-Edit-Recipe)
   - [Scenario 7 - Weekly Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-7:-Weekly-Meal-Planning)
   - [Scenario 8 - Grocery Price Comparison](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-8:-Grocery-Price-Comparison)
