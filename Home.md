@@ -49,6 +49,7 @@ Below are links to important resources to keep everyone informed and aligned:
   - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
   - [Lecture Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
   - [Lecture Notes 3](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-3)
+  - [Lecture Notes 4](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-4)
 - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices) - Team best practices.
 - [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, and branching strategies.
 - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources) - Resources we used during development processes.
