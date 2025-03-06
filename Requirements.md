@@ -130,21 +130,21 @@
 ## 1.2.1 Budget Grocery Search & Comparison
 - **1.2.1.1:** The system shall allow users to search for grocery products across multiple retailers by category, name or price.
 - **1.2.1.2:** The system shall allow users to compare the prices of grocery products among retailers.
-- **1.2.1.3:** The system shall update & display real-time stock availability for each product.
-- **1.2.1.5:** The system shall update & display real-time pricing data for each product.
+- **1.2.1.3:** The system shall update & display up-to-date stock availability for each product.
+- **1.2.1.5:** The system shall update & display up-to-date pricing data for each product.
 - **1.2.1.6:** The system shall allow users to filter search results based on dietary restrictions, special preferences, and budget limits.
 - **1.2.3.7:** The system shall maintain a searchable directory of local food banks, farmers' markets.
 
 ## 1.2.2 Nutrition Education
 - **1.2.2.1:** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.
-- **1.2.2.2:** The system shall allow verified dietitians to respond to user questions on the Q&A page, with their answers highlighted or prioritized
+- **1.2.2.2:** The system shall restrict responses to user questions on the Q&A page to verified dietitians only, with their answers highlighted or prioritized.
 - **1.2.2.3:** The system shall allow verified dietitians to rate uploaded recipe based on nutrition values.
 
 ## 1.2.3 Community Recipe Sharing
 - **1.2.3.1:** The system shall provide step-by-step guides for meal preparation for each recipe.
 - **1.2.3.2:** The system shall display detailed cost breakdowns per serving for each recipe.
 - **1.2.3.3:** The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen information, and market-specific prices
-- **1.2.3.4:** The system shall provide a ranking system that enables users to comment on and rate recipes.
+- **1.2.3.4:** The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty.
 - **1.2.3.5:** The system shall ensure that media are correctly displayed with recipe details.
 
 ## 1.2.4 Meal Planning
