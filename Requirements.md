@@ -73,7 +73,6 @@
  - #### **1.1.3.1 Non Registered User Permissions**
    - 1.1.3.1.1 Non-registered users shall be able to register.
    - 1.1.3.1.2 Non-registered users shall be able to see Terms of Use and Privacy Policy.
-   - 1.1.3.1.3 Non-registered users shall be able to browse a limited selection of recipes, nutrition tips, and the local resource directory.
 
  - #### **1.1.3.2 Registered User Permissions**
    - 1.1.3.2.1.1 Shall have all non-registered user permissions.
