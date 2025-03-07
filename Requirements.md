@@ -110,7 +110,7 @@
        - 1.1.3.2.1.2.3 Shall be able to provide cooking tips and reviews.
        - 1.1.3.2.1.2.4 Shall be able to create, edit, and delete meal plans.
        - 1.1.3.2.1.2.5 Shall have an experience field to indicate cooking expertise level.
-	   - 1.1.3.2.1.2.6 Shall gain the title of experienced cook if their recipes has average rating above 4 out of 5 and they have uploaded more than 20 recipes. 
+       - 1.1.3.2.1.2.6 Shall gain the title of experienced cook if they have uploaded more than 20 recipes. 
 
  - #### **1.1.3.3 Admin Permissions**
    - 1.1.3.3.1 Shall have all have all registered user permissions.
