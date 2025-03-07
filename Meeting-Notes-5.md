@@ -42,7 +42,7 @@
 | 1 | Create Use Case Diagrams | Celil, Ahmet            | TBD         | TBD    | TBD        |
 | 2 | Create Class Diagrams | Bahadır, Özgür, Muhammed, Seyit| TBD         | TBD    | TBD        |
 | 3 | Create Sequence Diagrams | Ali, Selçuk, Cem            | TBD         | TBD    | TBD        |
-| 5 | Update the user requirements document|| TBD         | TBD    | TBD        |
+| 5 | Update the user requirements document|Özgür| TBD         | TBD    | TBD        |
 | 6 | Add one user scenario and one mockup |   Everyone          | TBD         | TBD    | TBD        |
 
 ---
