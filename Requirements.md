@@ -8,7 +8,7 @@
 - **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
 - **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
 - **Shopping List:** A list generated for a selected meal, detailing the necessary ingredients.  
-- **Non-Registered User:** A guest user who can access limited features of the platform without signing up.  
+- **Non-Registered User:** A Non-Registered User refers to a visitor on the sign-in page who cannot access the platform's functionalities.
 - **Log In:** An action that allows users to pass the security phase and interact with the platform.  
 - **Registered User:** A signed-up member with access to personalized features like saving recipes and creating meal plans.  
 - **Dietitians:** Nutrition experts who provide guidance on healthy eating and verify nutrition-related content.  
@@ -65,7 +65,8 @@
      - 1.1.2.1.14 The system shall process the account deletion and remove all personal data upon successful deletion.
      - 1.1.2.1.15 The system shall display a confirmation message once the account is successfully deleted.
      - 1.1.2.1.16 If the account deletion fails, the system shall display an error message and provide an option to retry or contact support.
-	 - 1.1.2.1.17 Users shall be able to reset their password via email if they forget their current password.
+     - 1.1.2.1.17 Users shall be able to reset their password via email.
+     - 1.1.2.1.18 Registered users shall have a "Bookmarked Recipes" section in their profile.
 ----------
 
 ### **1.1.3 User Types and Permissions**
@@ -73,6 +74,7 @@
  - #### **1.1.3.1 Non Registered User Permissions**
    - 1.1.3.1.1 Non-registered users shall be able to register.
    - 1.1.3.1.2 Non-registered users shall be able to see Terms of Use and Privacy Policy.
+   - 1.1.3.1.3 Non-registered users shall be able to use forget password functionality. 
 
  - #### **1.1.3.2 Registered User Permissions**
    - 1.1.3.2.1.1 Shall have all non-registered user permissions.
@@ -91,6 +93,7 @@
    - 1.1.3.2.1.14 Registered users shall  be able to access nutrition tips based on dietary preferences.
    - 1.1.3.2.1.15 Registered users shall  gain the role of home cook if they provide 5 recipes that are approved by a dietitian user.
    - 1.1.3.2.16 Registered users shall  be able to ask questions on the Q&A page.
+
 
    - #### **1.1.3.2.1 Registered User Roles**
 
@@ -177,4 +180,4 @@
   - 2.2.6 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process. 
 ### **2.3 Usability and Accessibility**  
    - 2.3.1 There shall be a simple help section to assist users in navigating the platform.  
-   - 2.3.2 There shall be a FAQ page
+
