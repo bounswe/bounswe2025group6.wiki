@@ -45,6 +45,9 @@
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
   - [Elicitation Q&A](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers)
 
+# 🧱 Diagrams
+  - [Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/Class-Diagram-(Draft))
+
 # 👩‍💼 **User Scenarios**  
 <details>
   <summary>Click to Expand ⬇️</summary>
