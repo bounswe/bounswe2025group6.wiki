@@ -129,6 +129,12 @@ Outside of coding, I enjoy:
         <td>30 min</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/80">#80</a></td>
       </tr>
+      <tr>
+        <td>Contribute to User Scenarios</td>
+        <td>Documentation</td>
+        <td>1 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/93">#93</a></td>
+      </tr>
     </tbody>
   </table>
 </details>
