@@ -70,6 +70,8 @@
   - [Scenario 16 - Bookmark a Meal and Access it in Profile Page](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-16-%E2%80%90-Bookmark-a-Meal-and-Access-it-in-Profile-Page)
   - [Scenario 17 - Adding Nutrition Tips to a Dietitian Profile](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-17:-Adding-Nutrition-Tips-to-a-Dietitian-Profile)
   - [Scenario 18 - User Forget Password](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-18:-A-User-Forgets-Her-Password)
+  - [Scenario 19 ‐ User Follows Unfollows Users](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-19-%E2%80%90-User-Follows-Unfollows-Users)
+
 </details>
 
 # 📁 Resources
