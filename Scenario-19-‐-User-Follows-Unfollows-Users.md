@@ -36,4 +36,5 @@
 
 
 ## **Mockups**  
-![ayşe](https://github.com/user-attachments/assets/12173dcf-e6aa-4180-9781-af2ab78733e6)
+![ayşe](https://github.com/user-attachments/assets/0d2bc195-73c1-46cb-b3d5-d261b0138e44)
+
