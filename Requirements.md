@@ -61,12 +61,8 @@
      - 1.1.2.1.10 Registered users shall be able to permanently delete their account through account settings.
      - 1.1.2.1.11 Registered users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
      - 1.1.2.1.12 Registered users shall be required to enter their password to verify their identity before account deletion.
-     - 1.1.2.1.13 The system shall display a warning message about the irreversible consequences of deleting the account.
-     - 1.1.2.1.14 The system shall process the account deletion and remove all personal data upon successful deletion.
-     - 1.1.2.1.15 The system shall display a confirmation message once the account is successfully deleted.
-     - 1.1.2.1.16 If the account deletion fails, the system shall display an error message and provide an option to retry or contact support.
-     - 1.1.2.1.17 Users shall be able to reset their password via email.
-     - 1.1.2.1.18 Registered users shall have a "Bookmarked Recipes" section in their profile.
+     - 1.1.2.1.13 Users shall be able to reset their password via email.
+     - 1.1.2.1.14 Registered users shall have a "Bookmarked Recipes" section in their profile.
 ----------
 
 ### **1.1.3 User Types and Permissions**
