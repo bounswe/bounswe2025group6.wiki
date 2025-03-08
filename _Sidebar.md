@@ -64,6 +64,7 @@
   - [Scenario 13 - Market Inventory Management](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-13:-Market-Inventory-Management)
   - [Scenario 14 - Profile Management and Preference Settings](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-14:-Profile-Management-and-Preference-Settings)
   - [Scenario 15 - Rate and Comment the Recipe by User](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-15:-Rate-and-Comment-the-Recipe-by-User)
+  - [Scenario 16 - Bookmark a Meal and Access it in Profile Page](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-16-%E2%80%90-Bookmark-a-Meal-and-Access-it-in-Profile-Page)
 </details>
 
 # 📁 Resources
