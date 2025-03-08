@@ -77,7 +77,7 @@
    - 1.1.3.2.1.2 Registered users shall be able to browse recipes, nutrition tips, and the local resource directory.
    - 1.1.3.2.1.3 Registered users shall be able to comment, rate, or upload content. 
    - 1.1.3.2.1.4 Registered users shall have the option to delete their account via their profile settings.
-   - 1.1.3.2.1.5 Registered users shall be able to follow other registered users.
+   - 1.1.3.2.1.5 Registered users shall be able to follow/unfollow other registered users.
    - 1.1.3.2.1.6 Registered users shall be able to view the meal plans of the users they follow, based on the visibility settings set by the followed user.
    - 1.1.3.2.1.7 Registered users shall  be able to participate in community discussions.
    - 1.1.3.2.1.8 Registered users shall  be able to create, edit, and delete personal meal plans.
