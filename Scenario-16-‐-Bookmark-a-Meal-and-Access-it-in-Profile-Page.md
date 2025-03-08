@@ -1,7 +1,7 @@
-<img src="https://github.com/user-attachments/assets/556c1a9a-f899-4ad9-8044-0fe4bea6f709" alt="Image" width="450" height="450"/>
+<img src="https://github.com/user-attachments/assets/86320e9a-49b8-473a-95f5-a8ed324e8ab5" alt="Image" width="450" height="450"/>
 
 ## **Scenario Title**
-**Bookmarking and Accessing a Favorite Meal**  
+- **Bookmark a Meal and Access it in Profile Page**
 ## **User Profile**  
 - Furkan is a 21 years old student who is into fitness. He regularly eats chicken and rice to gain muscles and to get calories in a healthy way. While exploring different variations of the dish, he found one specific recipe that he absolutely loves.He is not searching any other variations anymore, he loved one of them much and wants to eat that one for a while. Instead of searching for it every time he wants to cook, Furkan wants to save this recipe for quick and easy access from his profile’s **bookmark** section.
 
@@ -32,5 +32,5 @@
   - **1.1.2.1.18** Registered users shall have a **"Bookmarked Recipes"** section in their profile.  
 
 ## Mock-up
-![Image](https://github.com/user-attachments/assets/318a1fed-ac81-4e49-b9ba-7556c404590c)
+![Image](https://github.com/user-attachments/assets/5ce352a3-43c6-40c3-af2d-f8e043197957)
 
