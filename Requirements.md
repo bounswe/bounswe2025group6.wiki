@@ -1,4 +1,3 @@
-
 # **Glossary**
 
 -   **Meal Planner:** A system feature that helps users organize their meals for a specific period, such as a day, a week, or a custom timeframe, by selecting and scheduling recipes.
@@ -36,87 +35,74 @@
 
  - #### **1.1.1.1 Registration Requirements**
 
-   - 1.1.1.1.1 Users shall be able to register using a unique username, a valid email address, and a secure password.  
-   - 1.1.1.1.2 User passwords shall comply with security standards, including a minimum length of 8 characters, including at least one uppercase letter, one lowercase letter, and one number.  
-   - 1.1.1.1.3 Users shall accept the Terms of Use and Privacy Policy to complete registration.  
+   - 1.1.1.1.1 Users shall be able to register only if they provide a unique username, a valid email address, a password, and accept the Terms of Use and Privacy Policy.  
 
  - #### **1.1.1.2 Login Requirements**
 
-   - 1.1.1.2.1 Registered users shall log in using their registered credentials.
-   - 1.1.1.2.2 Registered users shall be able to securely log out from the system.  
-
-----------
+   - 1.1.1.2.1 Registered users shall be able to log in using their registered credentials.
+   - 1.1.1.2.2 Registered users shall be able to log out from the system.  
 
 ### **1.1.2 Profile Management**
-   - #### **1.1.2.1 Account Management Requirements**
-     - 1.1.2.1.1 Registered users shall have a profile page.  
-     - 1.1.2.1.2 Registered users shall be able to view and edit their profile information.  
-     - 1.1.2.1.3 Registered users shall be able to set dietary preferences for personalized recommendations.  
-     - 1.1.2.1.4 Registered users shall be able to upload, update, and remove their profile photo.  
-     - 1.1.2.1.5 Registered users should be able to change their username and password.  
-     - 1.1.2.1.6 Registered users shall be able to update their email address.
-     - 1.1.2.1.7 Registered users shall be able to manage their notification preferences.
-     - 1.1.2.1.8 Registered users shall have the option to set their profile visibility to public or private.
-     - 1.1.2.1.9 Registered users should have the option to display achievements or badges on their profile.
-     - 1.1.2.1.10 Registered users shall be able to permanently delete their account through account settings.
-     - 1.1.2.1.11 Registered users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
-     - 1.1.2.1.12 Registered users shall be required to enter their password to verify their identity before account deletion.
-     - 1.1.2.1.13 Users shall be able to reset their password via email.
-     - 1.1.2.1.14 Registered users shall have a "Bookmarked Recipes" section in their profile.
-----------
+   - 1.1.2.1 Registered users shall be able to view their profile page.      
+   - 1.1.2.2 Registered users shall be able to set dietary preferences for personalized recommendations.  
+   - 1.1.2.3 Registered users shall be able to upload, update, and remove their profile photo.  
+   - 1.1.2.4 Registered users should be able to change their username and password.  
+   - 1.1.2.5 Registered users shall be able to update their email address.
+   - 1.1.2.6 Registered users shall be able to manage their notification preferences.
+   - 1.1.2.7 Registered users shall have the option to set their profile visibility to public or private.
+   - 1.1.2.8 Registered users should have the option to display achievements or badges on their profile.
+   - 1.1.2.9 Registered users shall be able to permanently delete their account through account settings.
+   - 1.1.2.10 Registered users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
+   - 1.1.2.11 Registered users shall be required to enter their password to verify their identity before account deletion.
+   - 1.1.2.12 Users shall be able to reset their password via email.
+   - 1.1.2.13 Registered users shall have a "Bookmarked Recipes" section in their profile.
 
-### **1.1.3 User Types and Permissions**
+### **1.1.3 User Types**
 
- - #### **1.1.3.1 Non Registered User Permissions**
+ - #### **1.1.3.1 Non Registered User**
    - 1.1.3.1.1 Non-registered users shall be able to register.
    - 1.1.3.1.2 Non-registered users shall be able to see Terms of Use and Privacy Policy.
    - 1.1.3.1.3 Non-registered users shall be able to use forget password functionality. 
 
- - #### **1.1.3.2 Registered User Permissions**
-   - 1.1.3.2.1.1 Shall have all non-registered user permissions.
-   - 1.1.3.2.1.2 Registered users shall be able to browse recipes, nutrition tips, and the local resource directory.
-   - 1.1.3.2.1.3 Registered users shall be able to comment, rate, or upload content. 
-   - 1.1.3.2.1.4 Registered users shall have the option to delete their account via their profile settings.
-   - 1.1.3.2.1.5 Registered users shall be able to follow/unfollow other registered users.
-   - 1.1.3.2.1.6 Registered users shall be able to view the meal plans of the users they follow, based on the visibility settings set by the followed user.
-   - 1.1.3.2.1.7 Registered users shall  be able to participate in community discussions.
-   - 1.1.3.2.1.8 Registered users shall  be able to create, edit, and delete personal meal plans.
-   - 1.1.3.2.1.9 Registered users shall  be able to create, edit, and delete recipes with cost breakdowns.    
-   - 1.1.3.2.1.10 Registered users shall  be able to bookmark recipes and meal plans.  
-   - 1.1.3.2.1.11 Registered users shall  be able to comment on and like recipes.
-   - 1.1.3.2.1.12 Registered users shall  be able to delete their comments on recipes and retract their likes from recipes.	   
-   - 1.1.3.2.1.13 Registered users shall  be able to rate recipes based on taste and difficulty.  
-   - 1.1.3.2.1.14 Registered users shall  be able to access nutrition tips based on dietary preferences.
-   - 1.1.3.2.1.15 Registered users shall  gain the role of home cook if they provide 5 recipes that are approved by a dietitian user.
-   - 1.1.3.2.16 Registered users shall  be able to ask questions on the Q&A page.
+ - #### **1.1.3.2 Registered User**
+   - 1.1.3.2.1 Registered users shall inherit all non-registered user requirements.
+   - 1.1.3.2.2 Registered users shall be able to browse recipes, nutrition tips, and the local resource directory.
+   - 1.1.3.2.3 Registered users shall be able to comment on recipes and discussions
+   - 1.1.3.2.4 Registered users shall be able to like recipes.
+   - 1.1.3.2.5 Registered users shall be able to follow/unfollow other registered users.
+   - 1.1.3.2.6 Registered users shall be able to view the meal plans of the users they follow, based on the visibility settings set by the followed user.
+   - 1.1.3.2.7 Registered users shall be able to create, edit, and delete personal meal plans.
+   - 1.1.3.2.8 Registered users shall be able to create, edit, and delete recipes with cost breakdowns.    
+   - 1.1.3.2.9 Registered users shall be able to bookmark recipes and meal plans.  
+   - 1.1.3.2.10 Registered users shall be able to delete their comments on recipes and retract their likes from recipes.	
+   - 1.1.3.2.11 Registered users shall be able to rate recipes based on taste and difficulty.  
+   - 1.1.3.2.12 Registered users shall be able to access nutrition tips based on dietary preferences. TODO: isn't this a system requirement?
+   - 1.1.3.2.13 Registered users shall gain the role of home cook if they provide 5 recipes that are approved by a dietitian user.
+   - 1.1.3.2.14 Registered users shall be able to ask questions on the Q&A page.
 
+  - #### **1.1.3.3 Dietitian**
+       - 1.1.3.3.1 Dietitians shall inherit all registered user requirements.
+       - 1.1.3.3.2 Dietitians shall upload a verification document for validation of their account. 
+       - 1.1.3.3.3 Dietitians shall be able to provide verified nutrition advice.
+       - 1.1.3.3.4 Dietitians shall have access to a professional dietitian dashboard for managing clients. TODO: there isn't such functionality?
+       - 1.1.3.3.5 Dietitians shall be able to rate recipes in terms of healthiness.
+       - 1.1.3.3.6 Dietitians shall have a personal profile page within the system to display their professional information (name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, and website link.)
+       - 1.1.3.3.7 Dietitians shall be able to answer questions on the Q&A page.
 
-   - #### **1.1.3.2.1 Registered User Roles**
+   - #### **1.1.3.4 Home Cook**
+       - 1.1.3.4.1 Home cooks shall inherit all registered user requirements.
+       - 1.1.3.4.2 Home cooks shall be able to submit recipes for featured recognition.
+       - 1.1.3.4.3 Home cooks shall be able to provide cooking tips and reviews.
+       - 1.1.3.4.4 Home cooks shall be able to create, edit, and delete meal plans.
+       - 1.1.3.4.5 Home cooks shall have an experience field to indicate cooking expertise level.
+       - 1.1.3.4.6 Home cooks shall gain the title of experienced cook if they have uploaded more than 20 recipes. 
 
-     - #### **1.1.3.2.1.1 Dietitian**
-       - 1.1.3.2.1.1.1 Shall have all registered user permissions.
-	   - 1.1.3.2.1.1.2 Shall upload a verification document for validation of their account. 
-       - 1.1.3.2.1.1.3 Shall be able to provide verified nutrition advice.
-       - 1.1.3.2.1.1.4 Shall have access to a professional dietitian dashboard for managing clients.
-       - 1.1.3.2.1.1.5 Shall be able to create, edit, and delete meal plans.
-	   - 1.1.3.2.1.1.6 Shall be able to rate recipes in terms of health.
-	   - 1.1.3.2.1.1.7 Shall have a personal profile page within the system to display their professional information (name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, and website link.)
-       - 1.1.3.2.1.1.8 Shall be able to answer questions on the Q&A page.
-
-     - #### **1.1.3.2.1.2 Home Cook**
-       - 1.1.3.2.1.2.1 Shall have all registered user permissions.
-       - 1.1.3.2.1.2.2 Shall be able to submit recipes for featured recognition.
-       - 1.1.3.2.1.2.3 Shall be able to provide cooking tips and reviews.
-       - 1.1.3.2.1.2.4 Shall be able to create, edit, and delete meal plans.
-       - 1.1.3.2.1.2.5 Shall have an experience field to indicate cooking expertise level.
-       - 1.1.3.2.1.2.6 Shall gain the title of experienced cook if they have uploaded more than 20 recipes. 
-
- - #### **1.1.3.3 Admin Permissions**
-   - 1.1.3.3.1 Shall have all have all registered user permissions.
-   - 1.1.3.3.2 Shall be able to manage user accounts, including removing or banning accounts when necessary.  
-   - 1.1.3.3.3 Shall be able to approve, edit, or remove user-generated content.  
-   - 1.1.3.3.4 Shall be able to update local resource listings (food banks, farmers' markets).  
-   - 1.1.3.3.5 Shall be able to manage reported content and user issues.
+ - #### **1.1.3.5 Admin** TODO: is admin a user type?
+   - 1.1.3.5.1 Admins shall be able to remove user accounts. 
+   - 1.1.3.5.2 Admins shall be able to temporarily or permanently ban user accounts. 
+   - 1.1.3.5.3 Admins shall be able to remove user-generated content.  
+   - 1.1.3.5.4 Admins shall be able to update local resource listings (food banks, farmers' markets).  
+   - 1.1.3.5.5 Admins shall be able to manage reported content and user issues.
 
 
 ----------
@@ -126,9 +112,9 @@
 - **1.2.1.1:** The system shall allow users to search for grocery products across multiple retailers by category, name or price.
 - **1.2.1.2:** The system shall allow users to compare the prices of grocery products among retailers.
 - **1.2.1.3:** The system shall update & display up-to-date stock availability for each product.
-- **1.2.1.5:** The system shall update & display up-to-date pricing data for each product.
-- **1.2.1.6:** The system shall allow users to filter search results based on dietary restrictions, special preferences, and budget limits.
-- **1.2.3.7:** The system shall maintain a searchable directory of local food banks, farmers' markets.
+- **1.2.1.4:** The system shall update & display up-to-date pricing data for each product.
+- **1.2.1.5:** The system shall allow users to filter search results based on dietary restrictions, special preferences, and budget limits.
+- **1.2.1.6:** The system shall maintain a searchable directory of local food banks, farmers' markets.
 
 ## 1.2.2 Nutrition Education
 - **1.2.2.1:** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.
@@ -158,6 +144,7 @@
 ## 1.2.5 Administration
 - **1.2.5.1:** The system shall provide a flag system for each page.
 - **1.2.5.2:** The system shall provide an interface for a system admin to check flags and perform only the operations they are authorized for.
+
 ----------
 
 # **2. Non-Functional Requirements**  
@@ -165,15 +152,15 @@
 ### **2.1 Performance and Responsiveness**  
    - 2.1.1 The main website page shall load within 5 seconds.  
    - 2.1.2 The mobile app shall launch within 5 seconds.  
-   - 2.1.3 The system shall handle up to 1000 concurrent users.  
+   - 2.1.3 The system shall be able to serve up to 1000 concurrent users.  
 
 ### **2.2 Security and Privacy**  
-   - 2.2.1 Passwords shall be stored securely using hashing.  
-   - 2.2.2 Credit card information must be encrypted using industry-standard encryption (e.g., AES-256).  
-   - 2.2.3 Access to user information shall be protected by a secure authentication method (e.g., multi-factor authentication).  
+   - 2.2.1 Passwords shall have a minimum length of 8 characters, include at least one uppercase letter, one lowercase letter, and one number. 
+   - 2.2.2 Passwords shall be stored securely using hashing.   
+   - 2.2.3 Access to user information should be able to be protected by a secure authentication method (e.g., multi-factor authentication).  
    - 2.2.4 The system shall comply with applicable data protection regulations (e.g., GDPR, KVKK).  
    - 2.2.5 The system shall securely remove all personal information from the platform’s database upon account deletion to ensure user privacy.  
-  - 2.2.6 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process. 
+   - 2.2.6 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process. 
 ### **2.3 Usability and Accessibility**  
    - 2.3.1 There shall be a simple help section to assist users in navigating the platform.  
 
