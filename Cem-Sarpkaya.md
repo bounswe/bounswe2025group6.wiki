@@ -47,7 +47,88 @@ Hello! I'm a senior Computer Engineering student at Bogazici University. I'm mai
         <td>Add notes of meeting 1</td>
         <td>Documentation</td>
         <td>15 min</td>
-        <td>N/A</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/33">#33</a></td>
+      </tr>
+      <tr>
+        <td>Added a section in git research (about `.gitignore`)</td>
+        <td>Documentation</td>
+        <td>15 min</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide/9f95b4fd24c4db28bda668e87382f7e0f6dcb72e">#9f95b4f</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+<summary>📅 Week 2 (Not complete)</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Did some stuff about requirements but forgot to document here</td>
+        <td>Design</td>
+        <td>1 hour</td>
+        <td>-</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+<summary>📅 Week 3 (Not complete)</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Worked on system requirements</td>
+        <td>Design</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/53">#53</a></td>
+      </tr>
+      <tr>
+        <td>Attented, discussed, and took notes at the meeting with the customer</td>
+        <td>Elicitation, design</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/78">#78</a></td>
+      </tr>
+      <tr>
+        <td>Reviewed the customer feedback and further clarified some functionality and requirements at the regular group meeting at monday</td>
+        <td>Elicitation, design</td>
+        <td>1 hour</td>
+        <td>-</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+<summary>📅 Week 4</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Worked on requirements, did a <i>lot</i> of cleaning</td>
+        <td>Refactoring</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/wiki/Requirements/d183bbbc5d1f332388a4f20d1096a70e33f0ea1f">#d183bbb</a></td>
       </tr>
     </tbody>
   </table>
