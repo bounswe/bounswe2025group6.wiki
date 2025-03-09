@@ -71,7 +71,7 @@
   - [Scenario 16 - Adding Nutrition Tips to a Dietitian Profile](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-16:-Adding-Nutrition-Tips-to-a-Dietitian-Profile)
   - [Scenario 17 - User Forget Password](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-17:-A-User-Forgets-Her-Password)
   - [Scenario 18 ‐ User Follows Unfollows Users](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-18-%E2%80%90-User-Follows-Unfollows-Users)
-  - [Scenario 20 - Allergen Alert and Meal Plan Adjustment](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-20-Allergen-Alert-and-Meal-Plan-Adjustment)
+  - [Scenario 19 - Allergen Alert and Meal Plan Adjustment](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-20-Allergen-Alert-and-Meal-Plan-Adjustment)
 
 </details>
 
