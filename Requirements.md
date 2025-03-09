@@ -144,6 +144,12 @@
 ## 1.2.5 Administration
 - **1.2.5.1:** The system shall provide a flag system for each page.
 - **1.2.5.2:** The system shall provide an interface for a system admin to check flags and perform only the operations they are authorized for.
+--**1.2.5.3** The system shall display a warning message about the irreversible consequences of deleting the account.
+--**1.2.5.4** The system shall process the account deletion and remove all personal data upon successful deletion.
+--**1.2.5.5** The system shall display a confirmation message once the account is successfully deleted.
+--**1.2.5.6** If the account deletion fails, the system shall display an error message and provide an option to retry or contact support
+
+
 
 ----------
 
