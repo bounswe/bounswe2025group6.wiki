@@ -32,7 +32,7 @@
   - If the action fails, an error message is displayed prompting Ayşe to retry.
 
 ## **Requirements Covered**
-- **1.1.3.2.1.5**: Registered users shall be able to follow/unfollow other registered users.  
+- **1.1.3.2.5**: Registered users shall be able to follow/unfollow other registered users.  
 
 
 ## **Mockups**  
