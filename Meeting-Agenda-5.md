@@ -25,3 +25,6 @@
 
 5. **This week's tasks review**
    - If time permits we may quickly review all UML diagrams, and answer some potential questions across teams.
+
+6. **Add codes in the diagrams**
+   - Remind the team to include codes of the uml diagram which was asked in the ps.
