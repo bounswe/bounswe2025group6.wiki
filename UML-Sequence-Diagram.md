@@ -1,2 +1,34 @@
-## Like A Recipe
-![Like A Recipe](https://mermaid.ink/svg/pako:eNqNlFFvmzAQx7-K5adOohEFkqaoi9SI7SnLJLY8bMrLFV-JVbBT20zronz3HRjapKm2WEJg7n__Hz583vFCC-Qpt_jUoCowk1AaqNeK0YDCacNWDCxbWTTsotJliYJJ9cELtmCcLOQWlGN5p8uxlNahQdFmvKPyIprhaTCbt9EMHNyDpbhXLLVDpn8RP1-ldI0q-YjCe9iULYh362ezkwTSd3LSSeUGx9XlbNZ6tRGfeeFv_bKgcv03suXX75T5lupl7chbr2zuvYbwCIQ4dmxHNr_suTvrwDU2YAZtU7n9q6Yl-yD7yGxTFGgPYEdAYiyIeco5l3Ue750_4CtDfNoKoMRQYqpTYbBG5VAce2Bl8RXzALJqDP4P85lkBHCaNVsBFDGe27He-KsD4BmwY9BSs2IDqqQV1CCwJfYrOjAdCJ17X4G7Rf7pLvvxz_1xgqI9_rKep0aaoVYdgQe8RlODFNSSuzaw5m5DNV3zlB4FmMc1X6s96aBx-tuzKnjqTIMBN7opNzx9APrAgHtE38wvb6nJfmpdDykoJPX3F38AdOdAJ-Hpjv_maRyNR2GYTJObySQcR_H1OODPPL0ZJZPJOL6OkyieTsJwvA_4n870iuTduArjaRRNp8n-Lx8WVRg)
+- **Like A Recipe**
+    
+    ```mermaid
+    sequenceDiagram
+    actor U as User (logged in)
+    participant RU as RegisteredUser
+    participant R as Recipe
+    participant DB as Database
+
+    Note over RU: RU.likedRecipes: List<Recipe>
+    Note over R: R.likes: int
+
+    U->>RU: likeRecipe(Recipe)
+    alt Recipe NOT in RU.likedRecipes
+        RU->>DB: likedRecipes.add(Recipe)
+        DB-->>RU: {status, result}
+        alt status = success
+            RU->>DB: addLike(Recipe)
+            DB-->>RU: {status, result}
+            alt status = success
+                Note over RU: Recipe added and R.likes incremented
+            else status = failure
+                Note over RU: Failed to update recipe likes
+            end
+        else status = failure
+            Note over RU: No changes made to R.likes
+        end
+    else Recipe ALREADY in RU.likedRecipes
+        Note over RU: No DB update required
+    end
+
+    ```
+
+- **Delete A Comment**
