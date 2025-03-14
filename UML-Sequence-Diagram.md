@@ -138,3 +138,28 @@ sequenceDiagram
 
 ```
 </details>
+<details>
+<summary> Filter Recipes (Draft) </summary>
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant RU as RegisteredUser
+    participant DB as Database
+    participant R as Recipe
+
+    Note over R: R includes properties like name, difficulty,<br/>rating, ingredients, etc.
+
+    U->>RU: filterRecipes(criteria)
+    RU->>DB: findRecipesByCriteria(criteria)
+    alt Matching recipes found
+        DB-->>RU: list of matching R
+        RU->>RU: process/filter/sort results (optional)
+        RU-->>U: display matched recipes
+    else No recipes found
+        DB-->>RU: empty list
+        RU->>RU: show "No matching recipes found"
+    end
+
+```
+</details>
