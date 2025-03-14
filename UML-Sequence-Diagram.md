@@ -75,22 +75,23 @@ sequenceDiagram
     Note over Q: Q.id, Q.title, Q.content, Q.timestamp, etc.
 
     U->>RU: askQuestion(title, content, tags)
-    alt question is valid
+    alt question is VALID
         RU->>Q: createQuestion(title, content, tags)
         Note over Q: sets Q.author = RU<br/>assigns Q.id, Q.timestamp, etc.
         Q->>DB: saveQuestion(Q)
-        alt DB returns success
-            DB-->>Q: success
+        DB-->>RU: {status}
+        alt status = success
             RU->>RU: askedQuestions.add(Q)
             Note over RU: Q added to askedQuestions
-        else DB returns failure
-            DB-->>Q: failure
-            Note over Q: rollback changes
+        else status = failure
+            
+            Note over RU: rollback changes
             RU->>RU: show error "Question could not be posted"
         end
-    else question is invalid
+    else question is INVALID
         RU->>RU: show error "Invalid question data"
     end
+
 
 ```
 </details>
@@ -108,33 +109,32 @@ sequenceDiagram
     Note over R: R.tasteScore : double<br/>R.difficultyScore : double<br/>R.numberOfRatings : int
 
     U->>RU: rateRecipe(R, taste, difficulty)
-    alt Recipe NOT in RU.ratedRecipes
+    alt R NOT in RU.ratedRecipes
         RU->>R: addRating(taste, difficulty)
         Note over R: updates aggregate ratings<br/>e.g., R.tasteScore, R.difficultyScore
         R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
-        alt DB returns success
-            DB-->>R: success
+        DB-->>RU: {status, result}
+        alt status = success
             RU->>RU: ratedRecipes.put(R, [taste, difficulty])
             Note over RU: first time rating stored
-        else DB returns failure
-            DB-->>R: failure
-            Note over R: rollback changes if needed
+        else status = failure
+            Note over RU: rollback changes if needed
             RU->>RU: show error "Rating could not be recorded"
         end
-    else Recipe ALREADY in RU.ratedRecipes
+    else R ALREADY in RU.ratedRecipes
         RU->>R: updateRating(taste, difficulty)
         Note over R: recalculates R.tasteScore, R.difficultyScore
         R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
-        alt DB returns success
-            DB-->>R: success
+        DB-->>RU: {status, result}
+        alt status = success
             RU->>RU: ratedRecipes.replace(R, [taste, difficulty])
             Note over RU: updated rating stored
-        else DB returns failure
-            DB-->>R: failure
-            Note over R: rollback changes if needed
+        else status = failure
+            Note over RU: rollback changes if needed
             RU->>RU: show error "Rating could not be updated"
         end
     end
+
 
 ```
 </details>
@@ -146,18 +146,17 @@ sequenceDiagram
     actor U as User
     participant RU as RegisteredUser
     participant DB as Database
-    participant R as Recipe
 
-    Note over R: R includes properties like name, difficulty,<br/>rating, ingredients, etc.
+
 
     U->>RU: filterRecipes(criteria)
     RU->>DB: findRecipesByCriteria(criteria)
     alt Matching recipes found
-        DB-->>RU: list of matching R
+        DB-->>RU: {result}
         RU->>RU: process/filter/sort results (optional)
-        RU-->>U: display matched recipes
-    else No recipes found
-        DB-->>RU: empty list
+        RU-->>U: {result}
+    else NO matching recipes found
+        DB-->>RU: {empty list}
         RU->>RU: show "No matching recipes found"
     end
 
