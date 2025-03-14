@@ -94,3 +94,47 @@ sequenceDiagram
 
 ```
 </details>
+<details>
+<summary> Rate Taste/Difficulty Score (Draft) </summary>
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant RU as RegisteredUser
+    participant R as Recipe
+    participant DB as Database
+
+    Note over RU: RU.ratedRecipes : Map<Recipe, (tasteScore, difficultyScore)>
+    Note over R: R.tasteScore : double<br/>R.difficultyScore : double<br/>R.numberOfRatings : int
+
+    U->>RU: rateRecipe(R, taste, difficulty)
+    alt Recipe NOT in RU.ratedRecipes
+        RU->>R: addRating(taste, difficulty)
+        Note over R: updates aggregate ratings<br/>e.g., R.tasteScore, R.difficultyScore
+        R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
+        alt DB returns success
+            DB-->>R: success
+            RU->>RU: ratedRecipes.put(R, [taste, difficulty])
+            Note over RU: first time rating stored
+        else DB returns failure
+            DB-->>R: failure
+            Note over R: rollback changesa if needed
+            RU->>RU: show error "Rating could not be recorded"
+        end
+    else Recipe ALREADY in RU.ratedRecipes
+        RU->>R: updateRating(taste, difficulty)
+        Note over R: recalculates R.tasteScore, R.difficultyScore
+        R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
+        alt DB returns success
+            DB-->>R: success
+            RU->>RU: ratedRecipes.replace(R, [taste, difficulty])
+            Note over RU: updated rating stored
+        else DB returns failure
+            DB-->>R: failure
+            Note over R: rollback changes if needed
+            RU->>RU: show error "Rating could not be updated"
+        end
+    end
+
+```
+</details>
