@@ -61,3 +61,36 @@ end
 
 ```
 </details>
+<details>
+<summary> Post a Question (Draft) </summary>
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant RU as RegisteredUser
+    participant Q as Question
+    participant DB as Database
+    
+    Note over RU: RU.askedQuestions : List<Question>
+    Note over Q: Q.id, Q.title, Q.content, Q.timestamp, etc.
+
+    U->>RU: askQuestion(title, content, tags)
+    alt question is valid
+        RU->>Q: createQuestion(title, content, tags)
+        Note over Q: sets Q.author = RU<br/>assigns Q.id, Q.timestamp, etc.
+        Q->>DB: saveQuestion(Q)
+        alt DB returns success
+            DB-->>Q: success
+            RU->>RU: askedQuestions.add(Q)
+            Note over RU: Q added to askedQuestions
+        else DB returns failure
+            DB-->>Q: failure
+            Note over Q: rollback changes
+            RU->>RU: show error "Question could not be posted"
+        end
+    else question is invalid
+        RU->>RU: show error "Invalid question data"
+    end
+
+```
+</details>
