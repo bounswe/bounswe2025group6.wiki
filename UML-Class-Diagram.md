@@ -251,15 +251,6 @@ classDiagram
     +manageUserPreferences(RegisteredUser)
   }
 
-  class SearchSystem {
-    +searchIngredients(String, List<Filter>): List<Ingredient>
-    +searchNutritionTips(String, List<Filter>): List<NutritionTip>
-    +searchRecipes(String, List<Filter>): List<Recipe>
-    +searchMarkets(String, List<Filter>): List<Market>
-    +searchUsers(String): List<RegisteredUser>
-    +filterResults(List<Object>, List<Filter>): List<Object>
-  }
-
   class Database {
     - users: List<User>
     - recipes: List<Recipe>
