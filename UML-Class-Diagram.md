@@ -111,7 +111,6 @@ classDiagram
     +updateRating(String, int)
   }
 
-
   class Ingredient {
     +id: String
     +name: String
