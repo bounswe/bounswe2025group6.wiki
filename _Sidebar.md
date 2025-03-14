@@ -51,6 +51,7 @@
 # 🧱 Diagrams
   - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
   - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram)
+  - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)
 
 # 👩‍💼 **User Scenarios**  
 <details>
