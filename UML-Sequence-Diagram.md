@@ -111,14 +111,14 @@ sequenceDiagram
     alt Recipe NOT in RU.ratedRecipes
         RU->>R: addRating(taste, difficulty)
         Note over R: updates aggregate ratings<br/>e.g., R.tasteScore, R.difficultyScore
-        R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
+        R->>DB: updateRating(R.id, R.tasteScore, R.difficultyScore)
         alt DB returns success
             DB-->>R: success
             RU->>RU: ratedRecipes.put(R, [taste, difficulty])
             Note over RU: first time rating stored
         else DB returns failure
             DB-->>R: failure
-            Note over R: rollback changesa if needed
+            Note over R: rollback changes if needed
             RU->>RU: show error "Rating could not be recorded"
         end
     else Recipe ALREADY in RU.ratedRecipes
