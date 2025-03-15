@@ -12,12 +12,12 @@ classDiagram
     +recipeCount: Integer
     +avgRecipeRating: Double
     +typeOfCook: String
-    +viewRecipes()
     +followedUsers: List<RegisteredUser>
     +followerUsers: List<RegisteredUser>
     +ratedRecipes: List<Recipe,Double,Double>
     +bookmarkRecipes: List<Recipe>
     +likedRecipes: List<Recipe>
+    +viewRecipes()
     +createProfile()
     +createRecipe()
     +applyForHomeCook()
@@ -51,7 +51,7 @@ classDiagram
   class Discussion {
     +Title: String
     +initiatorUser: RegisteredUser
-    +commentList: List<Comment>
+    +commentList: List<DiscussionComment>
     +Discussion(Title: String, initiatorUser: RegisteredUser)
     +~Discussion()
   }
@@ -96,7 +96,7 @@ classDiagram
     +healthRating: double
     +mealType: String
     +mediaFiles: List<Media>
-    +comments: List<Comment>
+    +comments: List<RecipeComment>
     +likes: int
     +creator: RegisteredUser
     +isApproved: boolean
@@ -159,16 +159,24 @@ classDiagram
     +~ShoppingList()
   }
 
-  class Comment {
+  class RecipeComment {
     +id: String
     +content: String
     +timestamp: Date
     +author: RegisteredUser
-    +commentType: String
     +targetRecipe: Recipe
+    +delete()
+    +recipeComment()
+  }
+
+  class DiscussionComment {
+    +id: String
+    +content: String
+    +timestamp: Date
+    +author: RegisteredUser
     +targetDiscussion: Discussion
     +delete()
-    +Comment()
+    +DiscussionComment()
   }
 
   class Media {
@@ -259,7 +267,7 @@ classDiagram
   RegisteredUser "1" -- "*" Discussion : creates >
 
   Recipe "*" -- "*" Ingredient : contains >
-  Recipe "1" -- "*" Comment : receives >
+  Recipe "1" --* "*" RecipeComment : receives >
   Recipe "*" -- "*" MealPlan : included in >
   Recipe "*" -- "*" Media : illustrated by >
 
@@ -272,3 +280,5 @@ classDiagram
 
   Ingredient "*" -- "*" Market : sold at >
   Admin "1" -- "*" Flag : handles >
+
+  Discussion "1" --* "*" DiscussionComment : receives >
