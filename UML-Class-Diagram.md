@@ -9,6 +9,9 @@ classDiagram
     +dietaryPreferences: List<String>
     +notificationPreferences: Map<String, Boolean>
     +profileVisibility: String
+    +recipeCount: Integer
+    +avgRecipeRating: Double
+    +typeOfCook: String
     +viewRecipes()
     +followedUsers: List<RegisteredUser>
     +followerUsers: List<RegisteredUser>
@@ -34,6 +37,8 @@ classDiagram
     +deleteAccount()
     +changeUsername(String)
     +changePassword(String)
+    +RegisteredUser(username: String, email: String, password: String)
+    +~RegisteredUser()
   }
   
   class NonRegisteredUser {
@@ -47,20 +52,13 @@ classDiagram
     +Title: String
     +initiatorUser: RegisteredUser
     +commentList: List<Comment>
-    +deleteDiscussion(Discussion)
+    +Discussion(Title: String, initiatorUser: RegisteredUser)
+    +~Discussion()
   }
-  
-  class HomeCook {
-    +experienceLevel: Integer
-    +isExperiencedCook: Boolean
-    +checkExperiencedStatus()
-  }
-  HomeCook --|> RegisteredUser
   
   class Dietitian {
     +verificationDocument: Media
     +professionalInfo: Map<String, String>
-    +nutritionTips: List<NutritionTip>
     +clinicLocation: String
     +website: String
     +provideNutritionAdvice()
@@ -69,7 +67,8 @@ classDiagram
     +answerQuestion(Question)
     +manageProfessionalDashboard()
     +verifyAccount()
-    +changeApplicationStatus(cookApplication)
+    +Dietitian(verificationDocument: Media, professionalInfo: Map<String, String>, clinicLocation: String, website: String)
+    +~Dietitian()
   }
   Dietitian --|> RegisteredUser
   
@@ -109,6 +108,8 @@ classDiagram
     +addLike()
     +removeLike()
     +updateRating(String, int)
+    +Recipe(id: String, name: String, ingredients: List<Ingredient>, steps: List<String>, prepTime: int, cookTime: int, mealType: String, creator: RegisteredUser)
+    +~Recipe()
   }
 
   class Ingredient {
@@ -120,6 +121,8 @@ classDiagram
     +allergens: List<String>
     +dietaryInfo: List<String>
     +displayInfo()
+    +Ingredient(id: String, name: String, quantity: double, unit: String, category: String, allergens: List<String>, dietaryInfo: List<String>)
+    +~Ingredient()
   }
 
   class MealPlan {
@@ -138,6 +141,8 @@ classDiagram
     +removeRecipe(Date, String)
     +checkBudgetWarning(double)
     +shareWithFollowers()
+    +MealPlan(name: String, creationDate: Date, meals: Map<Date, Map<String, Recipe>>, owner: RegisteredUser, visibility: String)
+    +~MealPlan()
   }
 
   class ShoppingList {
@@ -150,6 +155,8 @@ classDiagram
     +suggestRetailers()
     +optimizeByPrice()
     +checkAllergens()
+    +ShoppingList()
+    +~ShoppingList()
   }
 
   class Comment {
@@ -157,9 +164,11 @@ classDiagram
     +content: String
     +timestamp: Date
     +author: RegisteredUser
+    +commentType: String
     +targetRecipe: Recipe
-    +edit(String)
+    +targetDiscussion: Discussion
     +delete()
+    +Comment()
   }
 
   class Media {
@@ -170,17 +179,19 @@ classDiagram
     +uploadDate: Date
     +uploader: RegisteredUser
     +display()
+    +Media()
   }
 
   class Market {
     +id: String
     +name: String
     +type: String
-    +location: String
     +contactInfo: String
     +productList: List<Ingredient, double>
     +updateProductPrices()
     +displayMarketInfo()
+    +Market(name: String, type: String, contactInfo: String)
+    +~Market()
   }
 
   class Question {
@@ -194,6 +205,8 @@ classDiagram
     +askQuestion()
     +displayQuestion()
     +addAnswer(Answer)
+    +Question(title: String, content: String, author: RegisteredUser)
+    +~Question()
   }
 
   class Answer {
@@ -204,17 +217,8 @@ classDiagram
     +question: Question
     +provideAnswer()
     +displayAnswer()
-  }
-
-  class NutritionTip {
-    +id: String
-    +title: String
-    +content: String
-    +dietaryFocus: List<String>
-    +author: Dietitian
-    +creationDate: Date
-    +verified: boolean
-    +displayTip()
+    +Answer(id: String, content: String, author: Dietitian, question: Question)
+    +~Answer()
   }
 
   class Flag {
@@ -226,17 +230,11 @@ classDiagram
     +status: String
     +reportContent()
     +updateStatus(String)
-  }
-
-  class CookApplication {
-    +recipeList: List<Recipe>
-    +userName: String
-    +applicationStatus: String
-    +checkApplicationStatus()
+    +Flag(contentReference: Object, reason: String, reporter: RegisteredUser)
+    +~Flag()
   }
 
   class AuthenticationSystem {
-    +validateCredentials(String, String): boolean
     +hashPassword(String): String
     +generateResetToken(): String
     +verifyEmail(String): boolean
@@ -251,15 +249,6 @@ classDiagram
     +manageUserPreferences(RegisteredUser)
   }
 
-  class Database {
-    - users: List<User>
-    - recipes: List<Recipe>
-    - comments: List<Comment>
-    - mealPlans: List<MealPlan>
-    - shoppingLists: List<ShoppingList>
-    - markets: List<Market>
-  }
-
   RegisteredUser "1" -- "*" Recipe : creates >
   RegisteredUser "1" -- "*" MealPlan : owns >
   RegisteredUser "1" -- "*" Comment : writes >
@@ -267,7 +256,6 @@ classDiagram
   RegisteredUser "1" -- "*" Question : asks >
   RegisteredUser "1" -- "*" Media : uploads >
   RegisteredUser "1" -- "*" Flag : reports >
-  RegisteredUser "1" -- "*" CookApplication: applies >
   RegisteredUser "1" -- "*" Discussion : creates >
 
   Recipe "*" -- "*" Ingredient : contains >
@@ -279,10 +267,8 @@ classDiagram
 
   Dietitian "1" -- "*" Answer : provides >
   Dietitian "1" -- "1" Media: includes >
-  Dietitian "1" -- "*" NutritionTip : authors >
 
   Question "1" -- "*" Answer : receives >
 
   Ingredient "*" -- "*" Market : sold at >
-  Dietitian "1" -- "*" CookApplication: handles >
   Admin "1" -- "*" Flag : handles >
