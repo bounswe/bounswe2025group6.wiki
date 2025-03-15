@@ -1,6 +1,41 @@
 # Sequence Diagrams
 
 <details>
+<summary>Log in</summary>
+
+```mermaid
+sequenceDiagram
+
+actor User as Personal User
+
+User ->> System : login(username,password)
+
+activate System
+
+System -->> System : h = hashPassword(password)
+
+System ->> Database : query(username, h)
+
+activate Database
+
+Database -->> System : response
+
+deactivate Database
+
+alt response == FOUND
+
+System -->> User : true
+
+else response != FOUND
+
+System -->> User : false
+
+deactivate System
+end
+```
+</details>
+
+<details>
 <summary> Like A Recipe</summary>
 
 ```mermaid
