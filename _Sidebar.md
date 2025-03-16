@@ -25,6 +25,7 @@
   - [Meeting Notes 3 (27.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-3)
   - [Meeting Notes 4 (04.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-4)
   - [Meeting Notes 5 (06.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-5)
+  - [Meeting Notes 6 (13.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-6)
 
 # 📚 Lecture Notes
   - [Lecture Notes 1 (13.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
