@@ -47,4 +47,5 @@
 | 2 | Update Class Diagram                        | Bahadır                                 | Özgür         | 18.03.2025    | [Issue 104](https://github.com/bounswe/bounswe2025group6/issues/104)        |
 | 3 | Creating Some Sequence Diagrams             | Ali                                     | Selçuk, Cem | 14.03.2025    | [Issue 101](https://github.com/bounswe/bounswe2025group6/issues/101)|
 | 4 | Meeting Notes 6                             | Celil                                   | Bahadır     | 16.03.2025    | [Issue 102](https://github.com/bounswe/bounswe2025group6/issues/102)|
+| 5 | Review Diagrams                         | Ahmet                               | Muhammed     | 20.03.2025    | [Issue 105](https://github.com/bounswe/bounswe2025group6/issues/105)|
 ---
