@@ -1,3 +1,6 @@
+<img src="https://github.com/user-attachments/assets/69f2a563-6155-42a7-9b0d-fa008c7c63ce" width="500" height="500" />
+
+
 ## **Scenario Title**  
 - Budget Cooking Tips Community Engagement
 
