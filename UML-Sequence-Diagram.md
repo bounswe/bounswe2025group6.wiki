@@ -179,6 +179,29 @@ else TU ALREADY in RU.followedUsers
 end
 
 ```
+</details><details>
+<summary> Delete A Recipe Comment</summary>
+
+```mermaid
+sequenceDiagram
+participant RU as RegisteredUser
+participant RC as RecipeComment
+participant R as Recipe
+participant DB as Database
+Note over RC: RC.author: RegisteredUser  
+Note over R: R.comments: List<RecipeComment>
+
+RU->>RC: deleteRecipeComment()
+RC->>DB: delete()  // Persist deletion of RC
+DB-->>RC: {status, result}
+alt status = success
+    Note over R: RC removed from R.comments
+    Note over RU: Comment deletion successful
+else status = failure
+    Note over RU: Comment deletion failed
+end
+
+```
 </details>
 <details>
 <summary> Post a Question (Draft) </summary>
