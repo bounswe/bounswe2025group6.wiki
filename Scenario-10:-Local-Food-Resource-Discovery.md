@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/32a729a5-13bb-425b-ad52-5e58996330e2" width="500" height="500" />
+
 ## **Scenario Title**  
 - Finding Affordable Local Food Resources
 
