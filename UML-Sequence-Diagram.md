@@ -8,6 +8,8 @@ sequenceDiagram
 
 actor User as Personal User
 
+participant System as AuthenticationSystem
+
 User ->> System : login(username,password)
 
 activate System
@@ -18,19 +20,63 @@ System ->> Database : query(username, h)
 
 activate Database
 
-Database -->> System : response
+Database -->> System : status
 
 deactivate Database
 
 alt response == FOUND
 
-System -->> User : true
+System -->> User : response
 
 else response != FOUND
 
-System -->> User : false
+System -->> User : response
 
 deactivate System
+end
+```
+</details>
+
+<details>
+<summary>Register</summary>
+
+```mermaid
+sequenceDiagram
+
+actor User as Non-Registered User
+
+User ->> NonRegisteredUser : register(username,password,email)
+
+activate NonRegisteredUser
+
+
+NonRegisteredUser -->> NonRegisteredUser : response = validateEmail(email)
+
+alt response == true
+
+NonRegisteredUser ->> AuthenticationSystem : hashPassword(password)
+
+activate AuthenticationSystem
+
+AuthenticationSystem -->> NonRegisteredUser : h
+
+deactivate AuthenticationSystem
+
+NonRegisteredUser ->>  Database : add(username, h ,email)
+
+activate Database
+
+Database -->> NonRegisteredUser : status
+
+deactivate Database
+
+NonRegisteredUser -->> User : response
+
+else response == false
+
+NonRegisteredUser -->> User : response
+
+deactivate NonRegisteredUser
 end
 ```
 </details>
