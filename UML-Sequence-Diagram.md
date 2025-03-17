@@ -131,17 +131,16 @@ participant DB as Database
 Note over RU: RU.likedRecipes: List<Recipe>
 Note over R: R.likes: int
 
-RU->>R: likeRecipe(Recipe)
-RU->>DB: likedRecipes.add(Recipe)
+RU->>DB: likeRecipe(Recipe)
 DB-->>RU: {status, result}
 alt status = success
-    RU->>DB: addLike(Recipe)
     Note over RU: Recipe added
     Note over R: R.likes incremented
     
 else status = failure
     Note over RU: No changes made to R.likes
 end
+
 
 ```
 </details>
