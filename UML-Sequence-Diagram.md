@@ -1,7 +1,7 @@
 # Sequence Diagrams
 
 <details>
-<summary>Log in</summary>
+<summary>Log in*</summary>
 
 ```mermaid
 sequenceDiagram
@@ -38,7 +38,7 @@ end
 </details>
 
 <details>
-<summary>Register</summary>
+<summary>Register*</summary>
 
 ```mermaid
 sequenceDiagram
@@ -82,7 +82,7 @@ end
 </details>
 
 <details>
-<summary>Rate Health Score of a Recipe</summary>
+<summary>Rate Health Score of a Recipe*</summary>
 
 ```mermaid
 sequenceDiagram
@@ -116,6 +116,8 @@ Dietitian -->> User : response
 deactivate Dietitian
 ```
 </details>
+
+*: In these diagrams, error/exception handling due to reasons unrelated to the user input are omitted for the sake of simplicity.
 
 <details>
 <summary> Like A Recipe</summary>
