@@ -131,16 +131,20 @@ participant DB as Database
 Note over RU: RU.likedRecipes: List<Recipe>
 Note over R: R.likes: int
 
-RU->>DB: likeRecipe(Recipe)
-DB-->>RU: {status, result}
-alt status = success
-    Note over RU: Recipe added
-    Note over R: R.likes incremented
-    
-else status = failure
-    Note over RU: No changes made to R.likes
+RU->>R: likeRecipe(Recipe)
+alt Recipe NOT in RU.likedRecipes
+        R->>DB: addLike(Recipe)
+        DB-->>RU: {status, result}
+        alt status = success        
+            Note over R: R.likes incremented
+            RU->>DB: likedRecipes.add(Recipe)
+            Note over RU: Recipe added
+        else status = failure
+            Note over RU: Failed to update recipe likes
+        end
+else Recipe ALREADY in RU.likedRecipes
+    Note over RU: No DB update required
 end
-
 
 ```
 </details>
@@ -149,13 +153,12 @@ end
 
 ```mermaid
 sequenceDiagram
-actor U as User (logged in)
 participant RU as RegisteredUser (Follower)
 participant TU as RegisteredUser (Target)
 participant DB as Database
 Note over RU: RU.followedUsers: List<RegisteredUser>
 Note over TU: TU.followerUsers: List<RegisteredUser>
-U->>RU: followUser(TU)
+RU->>TU: followUser(TU)
 alt TU NOT in RU.followedUsers
     RU->>DB: updateFollowRecords(RU, TU)
     DB-->>RU: {status, result}
@@ -169,6 +172,8 @@ alt TU NOT in RU.followedUsers
 else TU ALREADY in RU.followedUsers
     Note over RU: Follow relationship exists
 end
+
+
 
 ```
 </details><details>
