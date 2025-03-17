@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/45985b26-173a-4a3f-95d0-40a61cfe3fc8" width="500" height="500" />
+
 ## **Scenario Title**  
 - Dietitian Verification and Nutritional Advice
 
@@ -43,10 +45,12 @@
 - The system logs Dr. Ayşe's professional activities for her monthly professional contribution report.
 
 ## **Requirements Covered**  
-- **1.1.3.2.1.2: Dietitian Permissions**  
-  - **1.1.3.2.1.2.1** Dietitians shall have all Standard User permissions.
-  - **1.1.3.2.1.2.2** Dietitians shall be able to provide verified nutrition advice.
-  - **1.1.3.2.1.2.3** Dietitians shall have access to a professional dietitian dashboard for managing clients.
+- **1.1.3.3: Dietitian Permissions**  
+  - **1.1.3.3.1 ** Dietitians shall inherit all Registered User permissions.
+  - **1.1.3.3.2 ** Dietitians shall be able to provide verified nutrition advice.
+  - **1.1.3.3.3 ** Dietitians shall be able to rate recipes based on nutritional quality.
+  - **1.1.3.3.7 ** Dietitians shall be able to answer questions on the Q&A page.
+
 
 - **1.2.2: Nutrition Education**  
   - **1.2.2.1** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.
