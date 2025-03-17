@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/d7b2297a-ab65-4c57-90bc-6aaa76512cf1" width="500" height="500" />
+
 ## **Scenario Title**  
 - Budget-Conscious Recipe Discovery and Filtering
 
@@ -47,6 +49,7 @@
 
 ## **Requirements Covered**  
 - **1.1.3.2.1.1: Standard User Permissions**  
+  - **1.1.3.2.1.1.2** Users shall be able to participate in community discussions.
   - **1.1.3.2.1.1.5** Users shall be able to bookmark recipes and meal plans.
   - **1.1.3.2.1.1.6** Users shall be able to comment on and rate recipes.
   - **1.1.3.2.1.1.7** Users shall be able to access nutrition tips based on dietary preferences.
