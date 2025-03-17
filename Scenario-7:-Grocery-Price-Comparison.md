@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/f629668b-7b91-4139-baf7-4cb242737ff9" width="500" height="500" />
+
 ## **Scenario Title**  
 - Market Price Comparison and Shopping Optimization
 
