@@ -32,7 +32,7 @@ classDiagram
     +commentOnRecipe(Recipe)
     +likeRecipe(Recipe)
     +rateRecipe(Recipe, String, int)
-    +askQuestion(String)
+    +askQuestion(title: String, content: String)
     +createMealPlan()
     +deleteAccount()
     +changeUsername(String)
@@ -209,8 +209,6 @@ classDiagram
     +timestamp: Date
     +author: RegisteredUser
     +answers: List<Answer>
-    +tags: List<String>
-    +askQuestion()
     +displayQuestion()
     +addAnswer(Answer)
     +Question(title: String, content: String, author: RegisteredUser)
