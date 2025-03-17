@@ -132,19 +132,15 @@ Note over RU: RU.likedRecipes: List<Recipe>
 Note over R: R.likes: int
 
 RU->>R: likeRecipe(Recipe)
-alt Recipe NOT in RU.likedRecipes
-    RU->>DB: likedRecipes.add(Recipe)
-    DB-->>RU: {status, result}
-    alt status = success
-        RU->>DB: addLike(Recipe)
-        Note over RU: Recipe added
-        Note over R: R.likes incremented
-        
-    else status = failure
-        Note over RU: No changes made to R.likes
-    end
-else Recipe ALREADY in RU.likedRecipes
-    Note over RU: No DB update required
+RU->>DB: likedRecipes.add(Recipe)
+DB-->>RU: {status, result}
+alt status = success
+    RU->>DB: addLike(Recipe)
+    Note over RU: Recipe added
+    Note over R: R.likes incremented
+    
+else status = failure
+    Note over RU: No changes made to R.likes
 end
 
 ```
