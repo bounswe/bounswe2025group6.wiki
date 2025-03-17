@@ -63,7 +63,7 @@
   - [Scenario 3 - User Login](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-3-%E2%80%90-User-Login)
   - [Scenario 4 - User Deletion](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-4-%E2%80%90-User-Deletion)
   - [Scenario 5 - Upload & Edit Recipe](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-5-%E2%80%90-Upload-&-Edit-Recipe)
-  - [Scenario 6 - Weekly Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-6:-Weekly-Meal-Planning)
+  - [Scenario 6 - Single Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-6:-Single-Meal-Planning)
   - [Scenario 7 - Grocery Price Comparison](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-7:-Grocery-Price-Comparison)
   - [Scenario 8 - Community Forum](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-8:-Community-Forum-Interaction)
   - [Scenario 9 - Recipe Discovery & Filter](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-9:-Recipe-Discovery-and-Filtering)
