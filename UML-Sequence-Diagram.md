@@ -82,6 +82,42 @@ end
 </details>
 
 <details>
+<summary>Rate Health Score of a Recipe</summary>
+
+```mermaid
+sequenceDiagram
+
+actor User as Dietitian (User)
+
+
+User ->> Dietitian : rateRecipeHealthiness(recipe, score)
+
+activate Dietitian
+
+participant R as recipe : Recipe
+
+Dietitian ->> R : updateRating("health", score)
+activate R
+
+R ->> Database : update(recipe.id, recipe.healthRating)
+
+activate Database
+
+Database -->> R : status
+
+deactivate Database
+
+R -->> Dietitian : response
+
+deactivate R
+
+Dietitian -->> User : response
+
+deactivate Dietitian
+```
+</details>
+
+<details>
 <summary> Like A Recipe</summary>
 
 ```mermaid
