@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/b909c038-fb1d-45de-93e9-514aef076388" width="500" height="500" />
+
 ## **Scenario Title**  
 - Market Product Updates and Inventory Management
 
