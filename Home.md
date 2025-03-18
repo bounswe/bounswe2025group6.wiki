@@ -46,6 +46,9 @@ Below are links to important resources to keep everyone informed and aligned:
   - [Meeting Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
   - [Meeting Notes 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-3)
   - [Meeting Notes 4](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-4)
+  - [Meeting Notes 5](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-5)
+  - [Meeting Notes 6](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-6)
+  - [Meeting Notes 7](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-7)
 - **Lecture Notes**: Materials and notes from the lectures relevant to our project:
   - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
   - [Lecture Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
