@@ -138,3 +138,25 @@ Outside of coding, I enjoy:
     </tbody>
   </table>
 </details>
+
+<details>
+  <summary>📅 Week 4</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Create Sequence Diagram</td>
+        <td>Documentation</td>
+        <td>3 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/101">#101</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
