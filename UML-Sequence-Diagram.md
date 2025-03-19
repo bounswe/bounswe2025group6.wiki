@@ -296,7 +296,8 @@ sequenceDiagram
         RU-->>U: {result}
     else NO matching recipes found
         DB-->>RU: {empty list}
-        RU->>RU: show "No matching recipes found"
+        RU-->>U: {empty list}
+        Note over U: No matching recipes found
     end
 
 ```
