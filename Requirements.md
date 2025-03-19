@@ -5,7 +5,6 @@
 -   **Budget Grocery:** A category of groceries that are affordable and cost-effective, offering budget-friendly ingredient options for meals.
 - **Large Grocery Markets:** Big supermarket chains that offer a wide range of food products and ingredients.
 - **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
-- **Local Markets:** Independent grocery stores that are smaller in size compared to supermarket chains.
 - **Shopping List:** A list generated for a selected meal, detailing the necessary ingredients.  
 - **Non-Registered User:** A Non-Registered User refers to a visitor on the sign-in page who cannot access the platform's functionalities.
 - **Log In:** An action that allows users to pass the security phase and interact with the platform.  
