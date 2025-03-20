@@ -201,7 +201,7 @@ end
 ```
 </details>
 <details>
-<summary> Post a Question (Draft) </summary>
+<summary> Post a Question (Ali Gokcek) </summary>
 
 ```mermaid
 sequenceDiagram
@@ -213,29 +213,29 @@ sequenceDiagram
     Note over RU: RU.askedQuestions : List<Question>
     Note over Q: Q.id, Q.title, Q.content, Q.timestamp, etc.
 
-    U->>RU: askQuestion(title, content, tags)
+    U->>RU: askQuestion(title, content)
     alt question is VALID
-        RU->>Q: createQuestion(title, content, tags)
+        RU->>Q: construct Question(title, content, RU)
         Note over Q: sets Q.author = RU<br/>assigns Q.id, Q.timestamp, etc.
         Q->>DB: saveQuestion(Q)
         DB-->>RU: {status}
         alt status = success
             RU->>RU: askedQuestions.add(Q)
             Note over RU: Q added to askedQuestions
+            RU-->>U: show "Question successfully added"
         else status = failure
             
             Note over RU: rollback changes
-            RU->>RU: show error "Question could not be posted"
+            RU-->>U: show error "Question could not be posted"
         end
     else question is INVALID
-        RU->>RU: show error "Invalid question data"
+        RU-->>U: show error "Invalid question data"
     end
-
 
 ```
 </details>
 <details>
-<summary> Rate Taste/Difficulty Score (Draft) </summary>
+<summary> Rate Taste/Difficulty Score (Ali Gokcek) </summary>
 
 ```mermaid
 sequenceDiagram
@@ -244,41 +244,34 @@ sequenceDiagram
     participant R as Recipe
     participant DB as Database
 
-    Note over RU: RU.ratedRecipes : Map<Recipe, (tasteScore, difficultyScore)>
+    Note over RU: RU.ratedRecipes : List<Recipe>
     Note over R: R.tasteScore : double<br/>R.difficultyScore : double<br/>R.numberOfRatings : int
 
-    U->>RU: rateRecipe(R, taste, difficulty)
-    alt R NOT in RU.ratedRecipes
-        RU->>R: addRating(taste, difficulty)
-        Note over R: updates aggregate ratings<br/>e.g., R.tasteScore, R.difficultyScore
-        R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
-        DB-->>RU: {status, result}
-        alt status = success
-            RU->>RU: ratedRecipes.put(R, [taste, difficulty])
+    U->>RU: rateRecipe(R, category, rate)
+    RU->>R: updateRating(category, rate)
+    Note over R: updates aggregate ratings<br/>e.g., R.tasteScore, R.difficultyScore
+    R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
+    DB-->>R: {status}
+    R-->>RU: {status}
+    alt status = success
+        alt R NOT in RU
+            RU->>RU: ratedRecipes.put(R)
             Note over RU: first time rating stored
-        else status = failure
-            Note over RU: rollback changes if needed
-            RU->>RU: show error "Rating could not be recorded"
+        else R ALREADY in RU
+            Note over RU: no changes needed on RU
         end
-    else R ALREADY in RU.ratedRecipes
-        RU->>R: updateRating(taste, difficulty)
-        Note over R: recalculates R.tasteScore, R.difficultyScore
-        R->>DB: updateRecipeRating(R.id, R.tasteScore, R.difficultyScore)
-        DB-->>RU: {status, result}
-        alt status = success
-            RU->>RU: ratedRecipes.replace(R, [taste, difficulty])
-            Note over RU: updated rating stored
-        else status = failure
-            Note over RU: rollback changes if needed
-            RU->>RU: show error "Rating could not be updated"
-        end
+        RU-->>U: show "Rating successfully recorded"
+    else status = failure
+        Note over RU: rollback changes if needed
+        RU-->>U: show error "Rating could not be recorded"
     end
+
 
 
 ```
 </details>
 <details>
-<summary> Filter Recipes (Draft) </summary>
+<summary> Filter Recipes (Ali Gokcek) </summary>
 
 ```mermaid
 sequenceDiagram
