@@ -176,8 +176,8 @@ Outside of coding, I enjoy:
       <tr>
         <td>Review Sequence Diagram</td>
         <td>Documentation</td>
-        <td>1 hours</td>
-        <td>TBA</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/101">#107</a></td>
       </tr>
     </tbody>
   </table>
