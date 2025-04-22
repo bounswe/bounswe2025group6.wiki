@@ -48,3 +48,6 @@ Zeynep needs to create a weekly meal plan that automatically detects nut-based a
 - **1.2.4.6**: The system shall filter through suggested meal plans based on prices and preferences.
 - **1.2.4.7**: The system shall generate shopping lists based on selected meal plan.
 - **1.2.4.11**: The system shall detect potential allergens and provide warnings.
+
+## Mockups
+![ChatGPT Image Apr 22, 2025 at 05_58_52 PM-2](https://github.com/user-attachments/assets/126cddda-d065-4396-b64c-8825313ac2d0)
