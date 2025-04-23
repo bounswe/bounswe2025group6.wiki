@@ -49,6 +49,8 @@ Below are links to important resources to keep everyone informed and aligned:
   - [Meeting Notes 5](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-5)
   - [Meeting Notes 6](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-6)
   - [Meeting Notes 7](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-7)
+  - **Backend Subgroup Meeting Notes**:
+    - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1)
 - **Lecture Notes**: Materials and notes from the lectures relevant to our project:
   - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
   - [Lecture Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
