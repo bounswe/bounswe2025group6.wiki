@@ -73,9 +73,8 @@
    - 1.1.3.2.9 Registered users shall be able to bookmark recipes and meal plans.  
    - 1.1.3.2.10 Registered users shall be able to delete their comments on recipes and retract their likes from recipes.	
    - 1.1.3.2.11 Registered users shall be able to rate recipes based on taste and difficulty.  
-   - 1.1.3.2.12 Registered users shall be able to access nutrition tips based on dietary preferences. TODO: isn't this a system requirement?
-   - 1.1.3.2.13 Registered users shall gain the role of home cook if they provide 5 recipes that are approved by a dietitian user.
-   - 1.1.3.2.14 Registered users shall be able to ask questions on the Q&A page.
+   - 1.1.3.2.12 Registered users shall gain the role of home cook if they provide 5 recipes that are approved by a dietitian user.
+   - 1.1.3.2.13 Registered users shall be able to ask questions on the Q&A page.
 
   - #### **1.1.3.3 Dietitian**
        - 1.1.3.3.1 Dietitians shall inherit all registered user requirements.
@@ -83,6 +82,7 @@
        - 1.1.3.3.4 Dietitians shall be able to rate recipes on a 1–5 scale in terms of healthiness.
        - 1.1.3.3.5 Dietitians shall have a personal profile page within the system to display their professional information (name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, and website link.)
        - 1.1.3.3.6 Dietitians shall be able to answer questions on the Q&A page.
+       - 1.1.3.3.7 Dietitians shall be able to provide nutrition tips on the Q&A page.
 
    - #### **1.1.3.4 Home Cook**
        - 1.1.3.4.1 Home cooks shall inherit all registered user requirements.
@@ -99,7 +99,6 @@
    - 1.1.3.5.4 Admins shall be able to update local resource listings (food banks, farmers' markets).  
    - 1.1.3.5.5 Admins shall be able to manage reported content and user issues.
 
-
 ----------
 # 1.2 System Requirements
 
@@ -115,6 +114,7 @@
 - **1.2.2.1:** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.
 - **1.2.2.2:** The system shall restrict responses to user questions on the Q&A page to verified dietitians only, with their answers highlighted or prioritized.
 - **1.2.2.3:** The system shall allow verified dietitians to rate uploaded recipe based on nutrition values.
+- **1.2.2.4:** The system shall allow registered users to access nutrition tips based on their food allergies.
 
 ## 1.2.3 Community Recipe Sharing
 - **1.2.3.1:** The system shall provide step-by-step guides for meal preparation for each recipe.
