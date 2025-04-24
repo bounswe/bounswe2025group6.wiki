@@ -43,7 +43,7 @@
 
 ### **1.1.2 Profile Management**
    - 1.1.2.1 Registered users shall be able to view their profile page.      
-   - 1.1.2.2 Registered users shall be able to set dietary preferences for personalized recommendations.  
+   - 1.1.2.2 Registered users shall be able to specify food allergies (e.g., nuts, dairy, gluten, shellfish), which the system shall use to filter out incompatible recipes and provide personalized recipe recommendations accordingly.
    - 1.1.2.3 Registered users shall be able to upload, update, and remove their profile photo.  
    - 1.1.2.4 Registered users should be able to change their username and password.  
    - 1.1.2.5 Registered users shall be able to update their email address.
@@ -60,8 +60,7 @@
  - #### **1.1.3.1 Non Registered User**
    - 1.1.3.1.1 Non-registered users shall be able to register.
    - 1.1.3.1.2 Non-registered users shall be able to see Terms of Use and Privacy Policy.
-   - 1.1.3.1.3 Non-registered users shall be able to use forget password functionality. 
-
+   - 1.1.3.1.3 Non-registered users shall be able to initiate a password reset process by providing their email, which the system shall use to send a secure reset link.
  - #### **1.1.3.2 Registered User**
    - 1.1.3.2.1 Registered users shall inherit all non-registered user requirements.
    - 1.1.3.2.2 Registered users shall be able to browse recipes, nutrition tips, and the local resource directory.
@@ -81,11 +80,9 @@
   - #### **1.1.3.3 Dietitian**
        - 1.1.3.3.1 Dietitians shall inherit all registered user requirements.
        - 1.1.3.3.2 Dietitians shall upload a verification document for validation of their account. 
-       - 1.1.3.3.3 Dietitians shall be able to provide verified nutrition advice.
-       - 1.1.3.3.4 Dietitians shall have access to a professional dietitian dashboard for managing clients. TODO: there isn't such functionality?
-       - 1.1.3.3.5 Dietitians shall be able to rate recipes in terms of healthiness.
-       - 1.1.3.3.6 Dietitians shall have a personal profile page within the system to display their professional information (name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, and website link.)
-       - 1.1.3.3.7 Dietitians shall be able to answer questions on the Q&A page.
+       - 1.1.3.3.4 Dietitians shall be able to rate recipes on a 1–5 scale in terms of healthiness.
+       - 1.1.3.3.5 Dietitians shall have a personal profile page within the system to display their professional information (name, university/college where they obtained their degree(s), areas of expertise, phone number, email, clinic location, and website link.)
+       - 1.1.3.3.6 Dietitians shall be able to answer questions on the Q&A page.
 
    - #### **1.1.3.4 Home Cook**
        - 1.1.3.4.1 Home cooks shall inherit all registered user requirements.
