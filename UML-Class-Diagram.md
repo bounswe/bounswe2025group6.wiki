@@ -6,7 +6,7 @@ classDiagram
     +email: String
     +password: String
     +profilePhoto: Media
-    +dietaryPreferences: List<String>
+    +foodAllergies: List<String>
     +notificationPreferences: Map<String, Boolean>
     +profileVisibility: String
     +recipeCount: Integer
