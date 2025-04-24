@@ -210,7 +210,7 @@ Unexpected events occurred
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/110">#110</a></td>
       </tr>
       <tr>
-        <td>Research and document Flutterr</td>
+        <td>Research and document Flutter</td>
         <td>Documentation</td>
         <td>3 hours</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/117">#117</a></td>
