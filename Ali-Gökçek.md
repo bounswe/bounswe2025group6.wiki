@@ -182,3 +182,39 @@ Outside of coding, I enjoy:
     </tbody>
   </table>
 </details>
+---
+Unexpected events occurred
+---
+<details>
+  <summary>📅 Week 11</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Review Sequence Diagram</td>
+        <td>Documentation</td>
+        <td>1 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/115">#115</a></td>
+      </tr>
+      <tr>
+        <td>Decide on mobile tech stack</td>
+        <td>Discussion</td>
+        <td>1 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/110">#110</a></td>
+      </tr>
+      <tr>
+        <td>Learn Flutter</td>
+        <td>Implementation</td>
+        <td> ~ hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/110">#110</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
