@@ -4,19 +4,19 @@
 
 ## **Actors**
 
--   **Registered Dietitian (Derya)**: A professional who wants to add nutrition tips to her profile.
+-   **Registered Dietitian (Derya)**: A professional who wants to add nutrition tips to Q and A page.
     
 
 ## **Preconditions**
 
 -   Derya has a registered dietitian account and is logged in.
     
--   The system has a dedicated section for nutrition tips under dietitian profiles.
+-   The system allows dietitians to start a discussion under the Q&A section.
     
 
 ----------
 
-## **Scenario: Adding Nutrition Tips to a Dietitian Profile**
+## **Scenario: Adding Nutrition Tips to the Q&A section**
 
 ### **1. Navigating to Nutrition Tips Section**
 
@@ -51,7 +51,7 @@
 
 ## **Postconditions**
 
--   The new nutrition tip is successfully added to Derya’s profile and visible to users.
+-   The new nutrition tip is successfully added to the Q&A section as a new post and visible to all users.
     
 -   Derya can manage her existing tips.
     
@@ -65,7 +65,8 @@
 
 ### **Related Requirements**
 
--   [1.1.3.2.1.1.3] Dietitian Shall be able to provide verified nutrition advice.
+-   [1.1.3.3.7] Dietitians shall be able to provide nutrition tips on the Q&A page.
+
 
 ## **Mockups**  
 
