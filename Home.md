@@ -58,6 +58,7 @@ Below are links to important resources to keep everyone informed and aligned:
   - [Lecture Notes 4](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-4)
 - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices) - Team best practices.
 - [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, and branching strategies.
+- [MySQL Usage Guide](https://github.com/bounswe/bounswe2025group6/wiki/MySQL-Usage-Guide)
 - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources) - Resources we used during development processes.
 
 ---
