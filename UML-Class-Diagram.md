@@ -37,6 +37,7 @@ classDiagram
     +deleteAccount()
     +changeUsername(String)
     +changePassword(String)
+    +searchUsers(keyword: String): List<RegisteredUser>   %% search %%
     +RegisteredUser(username: String, email: String, password: String)
     +~RegisteredUser()
   }
@@ -108,6 +109,8 @@ classDiagram
     +addLike()
     +removeLike()
     +updateRating(String, int)
+    +searchRecipes(keyword: String): List<Recipe>              %% search %%
+    +filterRecipes(criteria: Map<String, Object>): List<Recipe> %% filter %%
     +Recipe(id: String, name: String, ingredients: List<Ingredient>, steps: List<String>, prepTime: int, cookTime: int, mealType: String, creator: RegisteredUser)
     +~Recipe()
   }
@@ -121,6 +124,8 @@ classDiagram
     +allergens: List<String>
     +dietaryInfo: List<String>
     +displayInfo()
+    +searchIngredients(keyword: String): List<Ingredient>             %% search %%
+    +filterIngredients(criteria: Map<String, Object>): List<Ingredient> %% filter %%
     +Ingredient(id: String, name: String, quantity: double, unit: String, category: String, allergens: List<String>, dietaryInfo: List<String>)
     +~Ingredient()
   }
@@ -141,6 +146,8 @@ classDiagram
     +removeRecipe(Date, String)
     +checkBudgetWarning(double)
     +shareWithFollowers()
+    +searchMealPlans(keyword: String): List<MealPlan>              %% search %%
+    +filterMealPlans(criteria: Map<String, Object>): List<MealPlan> %% filter %%
     +MealPlan(name: String, creationDate: Date, meals: Map<Date, Map<String, Recipe>>, owner: RegisteredUser, visibility: String)
     +~MealPlan()
   }
@@ -198,6 +205,8 @@ classDiagram
     +productList: List<Ingredient, double>
     +updateProductPrices()
     +displayMarketInfo()
+    +searchMarkets(keyword: String): List<Market>                %% search %%
+    +filterMarkets(criteria: Map<String, Object>): List<Market>  %% filter %%
     +Market(name: String, type: String, contactInfo: String)
     +~Market()
   }
