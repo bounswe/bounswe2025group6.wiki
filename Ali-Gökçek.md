@@ -182,9 +182,9 @@ Outside of coding, I enjoy:
     </tbody>
   </table>
 </details>
---
+-----
 Unexpected events occurred
---
+-----
 <details>
   <summary>📅 Week 11</summary>
   <table>
