@@ -165,7 +165,7 @@ classDiagram
     +timestamp: Date
     +author: RegisteredUser
     +targetRecipe: Recipe
-    +delete()
+    +deleteRecipeComment()
     +recipeComment()
   }
 
@@ -175,7 +175,7 @@ classDiagram
     +timestamp: Date
     +author: RegisteredUser
     +targetDiscussion: Discussion
-    +delete()
+    +deleteDiscussionComment()
     +DiscussionComment()
   }
 
