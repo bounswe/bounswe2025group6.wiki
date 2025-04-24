@@ -41,8 +41,9 @@
 # 🛠️ Team Best Practices
   - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices)
 
-# ✍️ Git Guide
+# ✍️ Guidance
   - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
+  - [MySQL Guide](https://github.com/bounswe/bounswe2025group6/wiki/MySQL-Usage-Guide)
   
 # ❗ Issues
  - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
