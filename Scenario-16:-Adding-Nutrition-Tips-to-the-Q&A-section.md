@@ -1,6 +1,6 @@
 <img width="607" alt="{B5AF1A30-9543-4972-8268-47B34281D327}" src="https://github.com/user-attachments/assets/77ae360e-a152-4904-be83-35062e2afdcc" />
 
-# Scenario 17: Adding Nutrition Tips to a Dietitian Profile
+# Scenario 17: Adding Nutrition Tips to the Q&A section
 
 ## **Actors**
 
