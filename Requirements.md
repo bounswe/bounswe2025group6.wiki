@@ -47,14 +47,13 @@
    - 1.1.2.3 Registered users shall be able to upload, update, and remove their profile photo.  
    - 1.1.2.4 Registered users should be able to change their username and password.  
    - 1.1.2.5 Registered users shall be able to update their email address.
-   - 1.1.2.6 Registered users shall be able to manage their notification preferences.
+   - 1.1.2.6 Registered users shall be able to manage their notification preferences via on/off toggles for different types of email notifications, including when a followed user or dietitian posts new content such as a recipe or comment; when another user bookmarks one of their recipes; when a user rates their recipe; when someone replies to a forum discussion they created; when someone replies to a Q&A post they created; and when a new user follows them.
    - 1.1.2.7 Registered users shall have the option to set their profile visibility to public or private.
-   - 1.1.2.8 Registered users should have the option to display achievements or badges on their profile.
-   - 1.1.2.9 Registered users shall be able to permanently delete their account through account settings.
-   - 1.1.2.10 Registered users shall see a confirmation step before permanently deleting their account to prevent accidental deletion.
-   - 1.1.2.11 Registered users shall be required to enter their password to verify their identity before account deletion.
-   - 1.1.2.12 Users shall be able to reset their password via email.
-   - 1.1.2.13 Registered users shall have a "Bookmarked Recipes" section in their profile.
+   - 1.1.2.8 Registered users shall have a section in their profile displaying achievements, including the total number of recipes they have created; the average rating across all their recipes; and the total number of bookmarks received for their recipes.
+   - 1.1.2.9 Registered users should have the option to display badges (Home Cook, Experienced Home Cook) on their profile.
+   - 1.1.2.10 Registered users shall be able to permanently delete their account through account settings.
+   - 1.1.2.11 Users shall be able to reset their password via email.
+   - 1.1.2.12 Registered users shall have a "Bookmarked Recipes" section in their profile, where they can save and access selected recipes for future reference.
 
 ### **1.1.3 User Types**
 
