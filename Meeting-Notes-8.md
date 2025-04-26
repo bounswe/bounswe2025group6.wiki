@@ -2,14 +2,14 @@
 
 **Date:** 21-04-2025  
 **Location:** Google Meet  
-**Note Taker:** Özgür Savaşçıoğlu
+**Note Taker:** Celil Özkan
 ---
 
 ## Agenda
 - Brief review of previous lectures.
 - Discussing and planning the development expectations and milestones.
 - Assigning initial tasks and group formations.
-- Brief checking for the leftover issues 
+- Brief checking for the pending issues 
 
 ---
 
@@ -38,6 +38,12 @@
     - The intermediate milestone will be used to monitor team progress and flexibility regarding possible team member changes.
 - WhatsApp groups will be formed for each team, alongside a main community group for general coordination.
 
+**Frameworks:**
+- Backend: Django 
+- DB: MySQL
+- Frontend: React
+- Mobile: Flutter
+
 **Team Assignments:**
 - Backend: Celil, Cem, Özgür
 - Mobile: Seyit, Ali
@@ -49,12 +55,14 @@
 
 | # | Details                                                                                             | Assignee(s)                | Reviewer(s) | Due    | Issue Link |
 |---|-----------------------------------------------------------------------------------------------------|-----------------------------|-------------|--------|------------|
-| 1 | Research and Document Docker| All Members           | TBD         | TBD    | TBD        |
-| 1 | Research and Document Docker| All Members           | TBD         | TBD    | TBD        |
-| 2 | Documentation about API concepts to be prepared and shared | All Members | TBD         | TBD    | TBD        |
-| 3 | Open an issue regarding document reading after the break | Özgür            | TBD         | TBD    | TBD        |
-| 4 | Form WhatsApp groups for each team and the main community | All Members | TBD         | TBD    | TBD        |
-| 5 | Set up Milestone 1 planning and define group-specific issues | Group Leads | TBD         | TBD    | TBD        |
-| 6 | Consult and decide on the required progress for the mid-May milestone | All Members | TBD         | TBD    | TBD        |
+| 1 | Research and Document Docker | Cem           | Celil & Özgür         | 27.04.2025    |[Docker](https://github.com/bounswe/bounswe2025group6/issues/123)        |
+| 2 | Research and Document MySQL | Özgür           | Celil & Cem         | 24.04.2025    |[MySQL](https://github.com/bounswe/bounswe2025group6/issues/113)        |
+| 3 | Research and Document Django | Celil           | Cem & Özgür         | 27.04.2025    | [Django](https://github.com/bounswe/bounswe2025group6/issues/116)       |
+| 4 | Research and Document React | TBD           | TBD         | TBD    | TBD        |
+| 5 | Research and Document Flutter | Ali           | Seyit         | 26.04.2025 | [Flutter](https://github.com/bounswe/bounswe2025group6/issues/117)      |
+| 6 | Set a meeting for backend subgroup | Celil | Özgür | 22.04.2025 | [Backend Meeting](https://github.com/bounswe/bounswe2025group6/issues/109)
+| 7 | Set a meeting for mobile subgroup | Seyit | Ali | 22.04.2025 | [Mobile Meeting](https://github.com/bounswe/bounswe2025group6/issues/110)
+| 8 | Revise & Finalize Requirements and Diagrams Based on Feedback | Ali | Ahmet & Seyit| 30.04.2025| [General Feedback Update](https://github.com/bounswe/bounswe2025group6/issues/115)
+| 9 | Consult and decide on the required progress for the mid-May milestone | All Members | TBD         | TBD    | TBD        |
 
 ---
