@@ -39,5 +39,6 @@
   - **1.1.3.1.3.1** Users shall be able to register as a specific user type, including "Dietitian".
   - **1.1.3.1.3.2** Users shall be able to provide additional credentials relevant to their selected user type (e.g., dietitian's license number).
 ## **Mockups**  
-![Image Not Implemented](https://github.com/user-attachments/assets/ef12b203-f114-48f9-9fb2-7d4c5d95d509)  
+![Mock up](https://github.com/user-attachments/assets/48a0d692-3cd4-4b2a-9b9b-08f641df4162)
+
 
