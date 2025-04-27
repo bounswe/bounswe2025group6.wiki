@@ -1,17 +1,17 @@
 # Django Quick-Start Guide
 
-## 1.1 What is Django?
+## 🐍 1.1 What is Django? 
 Django is a high level Python web framework that enables rapid development of secure and maintainable websites.
 It encourages clean, pragmatic design and follows the DRY (Don't Repeat Yourself) principle. Django is also MVT (Model, View, Template) architecture based.
 
-## 1.2 Hold on, what is a web framework?
+## 🖥️ 1.2 Hold on, what is a web framework? 
 
 A web framework is a server-side application framework which is designed to support the development of dynamic websites. With the help of a framework, you don’t have to handle the hassles of web development and its various components. Therefore, it makes the life of a web application developer much easier as they don’t have to code from scratch. There are various web development frameworks available in the market. Some of them are listed below:
 
 - **Frontend frameworks**: ReactJS, Angular, Vue.js, Svelte
 - **Backend frameworks**: Django, Ruby on Rails, Express.js, Flask, Spring Boot
 
-## 1.3 MVT - MVC, what are they?
+## ⚙️ 1.3 MVT - MVC, what are they? 
 
 Django follows the **MVT (Model-View-Template)** architecture, which is a slight variation of the more commonly known **MVC (Model-View-Controller)** pattern.
 
@@ -36,7 +36,7 @@ In a typical Django setup with a React frontend, **Django will not render HTML t
 
 ---
 
-## 2. Django Project and App Structure
+## 📂 2. Django Project and App Structure 
 A Django project is a collection of apps, settings, and configurations. An app in Django is a Python package that is used to perform a specific function within the project.
 
 **Basic Structure of a Django Project:**
@@ -76,7 +76,7 @@ This structure allows a Django developer to organize his project logically, with
 
 ---
 
-## 3. Setting Up a Django Project
+## 🚀 3. Setting Up a Django Project 
 
 Before setting up a Django project, it is a good practice to create a virtual environment to manage dependencies. Here's how you can do it:
 
@@ -124,7 +124,7 @@ After this, you can visit `http://127.0.0.1:8000/` in your browser to see the de
 
 ---
 
-## 4. Creating an App
+## 🛠️ 4. Creating an App 
 
 A Django project consists of one or more apps. Here's how to create an app:
 
@@ -145,7 +145,7 @@ A Django project consists of one or more apps. Here's how to create an app:
 
 ---
 
-## 5. URL Routing in Django
+## 🔗 5. URL Routing in Django 
 
 URL routing in Django is handled by the `urls.py` file, both at the project level and the app level.
 
@@ -171,7 +171,7 @@ URL routing in Django is handled by the `urls.py` file, both at the project leve
        path('', views.index, name='index'),
    ]
    ```
-## 6. Views in Django
+## 👀 6. Views in Django 
 
 Views in Django handle the logic behind requests and responses. A view can return a simple response, redirect, or render an HTML template.
 
@@ -191,7 +191,7 @@ Views in Django handle the logic behind requests and responses. A view can retur
        return HttpResponse("Hello, World!")
    ```
 
-## 7. Templates in Django
+## 🖌️ 7. Templates in Django 
 Templates are used to generate dynamic HTML pages in response to requests.
 
 **Creating a Template**:
@@ -227,7 +227,7 @@ Templates are used to generate dynamic HTML pages in response to requests.
 Since our team will be using React for the frontend, Django won't need to render HTML templates directly.
 Instead, Django will serve JSON data through APIs, and the React frontend will handle the rendering of the HTML based on the JSON data it receives.
 
-## 8. CORS Problem (Due to development with both a backend and frontend frameworks)
+## 🚧 8. CORS Problem  (Due to development with both a backend and frontend frameworks)
 
 When working with **Django as the backend** and **React as the frontend**, the frontend and backend will typically run on different ports during development. For example, Django might run on `http://127.0.0.1:8000/` and React on `http://127.0.0.1:3000/`. This causes a **CORS (Cross-Origin Resource Sharing)** issue, as browsers block requests between different ports by default.
 
@@ -262,7 +262,7 @@ In your settings.py, add the following setting to allow all origins to make requ
        "https://yourfrontenddomain.com",
    ]
    ```
-# 🧠 Common Questions
+# 🧠 Common Questions  
 
 ---
 
