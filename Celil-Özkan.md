@@ -290,6 +290,27 @@ Outside of coding, I enjoy:
    </tbody>	
    </table>
 </details>
+<details>
+  <summary>📅 Week 12</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td> Choose name and logo</td>	
+        <td> Discussion </td>	
+        <td> 2 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/126">#126</a></td>	
+      </tr>
+   </tbody>	
+   </table>
+</details>
 
 **----- There can be some potential mistakes in my weekly efforts table but I've done my best -----**
   	
