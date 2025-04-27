@@ -44,8 +44,10 @@
 
 # ✍️ Guidance
   - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
+  - [Django Guide](https://github.com/bounswe/bounswe2025group6/wiki/Django-Usage-Guide)
   - [MySQL Guide](https://github.com/bounswe/bounswe2025group6/wiki/MySQL-Usage-Guide)
   - [Flutter Guide](https://github.com/bounswe/bounswe2025group6/wiki/Flutter-Guide)
+
   
 # ❗ Issues
  - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
@@ -87,9 +89,6 @@
   - [Scenario 20 - Dietitian Rating of a Recipe](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-20-%E2%80%90-Dietitian-Rating)
 
 </details>
-
-# 📁 Resources
-  - [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources)
 
 # 🗂️ Templates 
   - [Meeting Agenda Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Template)
