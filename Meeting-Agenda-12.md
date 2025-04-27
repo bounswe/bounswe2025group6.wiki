@@ -11,16 +11,16 @@
 ## 📌 Agenda Topics
 
 1. **Finalize Project Name and Logo**  
-   - Celil have suggested some possible names for our projects and designed 2 possible logos. We have to finalize our decision about these. 
+   - Celil has suggested several possible names for our project and designed two potential logos. We need to make a final decision on these.
 
-2. **Discussing what did each subgroup do**  
-   - We need to go over the completed parts of our tasks subgroup by subgroup.
+2. **Review Subgroup Progress**  
+   - We will review the tasks completed by each subgroup and assess our progress.
 
-3. **Create a milestone before our main milestone**  
-   - We may want to create a milestone ending in 4 May to better organize our tasks.
+3. **Create an Interim Milestone**  
+   - We should consider setting a milestone with a deadline of May 4 to help better organize our tasks before the main milestone.
 
-4. **Decide on what futures will be completed for the main milestone (15 May)**  
-   - It should be discussed what futures will be postponed for the next semester.
+4. **Define Features for the Main Milestone (15 May)**  
+   - We need to discuss which features will be included in the main milestone and decide which features should be postponed to the next semester.
 
-5. **We still have many issues that are left from a month ago!!!**  
-   - Although we have talked about this problem many times we still have this problem. We need to act strictly against this problem.
+5. **Address Pending Issues from Last Month**  
+   - Although we’ve discussed this issue several times, many tasks remain unresolved. We need to take stricter action to address this problem.
