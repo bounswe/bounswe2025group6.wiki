@@ -308,6 +308,12 @@ Outside of coding, I enjoy:
         <td> 2 hours </td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/126">#126</a></td>	
       </tr>
+      <tr>	
+        <td> Create meeting agenda for week 12 </td>	
+        <td> Meeting </td>	
+        <td> 30 minutes </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/127">#127</a></td>	
+      </tr>
    </tbody>	
    </table>
 </details>
