@@ -30,5 +30,5 @@
   - 1.1.1.2.1 Users shall log in using their registered credentials.  
   - 1.1.1.2.2 Users shall be able to securely log out from the system.  
 
-## **Mockups**  
-![User Login](https://github.com/user-attachments/assets/4ca85adf-9755-4e16-ba56-452a4012b673)
+## **Mockups** 
+![Mock up](https://github.com/user-attachments/assets/ba92227c-ac49-46f2-a57c-3f7f4293558b)
