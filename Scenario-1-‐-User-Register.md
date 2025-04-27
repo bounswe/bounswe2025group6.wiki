@@ -35,4 +35,4 @@
   - **1.1.3.1.2.1** Users shall be able to register as a specific user type, including "Personal User".
 
 ## **Mockups**  
-![User Register](https://github.com/user-attachments/assets/833d2eaa-35ce-4661-b4d6-fab3f931c66e)
+![Updated mock up](https://github.com/user-attachments/assets/a4de0049-61a4-47e9-af7a-7d97c513addd)
