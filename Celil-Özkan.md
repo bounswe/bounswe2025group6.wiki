@@ -314,6 +314,12 @@ Outside of coding, I enjoy:
         <td> 30 minutes </td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/127">#127</a></td>	
       </tr>
+      <tr>	
+        <td> Create Milestones and Descriptions </td>	
+        <td> Documentation </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/133">#133</a></td>	
+      </tr>
    </tbody>	
    </table>
 </details>
