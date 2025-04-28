@@ -1,4 +1,5 @@
-<img src="https://github.com/user-attachments/assets/86320e9a-49b8-473a-95f5-a8ed324e8ab5" alt="Image" width="450" height="450"/>
+<img src="https://github.com/user-attachments/assets/3ad8b33e-aa57-48de-82dd-66f138e072aa" alt="Image" width="450" height="450"/>
+
 
 ## **Scenario Title**
 - **Bookmark a Meal and Access it in Profile Page**
@@ -32,5 +33,4 @@
   - **1.1.2.1.18** Registered users shall have a **"Bookmarked Recipes"** section in their profile.  
 
 ## Mock-up
-![Image](https://github.com/user-attachments/assets/5ce352a3-43c6-40c3-af2d-f8e043197957)
-
+![mockup](https://github.com/user-attachments/assets/d9ff2ebf-8030-4c95-95ef-86372170cb26)
