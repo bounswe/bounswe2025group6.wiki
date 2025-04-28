@@ -1,13 +1,13 @@
 # 👥 Team Members
-  - [Ahmet Hacıoğlu](Ahmet-Hacıoğlu)
-  - [Ahmet Selçuk Ersoy](Ahmet-Selçuk-Ersoy)
-  - [Ali Gökçek](Ali-Gökçek)
-  - [Bahadır Demirel](Bahadır-Demirel)
-  - [Cem Sarpkaya](Cem-Sarpkaya)
-  - [Celil Özkan](Celil-Özkan)
-  - [Muhammed Ekinci](Muhammed-Ekinci)
-  - [Özgür Savaşçıoğlu](Özgür-Savaşçıoğlu)
-  - [Seyit Mustafa Demir](Seyit-Mustafa-Demir)
+  - [Celil Özkan (Backend)](Celil-Özkan)
+  - [Cem Sarpkaya (Backend)](Cem-Sarpkaya)
+  - [Özgür Savaşçıoğlu (Backend)](Özgür-Savaşçıoğlu)
+  - [Ahmet Hacıoğlu (Frontend)](Ahmet-Hacıoğlu)
+  - [Ahmet Selçuk Ersoy (Frontend)](Ahmet-Selçuk-Ersoy)
+  - [Bahadır Demirel (Frontend)](Bahadır-Demirel)
+  - [Muhammed Ekinci (Frontend)](Muhammed-Ekinci)
+  - [Ali Gökçek (Mobile)](Ali-Gökçek)
+  - [Seyit Mustafa Demir (Mobile)](Seyit-Mustafa-Demir)
 
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
