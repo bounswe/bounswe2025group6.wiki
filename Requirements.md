@@ -102,47 +102,60 @@
 ----------
 # 1.2 System Requirements
 
-## 1.2.1 Budget Grocery Search & Comparison
-- **1.2.1.1:** The system shall allow users to search for grocery products across multiple retailers by category, name or price.
-- **1.2.1.2:** The system shall allow users to compare the prices of grocery products among retailers.
-- **1.2.1.3:** The system shall update & display up-to-date stock availability for each product.
-- **1.2.1.4:** The system shall update & display up-to-date pricing data for each product.
-- **1.2.1.5:** The system shall allow users to filter search results based on dietary restrictions, special preferences, and budget limits.
-- **1.2.1.6:** The system shall maintain a searchable directory of local food banks, farmers' markets.
+## 1.2 System Requirements
 
-## 1.2.2 Nutrition Education
-- **1.2.2.1:** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.
-- **1.2.2.2:** The system shall restrict responses to user questions on the Q&A page to verified dietitians only, with their answers highlighted or prioritized.
-- **1.2.2.3:** The system shall allow verified dietitians to rate uploaded recipe based on nutrition values.
-- **1.2.2.4:** The system shall allow registered users to access nutrition tips based on their food allergies.
+### 1.2.1 Budget Grocery Search & Comparison
+- **1.2.1.1:** The system shall allow users to search for grocery products across multiple retailers by category, name, or price.  
+- **1.2.1.2:** The system shall allow users to compare the prices of grocery products among retailers.  
+- **1.2.1.3:** The system shall update and display up-to-date stock availability for each product.  
+- **1.2.1.4:** The system shall update and display up-to-date pricing data for each product.  
+- **1.2.1.5:** The system shall allow users to filter search results based on dietary restrictions, special preferences, and budget limits.  
+- **1.2.1.6:** The system shall maintain a searchable directory of local food banks and farmers’ markets.  
+- **1.2.1.7:** The system shall refresh retailer price and stock data regularly to maintain up-to-date information.  
+- **1.2.1.8:** If the upstream API is temporarily unreachable, the system shall fall back to the most recent successful data pull until the connection is restored.  
+- **1.2.1.9:** The system shall refresh the local-food directory through an automated web-crawl performed on a regular basis.  
+- **1.2.1.10:** The system shall enable users to search and filter the local-food directory based solely on the metadata (e.g., distance, operating hours, produce type) collected during the most recent crawl.  
 
-## 1.2.3 Community Recipe Sharing
-- **1.2.3.1:** The system shall provide step-by-step guides for meal preparation for each recipe.
-- **1.2.3.2:** The system shall display detailed cost breakdowns per serving for each recipe.
-- **1.2.3.3:** The system shall display detailed ingredient lists for each meal recipe, including quantities (e.g., grams, liters), allergen information, and market-specific prices
-- **1.2.3.4:** The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty.
-- **1.2.3.5:** The system shall ensure that media are correctly displayed with recipe details.
+### 1.2.2 Nutrition Education
+- **1.2.2.1:** The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition.  
+- **1.2.2.2:** The system shall restrict responses to user questions on the Q&A page to verified dietitians only, with their answers highlighted or prioritized.  
+- **1.2.2.3:** The system shall allow verified dietitians to rate uploaded recipes based on nutrition values.  
+- **1.2.2.4:** The system shall allow registered users to access nutrition tips based on their food allergies.  
 
-## 1.2.4 Meal Planning
-- **1.2.4.1:** The system shall display random recipes to user from the database that fit the budget entered by the user for breakfast, lunch, and dinner.
-- **1.2.4.2:** The system shall be capable of generating a meal plan based on the ingredients available to the user.
-- **1.2.4.3:** The system shall provide a warning when the user's selections exceed the budget.
-- **1.2.4.4:** The system shall classify recipes according to their meal tags.
-- **1.2.4.5:** The system shall display user current meal plan.
-- **1.2.4.6:** The system shall filter through suggested meal plans based on prices and preferences.
-- **1.2.4.7:** The system shall generate shopping lists based on selected meal plan.
-- **1.2.4.8:** The system shall calculate the associated shopping list.
-- **1.2.4.9:** The system shall display total cost of the associated shopping list.
-- **1.2.4.10:** The system shall indicate the retailers from which the items on the shopping list can be purchased.
-- **1.2.4.11:** The system shall detect potential allergens and provide warnings.
+### 1.2.3 Community Recipe Sharing
+- **1.2.3.1:** The system shall provide step-by-step guides for meal preparation for each recipe.  
+- **1.2.3.2:** The system shall display detailed cost breakdowns per serving for each recipe.  
+- **1.2.3.3:** The system shall display detailed ingredient lists for each recipe, including quantities, allergen information, and market-specific prices.  
+- **1.2.3.4:** The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty.  
+- **1.2.3.5:** The system shall ensure that media are correctly displayed with recipe details.  
+- **1.2.3.6:** The system shall ensure that images and videos are displayed at a high enough quality and within common aspect ratios to appear sharp, undistorted, and smoothly playable on modern devices using broadly supported formats.  
+- **1.2.3.7:** The system shall ensure that all media assets include descriptive alternative text for accessibility and that a visually appropriate placeholder thumbnail is displayed if a media asset fails to load.  
 
-## 1.2.5 Administration
-- **1.2.5.1:** The system shall provide a flag system for each page.
-- **1.2.5.2:** The system shall provide an interface for a system admin to check flags and perform only the operations they are authorized for.
-- **1.2.5.3** The system shall display a warning message about the irreversible consequences of deleting the account.
-- **1.2.5.4** The system shall process the account deletion and remove all personal data upon successful deletion.
-- **1.2.5.5** The system shall display a confirmation message once the account is successfully deleted.
-- **1.2.5.6** If the account deletion fails, the system shall display an error message and provide an option to retry or contact support
+### 1.2.4 Meal Planning
+- **1.2.4.1:** The system shall display random recipes from the database that fit the budget entered by the user for breakfast, lunch, and dinner.  
+- **1.2.4.2:** The system shall be capable of generating a meal plan based on the ingredients available to the user.  
+- **1.2.4.3:** The system shall provide a warning when the user's selections exceed the budget.  
+- **1.2.4.4:** The system shall classify recipes according to their meal tags.  
+- **1.2.4.5:** The system shall display the user’s current meal plan.  
+- **1.2.4.6:** The system shall filter through suggested meal plans based on prices and preferences.  
+- **1.2.4.7:** The system shall generate shopping lists based on the selected meal plan.  
+- **1.2.4.8:** The system shall calculate the associated shopping list.  
+- **1.2.4.9:** The system shall display the total cost of the associated shopping list.  
+- **1.2.4.10:** The system shall indicate the retailers from which the items on the shopping list can be purchased.  
+- **1.2.4.11:** The system shall detect potential allergens and provide warnings.  
+- **1.2.4.12:** The system shall retrieve meal plans from existing data sources by filtering for compatibility with the user's budget, nutritional targets, and allergy restrictions.  
+- **1.2.4.13:** The system shall prioritize the retrieved meal plans based on how closely they align with cost efficiency, dietary preferences, and ingredient availability.  
+
+### 1.2.5 Administration
+- **1.2.5.1:** The system shall provide a flag system for each page.  
+- **1.2.5.2:** The system shall provide an interface for a system administrator to review flags and perform only the operations they are authorized for.  
+- **1.2.5.3:** The system shall display a warning informing the user that account deletion is a permanent action, resulting in the complete and irreversible loss of all personal data, saved recipes, ratings, comments, meal plans, account preferences, and any other user-generated content associated with the account.  
+- **1.2.5.4:** The system shall process the account deletion and remove all personal data upon successful deletion.  
+- **1.2.5.5:** The system shall display a confirmation message once the account is successfully deleted.  
+- **1.2.5.6:** In the event of a failure during the deletion process due to system, network, or authentication errors, the system shall record the error, notify the user, and provide a mechanism to attempt the deletion again.  
+- **1.2.5.7:** The flag system shall support four flag types—Inappropriate, Spam, Copyright, and Incorrect Data—and each flag shall create an admin review queue entry with status values {Open, In Review, Resolved}.  
+
+
 
 
 
