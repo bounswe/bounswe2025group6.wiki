@@ -24,3 +24,6 @@
 
 5. **Address Pending Issues from Last Month**  
    - Although we’ve discussed this issue several times, many tasks remain unresolved. We need to take stricter action to address this problem.
+
+6. **Security Section**
+   - I think that there is a change in the security panel. Maybe we can learn the changes from who done it. 
