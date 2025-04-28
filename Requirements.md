@@ -111,9 +111,9 @@
 - **1.2.1.4:** The system shall update and display up-to-date pricing data for each product.  
 - **1.2.1.5:** The system shall allow users to filter search results based on dietary restrictions, special preferences, and budget limits.  
 - **1.2.1.6:** The system shall maintain a searchable directory of local food banks and farmers’ markets.  
-- **1.2.1.7:** The system shall refresh retailer price and stock data regularly to maintain up-to-date information.  
+- **1.2.1.7:** The system shall refresh retailer price and stock data every 3 months to maintain up-to-date information.  
 - **1.2.1.8:** If the upstream API is temporarily unreachable, the system shall fall back to the most recent successful data pull until the connection is restored.  
-- **1.2.1.9:** The system shall refresh the local-food directory through an automated web-crawl performed on a regular basis.  
+- **1.2.1.9:** The system shall refresh the local-food directory through an automated web-crawl performed every 3 months. 
 - **1.2.1.10:** The system shall enable users to search and filter the local-food directory based solely on the metadata (e.g., distance, operating hours, produce type) collected during the most recent crawl.  
 
 ### 1.2.2 Nutrition Education
