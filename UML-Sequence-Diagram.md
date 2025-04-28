@@ -124,27 +124,25 @@ deactivate Dietitian
 
 ```mermaid
 sequenceDiagram
-participant RU as RegisteredUser
-participant R as Recipe
-participant DB as Database
+    actor U as User (logged in)
+    participant RU as RegisteredUser
+    participant R as Recipe
+    participant DB as Database
 
-Note over RU: RU.likedRecipes: List<Recipe>
-Note over R: R.likes: int
+    Note over RU: RU.likedRecipes: List<Recipe>
+    Note over R: R.likes: int
 
-RU->>R: likeRecipe(Recipe)
-alt Recipe NOT in RU.likedRecipes
-        R->>DB: addLike(Recipe)
-        DB-->>RU: {status, result}
-        alt status = success        
-            Note over R: R.likes incremented
-            RU->>DB: likedRecipes.add(Recipe)
-            Note over RU: Recipe added
-        else status = failure
-            Note over RU: Failed to update recipe likes
-        end
-else Recipe ALREADY in RU.likedRecipes
-    Note over RU: No DB update required
-end
+    U->>RU: likeRecipe(R)  
+    RU->>DB: addLike(R)  
+    DB-->>RU: {status}  
+    alt status = success
+        RU->>R: addLike()  
+        RU->>RU: likedRecipes.add(R)  
+        RU->>U: show "Recipe liked successfully"
+    else status = failure
+        RU->>U: show "Failed to like recipe"
+    end
+
 
 ```
 </details>
@@ -153,25 +151,29 @@ end
 
 ```mermaid
 sequenceDiagram
-participant RU as RegisteredUser (Follower)
-participant TU as RegisteredUser (Target)
-participant DB as Database
-Note over RU: RU.followedUsers: List<RegisteredUser>
-Note over TU: TU.followerUsers: List<RegisteredUser>
-RU->>TU: followUser(TU)
-alt TU NOT in RU.followedUsers
-    RU->>DB: updateFollowRecords(RU, TU)
-    DB-->>RU: {status, result}
+    actor U as User (logged in)
+    participant RU as RegisteredUser (Follower)
+    participant TU as RegisteredUser (Target)
+    participant DB as Database
+
+    Note over RU: RU.followedUsers: List<RegisteredUser>
+    Note over TU: TU.followerUsers: List<RegisteredUser>
+
+    U->>RU: followUser(TU)
+    RU->>DB: followUser(RU, TU)
+    DB-->>RU: {status}
     alt status = success
         RU->>RU: followedUsers.add(TU)
         TU->>TU: followerUsers.add(RU)
-        Note over RU: Follow relationship established
+        RU->>U: show "Follow successful"
     else status = failure
-        Note over RU: Failed to establish follow relationship
-    end
-else TU ALREADY in RU.followedUsers
-    Note over RU: Follow relationship exists
+        RU->>U: show "Failed to follow user"
+    
+    else TU ALREADY in RU.followedUsers
+        RU->>U: show "Already following user"
+    
 end
+
 
 
 
@@ -181,22 +183,26 @@ end
 
 ```mermaid
 sequenceDiagram
-participant RU as RegisteredUser
-participant RC as RecipeComment
-participant R as Recipe
-participant DB as Database
-Note over RC: RC.author: RegisteredUser  
-Note over R: R.comments: List<RecipeComment>
+    actor U as User (logged in)
+    participant RU as RegisteredUser
+    participant RC as RecipeComment
+    participant R as Recipe
+    participant DB as Database
 
-RU->>RC: deleteRecipeComment()
-RC->>DB: delete()  // Persist deletion of RC
-DB-->>RC: {status, result}
-alt status = success
-    Note over R: RC removed from R.comments
-    Note over RU: Comment deletion successful
-else status = failure
-    Note over RU: Comment deletion failed
-end
+    Note over RC: RC.author: RegisteredUser  
+    Note over R: R.comments: List<RecipeComment>
+    
+    U->>RU: deleteRecipeComment(RC)
+    RU->>RC: deleteRecipeComment()
+    RC->>DB: deleteRecipeComment(RC)
+    DB-->>RC: {status}
+    alt status = success
+        RU->>R: removeComment(RC)
+        RU->>U: show "Comment deleted successfully"
+    else status = failure
+        RU->>U: show "Failed to delete comment"
+    end
+
 
 ```
 </details>
