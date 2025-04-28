@@ -132,15 +132,31 @@ sequenceDiagram
     Note over RU: RU.likedRecipes: List<Recipe>
     Note over R: R.likes: int
 
-    U->>RU: likeRecipe(R)  
-    RU->>DB: addLike(R)  
-    DB-->>RU: {status}  
-    alt status = success
-        RU->>R: addLike()  
-        RU->>RU: likedRecipes.add(R)  
-        RU->>U: show "Recipe liked successfully"
-    else status = failure
-        RU->>U: show "Failed to like recipe"
+    U->>RU: likeRecipe(R)
+    alt R NOT in RU.likedRecipes
+        RU->>R: addLike()
+        R->>DB: addLike(RU, R)
+        DB-->>R: {status}
+        alt status = success
+            R-->>RU: {status}
+            RU->>RU: likedRecipes.add(R)
+            RU->>U: show "Recipe liked successfully"
+        else status = failure
+            R-->>RU: {status}
+            RU->>U: show "Failed to like recipe"
+        end
+    else R in RU.likedRecipes
+        RU->>R: removeLike()
+        R->>DB: removeLike(RU, R)
+        DB-->>R: {status}
+        alt status = success
+            R-->>RU: {status}
+            RU->>RU: likedRecipes.remove(R)
+            RU->>U: show "Recipe unliked successfully"
+        else status = failure
+            R-->>RU: {status}
+            RU->>U: show "Failed to unlike recipe"
+        end
     end
 
 
@@ -156,23 +172,17 @@ sequenceDiagram
     participant TU as RegisteredUser (Target)
     participant DB as Database
 
-    Note over RU: RU.followedUsers: List<RegisteredUser>
-    Note over TU: TU.followerUsers: List<RegisteredUser>
-
     U->>RU: followUser(TU)
     RU->>DB: followUser(RU, TU)
     DB-->>RU: {status}
     alt status = success
         RU->>RU: followedUsers.add(TU)
         TU->>TU: followerUsers.add(RU)
-        RU->>U: show "Follow successful"
+        RU->>U: show "Successfully followed user"
     else status = failure
         RU->>U: show "Failed to follow user"
-    
-    else TU ALREADY in RU.followedUsers
-        RU->>U: show "Already following user"
-    
-end
+    end
+
 
 
 
@@ -189,17 +199,16 @@ sequenceDiagram
     participant R as Recipe
     participant DB as Database
 
-    Note over RC: RC.author: RegisteredUser  
-    Note over R: R.comments: List<RecipeComment>
-    
     U->>RU: deleteRecipeComment(RC)
     RU->>RC: deleteRecipeComment()
     RC->>DB: deleteRecipeComment(RC)
     DB-->>RC: {status}
     alt status = success
+        RC-->>RU: {status}
         RU->>R: removeComment(RC)
         RU->>U: show "Comment deleted successfully"
     else status = failure
+        RC-->>RU: {status}
         RU->>U: show "Failed to delete comment"
     end
 
