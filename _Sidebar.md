@@ -33,6 +33,8 @@
 
   #### 📂 Backend Subgroup Meeting Notes
   - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1)
+  #### 📂 Mobile Subgroup Meeting Notes
+  - [Mobile Meeting Notes 1 (29.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1)
 
 # 📚 Lecture Notes
   - [Lecture Notes 1 (13.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
