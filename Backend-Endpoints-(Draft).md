@@ -682,3 +682,69 @@ Retrieve a specific recipe by its ID.
 
 
 ## **ÖZGÜR ANSWERS:**
+Thank you for preparing this — really great effort for the team! I truly appreciate the time and energy spent on organizing these details.
+
+⚠️ **Note:**  
+**No need to implement the following ingredient endpoints**, since ingredients will always be fixed. I confirmed this with the teaching assistant during our customer meeting:
+
+-   **(3.1)** `POST /ingredient`
+    
+-   **(3.2)** `PUT /ingredient/{id}`
+    
+-   **(3.5)** `DELETE /ingredient/{id}`
+
+❓ **Questions:**  
+
+1. **Authentication Context and JWT Tokens**  
+I think we should use `authContext` and JWT tokens for authorization. The frontend team must be informed so they can handle token management correctly in both Flutter and React environments.
+
+2. **Timestamps in Database**  
+Agreed — we should update all models and the database schema to include:
+- `created_at`
+- `updated_at`
+- `deleted_on` (for soft deletes)
+
+3. **Media Storage and Cost Concerns**  
+Since we are working with a free-tier account, it's best not to risk hitting storage or bandwidth limits. I agree with using the cheapest and simplest solution available. 😊
+
+4. **ID Field Types**  
+All IDs (e.g., `user_id`, `recipe_id`) will be of type `INT`.  
+Our [current DB](https://github.com/bounswe/bounswe2025group6/blob/main/app/backend/initial_db.sql) already implements all IDs as auto-incremented integers.  
+
+5. **Postponing Recipe Commenting**  
+Agreed — we can postpone implementing recipe commenting to CmpE 451. 😊
+
+6. **Community Forum Classes in UML**  
+The `Discussion` and `DiscussionComment` classes serve as our current community forum structure. However, we can consider renaming them for clarity.
+
+7. **Ingredient Pricing Design**  
+Ingredient prices are currently tracked under the `Market` class, as prices vary by market. The design is structured like this:
+
+```uml
+class Market {
+    ...
+    productList: List<Ingredient, double>
+    ...
+}
+```
+8. **Dietitian–User Relationship**
+Agreed. This is already implemented as follows:
+
+```sql
+FOREIGN KEY (user_id) REFERENCES registered_users(user_id) ON DELETE CASCADE
+```
+
+9. **Scope for CmpE 451**  
+Agreed. We can focus on additional features such as ratings, likes, and recipe commenting in CmpE 451.
+    
+10. **Community Post and Comment Endpoints**  
+Noted — I’ll work on implementing these endpoints based on the UML class models.
+    
+12. **User Type Field**  
+OK — I’ll update both the register endpoint and database to include the `user_type` field to distinguish between dietitians and regular users.
+    
+13. **Cook Time Field**  
+OK — we can remove the `cook_time` field and treat `prep_time` as the total time.
+    
+14. **Simplifying Media Handling**  
+OK — we can remove the `Media` class and store image data as base64 strings directly.
