@@ -705,7 +705,7 @@ Agreed — we should update all models and the database schema to include:
 - `deleted_on` (for soft deletes)
 
 3. **Media Storage and Cost Concerns**  
-Since we are working with a free-tier account, it's best not to risk hitting storage or bandwidth limits. I agree with using the cheapest and simplest solution available. 😊
+Since we are working with a free-tier account, it's best not to risk hitting storage or bandwidth limits. I agree with using the cheapest and simplest solution available. 😊 However, I'm unsure about using base64 format for cost-effectiveness, as storing photos in this format increases the file size by approximately 33%, which could lead to faster consumption of storage and bandwidth.
 
 4. **ID Field Types**  
 All IDs (e.g., `user_id`, `recipe_id`) will be of type `INT`.  
@@ -747,4 +747,4 @@ OK — I’ll update both the register endpoint and database to include the `use
 OK — we can remove the `cook_time` field and treat `prep_time` as the total time.
     
 14. **Simplifying Media Handling**  
-OK — we can remove the `Media` class and store image data as base64 strings directly.
+I think we should keep the class for now and discuss alternative solutions.
