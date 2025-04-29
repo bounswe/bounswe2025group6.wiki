@@ -218,3 +218,25 @@ Unexpected events occurred
     </tbody>
   </table>
 </details>
+
+<details>
+  <summary>📅 Week 12</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Document mobile subgroup meeting notes 1</td>
+        <td>Documentation</td>
+        <td>30 minutes</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/136">#136</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
