@@ -98,5 +98,134 @@ Feel free to reach out if you'd like to collaborate or just chat about tech! ✨
     </tbody>
   </table>
 </details>
-
-
+<details>
+  <summary>📅 Week 3</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Updating Projects Pages Namings</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/59">#59</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+  <summary>📅 Week 4</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Create User Scenario 19</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/94">#94</a></td>
+      </tr>
+      <tr>
+        <td>Proposal: Consolidate Labels to Scrum Board Only</td>
+        <td>Proposal</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/95">#95</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details><details>
+  <summary>📅 Week 5</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Create UML Sequence Diagram</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/98">#98</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+-----
+Unexpected events occurred
+-----
+<details>
+  <summary>📅 Week 11</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Set a meeting for Frontend Subgroup</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/111">#111</a></td>
+      </tr>
+      <tr>
+        <td>Revise & Finalize Requirements and Diagrams Based on Feedback</td>
+        <td>Review</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/115">#115</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+  <summary>📅 Week 12</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Document Meeting Notes 12</td>
+        <td>Documentation</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/134">#134</a></td>
+      </tr>
+      <tr>
+        <td>Add weekly effort to personal profile</td>
+        <td>Proposal</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/151">#151</a></td>
+      </tr>
+      <tr>
+        <td>Create Meeting Agenda For Week12</td>
+        <td>Review</td>
+        <td>1 hour</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/127">#127</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
