@@ -333,16 +333,16 @@ Outside of coding, I enjoy:
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/144">#144</a></td>	
       </tr>
       <tr>	
-        <td> Add issue, pr templates; branch naming guide </td>	
-        <td> Code </td>	
-        <td> 1 hour </td>	
-        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/148">#148</a></td>	
-      </tr>
-      <tr>	
         <td> Implement Swagger </td>	
         <td> Code </td>	
         <td> 1 hour </td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/146">#146</a></td>	
+      </tr>
+      <tr>	
+        <td> Add issue, pr templates; branch naming guide </td>	
+        <td> Code </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/148">#148</a></td>	
       </tr>
    </tbody>	
    </table>
