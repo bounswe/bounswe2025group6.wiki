@@ -320,6 +320,30 @@ Outside of coding, I enjoy:
         <td> 1 hour </td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/133">#133</a></td>	
       </tr>
+      <tr>	
+        <td> Create Readme For Backend </td>	
+        <td> Documentation </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/141">#141</a></td>	
+      </tr>
+      <tr>	
+        <td> Refactor Backend Folder Struct </td>	
+        <td> Code </td>	
+        <td> 3 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/144">#144</a></td>	
+      </tr>
+      <tr>	
+        <td> Add issue, pr templates; branch naming guide </td>	
+        <td> Code </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/148">#148</a></td>	
+      </tr>
+      <tr>	
+        <td> Implement Swagger </td>	
+        <td> Code </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/146">#146</a></td>	
+      </tr>
    </tbody>	
    </table>
 </details>
