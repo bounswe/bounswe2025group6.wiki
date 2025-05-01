@@ -27,3 +27,12 @@
 
 6. **Security Section**
    - I think that there is a change in the security panel. Maybe we can learn the changes from who done it. 
+
+## Meeting 2:
+7. **Ask how to mark two tasks as completed**  
+<img width="753" alt="Screenshot 2025-05-01 at 21 19 22" src="https://github.com/user-attachments/assets/5c3873c8-6569-41c3-955b-9dde0d9924f0" />
+
+8. **Each team should explain what they have accomplished**
+
+
+
