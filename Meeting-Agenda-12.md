@@ -34,5 +34,7 @@
 
 8. **Each team should explain what they have accomplished**
 
+9. **Ask for adding pre branch before main.**
+
 
 
