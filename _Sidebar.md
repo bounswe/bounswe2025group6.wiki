@@ -18,7 +18,7 @@
   - [Meeting Agenda 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-3)
   - [Meeting Agenda 4](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-4)
   - [Meeting Agenda 5](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-5)
-  - [Meeting Agenda 12](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-12)
+  - [Meeting Agenda 6](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-6)
 
 # 📅 Meeting Notes
   - [Meeting Notes 1 (16.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
@@ -30,6 +30,7 @@
   - [Meeting Notes 7 (17.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-7)
   - [Meeting Notes 8 (21.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-8)
   - [Meeting Notes 9 (28.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-9)
+  - [Meeting Notes 10 (01.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-10)
 
   #### 📂 Backend Subgroup Meeting Notes
   - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1)
