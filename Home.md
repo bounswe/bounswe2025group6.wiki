@@ -20,7 +20,7 @@ Welcome to the home of our project wiki! This page serves as a central hub where
 
 ## 👥 Meet the Team
 
-We are a passionate and diverse group of individuals with unique skills and backgrounds, all working towards a common goal. Click on each team member's name to view their personal introduction page, where you can learn more about their experiences and roles in the project. (Pages are not created yet)
+We are a passionate and diverse group of individuals with unique skills and backgrounds, all working towards a common goal. Click on each team member's name to view their personal introduction page, where you can learn more about their experiences and roles in the project. 
 
 - [Ahmet Hacıoglu](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hacıoğlu)  
 - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)  
