@@ -344,10 +344,66 @@ Outside of coding, I enjoy:
         <td> 1 hour </td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/148">#148</a></td>	
       </tr>
+      <tr>	
+        <td> Create Meeting Notes 10</td>	
+        <td> Documentation </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/162">#162</a></td>	
+      </tr>
+      <tr>	
+        <td> Create Backend Meeting Notes 2</td>	
+        <td> Documentation </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/163">#163</a></td>	
+      </tr>
+      <tr>	
+        <td> Fix CORS Problem</td>	
+        <td> Code </td>	
+        <td> 1 hour </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/173">#173</a></td>	
+      </tr>
+      <tr>	
+        <td> Add JWT Authentication </td>	
+        <td> Code </td>	
+        <td> 2 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/176">#176</a></td>	
+      </tr>
+      <tr>	
+        <td> Add some Ingredients, endpoints </td>	
+        <td> Code </td>	
+        <td> 4 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/178">#178</a></td>	
+      </tr>
    </tbody>	
    </table>
 </details>
-
+<details>
+  <summary>📅 Week 12</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td> Add additional Ingredient endpoints </td>	
+        <td> Code </td>	
+        <td> 4 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/180">#180</a></td>	
+      </tr>
+      <tr>	
+        <td> Add Recipes Endpoints </td>	
+        <td> Code </td>	
+        <td> 14 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/183">#183</a></td>	
+      </tr>
+   </tbody>	
+   </table>
+</details>
 **----- There can be some potential mistakes in my weekly efforts table but I've done my best -----**
   	
 	
