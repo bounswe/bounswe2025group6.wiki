@@ -249,7 +249,7 @@ Outside of coding, I enjoy:
    </table>
 </details>
 
-**----- Right, Law, Justice! -----**
+**----------**
 
 <details>
   <summary>📅 Week 11</summary>	
@@ -378,7 +378,7 @@ Outside of coding, I enjoy:
    </table>
 </details>
 <details>
-  <summary>📅 Week 12</summary>	
+  <summary>📅 Week 13</summary>	
   <table>	
     <thead>	
       <tr>	
@@ -404,6 +404,7 @@ Outside of coding, I enjoy:
    </tbody>	
    </table>
 </details>
+
 **----- There can be some potential mistakes in my weekly efforts table but I've done my best -----**
   	
 	
