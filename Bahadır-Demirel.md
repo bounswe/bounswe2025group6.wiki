@@ -20,10 +20,67 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
 - **Email:** [bahadir.demirel@std.bogazici.edu.tr]
 
 ## 📊 Weekly progress
+<details>
+  <summary>📅 Week 1</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>Introduction in the Wiki ("Introduce Yourself")</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/14">#14</a></td>	
+      </tr>
+      <tr>	
+        <td>Creating Resources Sidebar</td>	
+        <td>Documentation</td>	
+        <td>30 Min</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/20">#20</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
+<details>
+  <summary>📅 Week 2</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>Delete Weekly Progress From Personal Wiki Page</td>	
+        <td>Documentation</td>	
+        <td>5 Min</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/41">#41</a></td>	
+      <tr>	
+        <td>Poll for 2nd Scrum Date</td>	
+        <td>Documentation</td>	
+        <td>10 Min</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/54">#54</a></td>	
+      </tr>
+      <tr>	
+        <td>Create the First Draft of the Elicitation Questions</td>	
+        <td>Documentation</td>	
+        <td>2 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/64">#64</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
 
-### 📅 Week 1
-| Task | Type of work | Duration | Related issue |
-|------|------|------------|----------------|
-| TASK7:Creating Resources Sidebar | Documentation| 25 min | [#20](https://github.com/bounswe/bounswe2025group6/issues/20) |
-| TASK8:Introduction in the Wiki ("Introduce Yourself")  | Documentation | 10 min | [#14](https://github.com/bounswe/bounswe2025group6/issues/14) |
-| TASK2:Meeting Notes | Review| 5 min |  |
+
+
+
+
