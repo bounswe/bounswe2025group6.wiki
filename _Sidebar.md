@@ -31,6 +31,7 @@
   - [Meeting Notes 8 (21.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-8)
   - [Meeting Notes 9 (28.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-9)
   - [Meeting Notes 10 (01.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-10)
+  - [Meeting Notes 11 (06.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-11)
 
   #### 📂 Backend Subgroup Meeting Notes
   - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1)
