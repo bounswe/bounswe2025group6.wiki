@@ -79,8 +79,67 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
   </tbody>	
  </table>
 </details>
-
-
-
-
-
+<details>
+  <summary>📅 Week 3</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>Arrange an Appointment with TA for Elicitation Questions</td>	
+        <td>Documentation</td>	
+        <td>5 Min</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/72">#72</a></td>	
+      <tr>	
+        <td>Poll for Meeting with TA</td>	
+        <td>Documentation</td>	
+        <td>10 Min</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/76">#76</a></td>	
+      </tr>
+      <tr>	
+        <td>Create the Scenario 15</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/85">#85</a></td>	
+      </tr>
+      <tr>	
+        <td>Arrange Appointments for Diagram Draft</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/87">#87</a></td>	
+      </tr>
+      <tr>	
+        <td>Reflecting the System Requirements in a UML Class Diagram</td>	
+        <td>Documentation</td>	
+        <td>2 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/88">#88</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
+<details>
+  <summary>📅 Week 5</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>Update Class Diagram</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/104">#104</a></td>	
+  </tbody>	
+ </table>
+</details>
