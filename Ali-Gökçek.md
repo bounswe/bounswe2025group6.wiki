@@ -237,6 +237,24 @@ Unexpected events occurred
         <td>30 minutes</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/136">#136</a></td>
       </tr>
+      <tr>
+        <td>Implement the UI of the login and register pages of the mobile app</td>
+        <td>Implementation</td>
+        <td>3 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/155">#155</a></td>
+      </tr>
+      <tr>
+        <td>Connect the login and register pages with the backend</td>
+        <td>Implementation</td>
+        <td>5 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/155">#155</a></td>
+      </tr>
+      <tr>
+        <td>Created the tests of the login and register pages</td>
+        <td>Implementation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/155">#155</a></td>
+      </tr>
     </tbody>
   </table>
 </details>
