@@ -258,3 +258,30 @@ Unexpected events occurred
     </tbody>
   </table>
 </details>
+<details>
+  <summary>📅 Week 13</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Changed reset password API calls</td>
+        <td>Implementation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/155">#155</a></td>
+      </tr>
+      <tr>
+        <td>Implemented the dashboard page</td>
+        <td>Implementation</td>
+        <td>4 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/207">#207</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
