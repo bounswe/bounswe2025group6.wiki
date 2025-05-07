@@ -145,6 +145,48 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
  </table>
 </details>
 <details>
+  <summary>📅 Week 11</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>Revise Class Diagram</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/118">#118</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
+<details>
+  <summary>📅 Week 12</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>Learn React</td>	
+        <td>Documentation</td>	
+        <td>20 Hour</td>	
+        <td><a href="">#</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
+<details>
   <summary>📅 Week 13</summary>	
   <table>	
     <thead>	
@@ -179,6 +221,12 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>Documentation</td>	
         <td>1 Hour</td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/204">#204</a></td>	
+      </tr>
+      <tr>	
+        <td>Update Weekly Progress</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/115">#115</a></td>	
       </tr>
   </tbody>	
  </table>
