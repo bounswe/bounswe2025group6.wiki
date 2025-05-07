@@ -140,6 +140,46 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>Documentation</td>	
         <td>1 Hour</td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/104">#104</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
+<details>
+  <summary>📅 Week 13</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>FRONTEND: Consume Ingredients API Using Documented Endpoints</td>	
+        <td>Code</td>	
+        <td>4 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/199">#199</a></td>	
+      </tr>
+      <tr>	
+        <td>FRONTEND: Connect to Backend Register and Login Endpoints</td>	
+        <td>Review</td>	
+        <td>4 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/200">#200</a></td>	
+      </tr>
+      <tr>	
+        <td>FRONTEND: Connect to Backend Recipe Endpoints Using Documented API</td>	
+        <td>Review</td>	
+        <td>6 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/201">#201</a></td>	
+      </tr>
+      <tr>	
+        <td>Add Meeting Notes 11 </td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/204">#204</a></td>	
+      </tr>
   </tbody>	
  </table>
 </details>
