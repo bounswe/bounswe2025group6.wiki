@@ -10,7 +10,7 @@
   - [Seyit Mustafa Demir (Mobile)](Seyit-Mustafa-Demir)
 
 # 📌 Milestone Report
-  - [PA-Milestone-Group6-Template](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template)
+  - [PA Milestone Group6 Template](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template)
 
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
