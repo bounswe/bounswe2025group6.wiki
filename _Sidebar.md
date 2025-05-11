@@ -9,6 +9,9 @@
   - [Ali Gökçek (Mobile)](Ali-Gökçek)
   - [Seyit Mustafa Demir (Mobile)](Seyit-Mustafa-Demir)
 
+# 📌 Milestone Report
+  - [Milestone Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Milestone-Report-Template)
+
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
