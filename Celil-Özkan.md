@@ -401,6 +401,30 @@ Outside of coding, I enjoy:
         <td> 14 hours </td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/183">#183</a></td>	
       </tr>
+      <tr>	
+        <td> Updates Create Recipe Params </td>	
+        <td> Code </td>	
+        <td> 2 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/195">#195</a></td>	
+      </tr> 
+      <tr>	
+        <td> Add Recipes Endpoints </td>	
+        <td> Code </td>	
+        <td> 14 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/183">#183</a></td>	
+      </tr>
+      <tr>	
+        <td> Implement Forum Post Endpoints </td>	
+        <td> Code </td>	
+        <td> 8 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/197">#197</a></td>	
+      </tr>
+      <tr>	
+        <td> Implement Forum Post Comments and Voting Endpoints </td>	
+        <td> Code </td>	
+        <td> 10 hours </td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/198">#198</a></td>	
+      </tr>
    </tbody>	
    </table>
 </details>
