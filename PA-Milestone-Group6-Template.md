@@ -74,104 +74,105 @@ _Add some_
 > _Click on your name to expand and fill your contributions._
 
 <details>
-<summary>Celil Özkan (Backend)>
+<summary>Celil Özkan (Backend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Designed & implemented Use Case & Class diagrams                                   | #60, #61         |
-| Set up Django models for recipes & ingredients                                     | #113             |
-| Wrote API documentation for ingredient endpoints                                   | #199             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                   |
+|------------------------------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Designed & implemented Use Case & Class diagrams                                   | #60, #61         | [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram)                                   |
+| Set up Django models for recipes & ingredients                                     | #113             | [models.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/models.py#L10-L50)                                 |
+| Wrote API documentation for ingredient endpoints                                   | #199             | [ingredients_documentations.md](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/docs/ingredients_documentations.md#L5-L30) |
+| …                                                                                  | …                | …                                                                                                                                |
 
 </details>
 
 <details>
 <summary>Cem Sarpkaya (Backend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Implemented authentication system & JWT handling                                    | #45              |
-| Developed follow/unfollow & like endpoints                                         | #78, #92         |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                     |
+|------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------|
+| Implemented authentication system & JWT handling                                    | #45              | [auth.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/auth.py#L1-L40)                        |
+| Developed follow/unfollow & like endpoints                                         | #78, #92         | [views.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/views.py#L75-L100)                   |
+| …                                                                                  | …                | …                                                                                                                  |
 
 </details>
 
 <details>
 <summary>Özgür Savaşçıoğlu (Backend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Created meal planner & shopping list generation logic                              | #102             |
-| Wrote ingredient search & filter APIs                                               | #199             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                       |
+|------------------------------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------|
+| Created meal planner & shopping list generation logic                              | #102             | [services.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/services.py#L120-L160)               |
+| Wrote ingredient search & filter APIs                                              | #199             | [views.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/views.py#L45-L70)                     |
+| …                                                                                  | …                | …                                                                                                                    |
 
 </details>
 
 <details>
 <summary>Ahmet Hacıoğlu (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Built RecipeDetail & RecipeDiscovery pages                                         | #201             |
-| Connected to `/recipes/` & `/recipes/{id}/` endpoints                               | #201             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                       |
+|------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| Built RecipeDetail & RecipeDiscovery pages                                         | #201             | [RecipeDetailPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/recipes/RecipeDetailPage.jsx#L1-L200) |
+| Connected to `/recipes/` & `/recipes/{id}/` endpoints                               | #201             | [recipeService.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/services/recipeService.js#L20-L40)              |
+| …                                                                                  | …                | …                                                                                                                                   |
 
 </details>
 
 <details>
 <summary>Ahmet Selçuk Ersoy (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Developed IngredientsPage & IngredientDetailPage                                   | #199             |
-| Integrated `/ingredients/` & `/ingredients/{id}/` API calls                        | #199             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                             |
+|------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| Developed IngredientsPage & IngredientDetailPage                                   | #199             | [IngredientsPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/ingredients/IngredientsPage.jsx#L1-L100)     |
+| Integrated `/ingredients/` & `/ingredients/{id}/` API calls                        | #199             | [ingredientService.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/services/ingredientService.js#L1-L20)            |
+| …                                                                                  | …                | …                                                                                                                                         |
 
 </details>
 
 <details>
 <summary>Bahadır Demirel (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Styled IngredientList component & upload page                                       | #199             |
-| Added responsive layouts for mobile views                                           | #90              |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                     |
+|------------------------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Styled IngredientList component & upload page                                      | #199             | [IngredientList.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/components/recipe/IngredientList.jsx#L1-L80) |
+| Added responsive layouts for mobile views                                          | #90              | [RecipePages.css](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/styles/RecipePages.css#L1-L50)                 |
+| …                                                                                  | …                | …                                                                                                                                  |
 
 </details>
 
 <details>
 <summary>Muhammed Ekinci (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Implemented bookmark toggle & rating stars components                               | #201             |
-| Wrote toast notifications & error handling                                         | #201             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                                  |
+|------------------------------------------------------------------------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Implemented bookmark toggle & rating stars components                               | #201             | [RecipeDetailPage.jsx (handleBookmarkToggle)](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/recipes/RecipeDetailPage.jsx#L60-L85) |
+| Wrote toast notifications & error handling                                          | #201             | [Toast.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/components/ui/Toast.jsx#L1-L60)                                      |
+| …                                                                                  | …                | …                                                                                                                                               |
 
 </details>
 
 <details>
 <summary>Ali Gökçek (Mobile)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Set up React Native project & navigation                                           | #150             |
-| Built basic recipe list & detail screens                                           | #152             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                             |
+|------------------------------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------------|
+| Set up React Native project & navigation                                           | #150             | [App.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/App.js#L1-L30)                                       |
+| Built basic recipe list & detail screens                                           | #152             | [RecipeListScreen.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/screens/RecipeListScreen.js#L1-L100)     |
+| …                                                                                  | …                | …                                                                                                                          |
 
 </details>
 
 <details>
 <summary>Seyit Mustafa Demir (Mobile)</summary>
 
-| Contributions                                                                      | Related Issue    |
-|------------------------------------------------------------------------------------|------------------|
-| Added ingredient selection UI & API integration                                    | #155             |
-| Implemented offline caching for ingredients                                        | #158             |
-| …                                                                                  | …                |
+| Contributions                                                                      | Related Issue    | Code Reference                                                                                                            |
+|------------------------------------------------------------------------------------|------------------|---------------------------------------------------------------------------------------------------------------------------|
+| Added ingredient selection UI & API integration                                    | #155             | [IngredientSelect.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/components/IngredientSelect.js#L1-L80) |
+| Implemented offline caching for ingredients                                        | #158             | [cache.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/utils/cache.js#L1-L50)                            |
+| …                                                                                  | …                | …                                                                                                                         |
 
 </details>
+
 
 ---
 
