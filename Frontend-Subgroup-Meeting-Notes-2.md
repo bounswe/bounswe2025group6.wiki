@@ -1,6 +1,6 @@
-# Meeting 2 - Frontend Subgroup - 25.04.2025
+# Meeting 2 - Frontend Subgroup - 05.05.2025
 
-**Date**: 25.04.2025  
+**Date**: 05.05.2025  
 **Location**: Google Meet  
 **Note taker**: Muhammed
 
