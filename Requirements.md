@@ -92,7 +92,7 @@
        - 1.1.3.4.5 Home cooks shall have an experience field to indicate cooking expertise level.
        - 1.1.3.4.6 Home cooks shall gain the title of experienced cook if they have uploaded more than 20 recipes. 
 
- - #### **1.1.3.5 Admin** TODO: is admin a user type?
+ - #### **1.1.3.5 Admin**
    - 1.1.3.5.1 Admins shall be able to remove user accounts. 
    - 1.1.3.5.2 Admins shall be able to temporarily or permanently ban user accounts. 
    - 1.1.3.5.3 Admins shall be able to remove user-generated content.  
