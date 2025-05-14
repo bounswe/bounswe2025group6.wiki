@@ -163,6 +163,12 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>1 Hour</td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/118">#118</a></td>	
       </tr>
+      <tr>	
+        <td>Commenting, reviewing and helping other issues</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="">NA</a></td>	
+      </tr>
   </tbody>	
  </table>
 </details>
@@ -183,6 +189,12 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>Documentation</td>	
         <td>20 Hour</td>	
         <td><a href="">#</a></td>	
+      </tr>
+      <tr>	
+        <td>Commenting, reviewing and helping other issues</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="">NA</a></td>	
       </tr>
   </tbody>	
  </table>
@@ -241,6 +253,12 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>4 Hour</td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/244">#244</a></td>	
       </tr>
+      <tr>	
+        <td>Commenting, reviewing and helping other issues</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="">NA</a></td>	
+      </tr>
   </tbody>	
  </table>
 </details>
@@ -291,6 +309,12 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>Documentation</td>	
         <td>4 Hour</td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/333">#333</a></td>	
+      </tr>
+      <tr>	
+        <td>Commenting, reviewing and helping other issues</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="">NA</a></td>	
       </tr>
   </tbody>	
  </table>
