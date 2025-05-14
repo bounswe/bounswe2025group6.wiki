@@ -63,6 +63,29 @@
   - Applied **soft delete** logic across most models instead of physically removing records  
   - Swagger UI was used for easy and interactive endpoint testing
 
+**Backend Technology Stack:**
+
+-   We chose **MySQL** and **Django REST Framework** for the backend.
+-   Initially, we manually created our database schema instead of using Django’s auto-generated models. After discussion, we decided to rely solely on **Django migrations** to manage database tables and relationships, which streamlined development and reduced inconsistencies.
+
+**Database Hosting Decisions:**
+
+-   During development, each team member used a local MySQL instance, which led to synchronization issues.
+-   We attempted to use an **AWS server**, but encountered billing limitations—our free tier didn’t support a publicly accessible server.
+-   Eventually, we deployed a **fully Dockerized version** on **DigitalOcean**, which resolved our hosting and collaboration issues.
+
+**API Design Choices:**
+
+-   We implemented a combination of **function-based views**, **class-based views**, and **ViewSets** in Django REST Framework.
+-   Initially, we focused on standalone function-based and class-based views for specific endpoints.
+-   As the project evolved, we also adopted **ViewSets** to streamline the creation of generic and custom views for key components such as users, recipes, ingredients, forums, and WikiData integration.
+-   This hybrid approach allowed us to balance **flexibility** and **code reusability**, depending on the complexity and requirements of each endpoint.
+
+**Documentation and Communication:**
+
+-   We created **comprehensive documentation** for each endpoint in a dedicated docs folder.
+-   We also integrated **Swagger** to provide interactive API documentation, which significantly helped the frontend and mobile teams understand endpoint behavior.
+
 - **Authentication & Authorization:**  
   - Implemented **JWT-based authentication** with role-aware permission logic across endpoints  
   - Included token expiration, renewal mechanisms, and refresh flow
@@ -98,6 +121,14 @@
 - **Team Size Constraints**:  
   - With a **smaller team of 9**, compared to other groups with 11–12, we had to be efficient with task distribution  
   - Mitigated through strong meeting attendance, fast decision-making, and shared responsibilities
+
+External Disruptions:
+•	Between March 19 and April 21, our progress was halted due to extraordinary political developments in Türkiye.
+•	After April 21, we regrouped, documented all pending issues, and restructured our workflow.
+
+Team Reorganization:
+•	We established dedicated backend, frontend, and mobile teams, and began working intensively to meet project milestones.
+•	The time lost created pressure, but we managed to catch up through focused collaboration and clear task distribution.
 
 - **Design Iteration Struggles**:  
   - Initially attempted to finalize model and endpoint designs upfront  
@@ -365,6 +396,7 @@ _Add some_
 - Being flexible in design and not overcommitting to pre implementation diagrams allowed us to adapt as requirements evolved
 - Our toolchain and processes served us well overall, but future improvements in **CI/CD, documentation linkage, and async workflows** could raise team productivity further
 - Flutter proved to be a productive choice for mobile development, enabling relatively fast UI development and integration with backend services. Clear API documentation (Swagger) was crucial for mobile-backend sync.
+- One major lesson was the importance of **continuous communication** between backend, frontend, and mobile teams. For example, there was a misunderstanding regarding the **forgot password workflow**: The backend team assumed users would receive an email with a reset link. The mobile team expected a 6-digit verification code. We resolved this by implementing **both workflows**, ensuring compatibility across platforms. We plan to establish **clearer initial agreements** on feature behavior to avoid misalignment.
 
 
 ---
