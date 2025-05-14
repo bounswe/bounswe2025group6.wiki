@@ -80,11 +80,11 @@ Before starting work at UNHCR, I worked as a journalist for soL Newspaper and il
 | Initialize Backend | Code | 1 hour | [#129](https://github.com/bounswe/bounswe2025group6/issues/129) | 
 | Configure Docker for and MySQL and set up MySQL Database in Docker | Code | 5 hours | [#130](https://github.com/bounswe/bounswe2025group6/issues/130) | 
 | Implement Register Endpoint  | Code  | 4 hours | [#131](https://github.com/bounswe/bounswe2025group6/issues/131) | 
-| Add Dietitian Registration and Email Verification to User Register Endpoint  | Code  | 4 hours | [#153(https://github.com/bounswe/bounswe2025group6/issues/153) | 
-| Implement Email-Based Login with Token Authentication and Active User Check  | Code  | 3 hours | [#164(https://github.com/bounswe/bounswe2025group6/issues/164) | 
-| Implement Logout API Endpoint  | Code  | 2 hours | [#167(https://github.com/bounswe/bounswe2025group6/issues/167) | 
-| BACKEND: Implement Two Versions of Password Reset: Email Link and 6-Digit Code Verification  | Code  | 4 hours | [#170(https://github.com/bounswe/bounswe2025group6/issues/170) | 
-| BACKEND: Migrate Database to Local and Decommission AWS Database  | Code  | 1 hour | [#175(https://github.com/bounswe/bounswe2025group6/issues/175) |
+| Add Dietitian Registration and Email Verification to User Register Endpoint  | Code  | 4 hours | [#153](https://github.com/bounswe/bounswe2025group6/issues/153) | 
+| Implement Email-Based Login with Token Authentication and Active User Check  | Code  | 3 hours | [#164](https://github.com/bounswe/bounswe2025group6/issues/164) | 
+| Implement Logout API Endpoint  | Code  | 2 hours | [#167](https://github.com/bounswe/bounswe2025group6/issues/167) | 
+| BACKEND: Implement Two Versions of Password Reset: Email Link and 6-Digit Code Verification  | Code  | 4 hours | [#170](https://github.com/bounswe/bounswe2025group6/issues/170) | 
+| BACKEND: Migrate Database to Local and Decommission AWS Database  | Code  | 1 hour | [#175](https://github.com/bounswe/bounswe2025group6/issues/175) |
 | Commenting, reviewing and helping other issues  | Documentation | 30 min | NA |
 
 ### 📅 Week 13
