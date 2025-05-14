@@ -71,4 +71,34 @@ Before starting work at UNHCR, I worked as a journalist for soL Newspaper and il
 | Add Backend Subgroup Meeting Notes 1 | Documentation | 30 min | [#112](https://github.com/bounswe/bounswe2025group6/issues/112) | 
 | Research and document MySQL usage | Documentation | 1 hour | [#113](https://github.com/bounswe/bounswe2025group6/issues/113) | 
 | Update the User Requirements  | Documentation | 2 hours | [#114](https://github.com/bounswe/bounswe2025group6/issues/114) | 
+| Update the Class Diagram Based on the Sequence Diagram Feedback  | Documentation | 2 hours | [#119](https://github.com/bounswe/bounswe2025group6/issues/119) | 
+| Commenting, reviewing and helping other issues  | Documentation | 30 min | NA |
+
+### 📅 Week 12
+| Task | Type of work | Duration | Related issue |
+|------|------|------------|----------------|
+| Initialize Backend | Code | 1 hour | [#129](https://github.com/bounswe/bounswe2025group6/issues/129) | 
+| Configure Docker for and MySQL and set up MySQL Database in Docker | Code | 5 hours | [#130](https://github.com/bounswe/bounswe2025group6/issues/130) | 
+| Implement Register Endpoint  | Code  | 4 hours | [#131](https://github.com/bounswe/bounswe2025group6/issues/131) | 
+| Add Dietitian Registration and Email Verification to User Register Endpoint  | Code  | 4 hours | [#153 (https://github.com/bounswe/bounswe2025group6/issues/153) | 
+| Add Dietitian Registration and Email Verification to User Register Endpoint  | Code  | 5 hours | [#153 (https://github.com/bounswe/bounswe2025group6/issues/153) | 
+| Implement Email-Based Login with Token Authentication and Active User Check  | Code  | 3 hours | [#164 (https://github.com/bounswe/bounswe2025group6/issues/164) | 
+| Implement Logout API Endpoint  | Code  | 2 hours | [#167 (https://github.com/bounswe/bounswe2025group6/issues/167) | 
+| BACKEND: Implement Two Versions of Password Reset: Email Link and 6-Digit Code Verification  | Code  | 4 hours | [#170 (https://github.com/bounswe/bounswe2025group6/issues/170) | 
+| BACKEND: Migrate Database to Local and Decommission AWS Database  | Code  | 1 hour | [#175 (https://github.com/bounswe/bounswe2025group6/issues/175) |
+| Commenting, reviewing and helping other issues  | Documentation | 30 min | NA |
+
+### 📅 Week 13
+| Task | Type of work | Duration | Related issue |
+|------|------|------------|----------------|
+| BACKEND: Refactor "Forgot Password" Workflow into Three-Step Process | Code | 3 hours | [#208](https://github.com/bounswe/bounswe2025group6/issues/208) | 
+| BACKEND: Create RegisteredUserViewSet and the Generic Endpoints | Code | 3 hours | [#222](https://github.com/bounswe/bounswe2025group6/issues/222) |
+| BACKEND: Implement Bookmark and Follow/Unfollow Endpoints | Code | 5 hours | [#223](https://github.com/bounswe/bounswe2025group6/issues/223) | 
+| BACKEND: Implement rate_recipe Endpoint | Code | 5 hours | [#230](https://github.com/bounswe/bounswe2025group6/issues/230) | 
+| BACKEND: Implement RecipeRatingViewSet | Code | 3 hours | [#231](https://github.com/bounswe/bounswe2025group6/issues/231) | 
+| BACKEND: Bug Fix Issue: Recipe Rating System Inconsistencies | Code | 3 hours | [#238](https://github.com/bounswe/bounswe2025group6/issues/238) | 
+| BACKEND: Integrate Wikidata API for Data Enrichment | Code | 2 hours | [#239](https://github.com/bounswe/bounswe2025group6/issues/239) | 
+| BACKEND: Enhance API Docs with Swagger Tags & Minor Fixes in Authentication and Recipe Endpoints | Code | 3 hours | [#250](https://github.com/bounswe/bounswe2025group6/issues/250) | 
+| BACKEND: Refactor Wikidata Integration to Improve Performance and Add New Features | Code | 2 hours | [#263](https://github.com/bounswe/bounswe2025group6/issues/263) | 
+| BACKEND: Extend WikidataViewSet and WikidataInfo Model for Future Endpoints | Code | 2 hours | [#281](https://github.com/bounswe/bounswe2025group6/issues/281) | 
 | Commenting, reviewing and helping other issues  | Documentation | 30 min | NA |
