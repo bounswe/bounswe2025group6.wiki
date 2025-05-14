@@ -221,7 +221,7 @@ _Add some_
 <details>
 <summary>Cem Sarpkaya (Backend)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                     |
+| Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                     |
 |------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------|
 | Implemented authentication system & JWT handling                                    | #45              | [auth.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/auth.py#L1-L40)                        |
 | Developed follow/unfollow & like endpoints                                         | #78, #92         | [views.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/views.py#L75-L100)                   |
@@ -232,7 +232,7 @@ _Add some_
 <details>
 <summary>Özgür Savaşçıoğlu (Backend)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                       |
+| Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                       |
 |------------------------------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------|
 | Create personal wiki page template                              | [#6](https://github.com/bounswe/bounswe2025group6/issues/6)           | [Personal wiki page template](https://github.com/bounswe/bounswe2025group6/wiki/Personal-wiki-page-template)               |
 | Add the notes of meeting 2                                              | [#44](https://github.com/bounswe/bounswe2025group6/issues/44)           | [Notes of meeting 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)                     |
@@ -244,7 +244,7 @@ _Add some_
 <details>
 <summary>Ahmet Hacıoğlu (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                       |
+| Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                                       |
 |------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
 | Built RecipeDetail & RecipeDiscovery pages                                         | #201             | [RecipeDetailPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/recipes/RecipeDetailPage.jsx#L1-L200) |
 | Connected to `/recipes/` & `/recipes/{id}/` endpoints                               | #201             | [recipeService.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/services/recipeService.js#L20-L40)              |
@@ -255,18 +255,39 @@ _Add some_
 <details>
 <summary>Ahmet Selçuk Ersoy (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                             |
-|------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| Developed IngredientsPage & IngredientDetailPage                                   | #199             | [IngredientsPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/ingredients/IngredientsPage.jsx#L1-L100)     |
-| Integrated `/ingredients/` & `/ingredients/{id}/` API calls                        | #199             | [ingredientService.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/services/ingredientService.js#L1-L20)            |
-| …                                                                                  | …                | …                                                                                                                                         |
+| Contributions                                                         | Related Issue/PR | Artifact Reference                                                                                                                                                   |
+|-----------------------------------------------------------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Introduced personal profile on wiki                                   | [#12](https://github.com/bounswe/bounswe2025group6/issues/12)              | [Wiki: Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Selçuk-Ersoy)                                                             |
+| Set up Scrum Board for issue tracking                                 | [#18](https://github.com/bounswe/bounswe2025group6/issues/18)              | [Scrum Board](https://github.com/orgs/bounswe/projects/85)                                                                                                   |
+| Created meeting agenda template                                       | [#48](https://github.com/bounswe/bounswe2025group6/issues/48)              | [Meeting Agenda Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Template)                                                         |
+| Documented Non‐Functional Requirements                                | [#49](https://github.com/bounswe/bounswe2025group6/issues/49)              | [Non-Functional Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#2-non-functional-requirements)                                                 |
+| Updated project pages naming conventions                             | [#59](https://github.com/bounswe/bounswe2025group6/issues/59)              | [Project Tracker](https://github.com/orgs/bounswe/projects/85/views/1) [Team Dashboard](https://github.com/orgs/bounswe/projects/85/views/2) [Team Items](https://github.com/orgs/bounswe/projects/85/views/3) [Roadmap](https://github.com/orgs/bounswe/projects/85/views/4)                                                                            |
+| Documented Meeting Notes 5                                            | [#84](https://github.com/bounswe/bounswe2025group6/issues/84)              | [Meeting Notes 5](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-5)                                                                         |
+| Created User Scenario 18                                              | [#94](https://github.com/bounswe/bounswe2025group6/issues/94)              | [User Scenario 18](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-18-%E2%80%90-User-Follows-Unfollows-Users)                                                                                              |
+| Proposed label consolidation to Scrum Board only                      | [#95](https://github.com/bounswe/bounswe2025group6/issues/95)              | [Proposal: Label consolidation](https://github.com/bounswe/bounswe2025group6/issues/95)                                                                                                |
+| Created UML Sequence Diagram                                          | [#98](https://github.com/bounswe/bounswe2025group6/issues/98)              | [Like A Recipe-Follow A User-Delete A Recipe Comment](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)                                                                                                |
+| Scheduled Frontend subgroup meeting                                   | [#111](https://github.com/bounswe/bounswe2025group6/issues/111)             | [Subgroup Meeting Issue](https://github.com/bounswe/bounswe2025group6/issues/111)                                                                                              |
+| Documented Meeting Notes 9                                            | [#134](https://github.com/bounswe/bounswe2025group6/issues/134)             | [Meeting Notes 9](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-9)                                                                         |
+| Added weekly effort field to personal profile                         | [#151](https://github.com/bounswe/bounswe2025group6/issues/151)             | [Wiki: Weekly Effort](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy#-weekly-progress)                                                                                              |
+| Consumed Ingredients API in frontend                                  | [#199](https://github.com/bounswe/bounswe2025group6/issues/199)             | [IngredientsPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/ingredients/IngredientsPage.jsx#L1-L100)<br/>[ingredientService.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/services/ingredientService.js#L1-L53) |
+| Created Milestone Report template                                     | [#226](https://github.com/bounswe/bounswe2025group6/issues/226)             | [Milestone Report Template](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template)                                                                                              |
+| Connected ingredients endpoints & improved dashboard/upload UI        | [PR #229](https://github.com/bounswe/bounswe2025group6/pull/229)          | [Ingredient Endpoints PR #229](https://github.com/bounswe/bounswe2025group6/pull/229)                                                                                             |
+| Enhanced Ingredients Page UI & functionality                          | [PR #233](https://github.com/bounswe/bounswe2025group6/pull/233)          | [PR #233](https://github.com/bounswe/bounswe2025group6/pull/233)                                                                                             |
+| Implemented Post Recipe endpoint                                | [#241](https://github.com/bounswe/bounswe2025group6/issues/241)   | [Post Recipe Endpoint Issue](https://github.com/bounswe/bounswe2025group6/issues/241)                           |
+| Implemented Post Recipe endpoint in UI                                | [PR #242](https://github.com/bounswe/bounswe2025group6/pull/242)   | [Post Recipe Endpoint PR](https://github.com/bounswe/bounswe2025group6/pull/242)                           |
+| Improved community and dashboard                                | [#257](https://github.com/bounswe/bounswe2025group6/issues/257)             | [Community Page & Dashboard Issue](https://github.com/bounswe/bounswe2025group6/issues/257)                                                                                              |
+| Improved community pages & dashboard UI                                     | [PR #258](https://github.com/bounswe/bounswe2025group6/pull/258)          | [Community & Dashboard PR](https://github.com/bounswe/bounswe2025group6/pull/258)                                                                                              |
+| UI improvements & secure password detection                           | [#287](https://github.com/bounswe/bounswe2025group6/issues/287)             | [Secure Password & UI Improvements Issue](https://github.com/bounswe/bounswe2025group6/issues/287)                                                                                              |
+| Added ingredient image endpoint & UI fixes                            | [PR #289](https://github.com/bounswe/bounswe2025group6/pull/289)          | [Ingredient Image Endpoint PR](https://github.com/bounswe/bounswe2025group6/pull/289)                                                                                              |
 
 </details>
+
+
 
 <details>
 <summary>Bahadır Demirel (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                     |
+| Contributions                                                                      | Related Issue    | Artifact  Reference                                                                                                                     |
 |------------------------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | Styled IngredientList component & upload page                                      | #199             | [IngredientList.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/components/recipe/IngredientList.jsx#L1-L80) |
 | Added responsive layouts for mobile views                                          | #90              | [RecipePages.css](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/styles/RecipePages.css#L1-L50)                 |
@@ -277,7 +298,7 @@ _Add some_
 <details>
 <summary>Muhammed Ekinci (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                                                  |
+| Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                                                  |
 |------------------------------------------------------------------------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | Implemented bookmark toggle & rating stars components                               | #201             | [RecipeDetailPage.jsx (handleBookmarkToggle)](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/recipes/RecipeDetailPage.jsx#L60-L85) |
 | Wrote toast notifications & error handling                                          | #201             | [Toast.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/components/ui/Toast.jsx#L1-L60)                                      |
@@ -322,7 +343,7 @@ _Add some_
 <details>
 <summary>Seyit Mustafa Demir (Mobile)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                            |
+| Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                            |
 |------------------------------------------------------------------------------------|------------------|---------------------------------------------------------------------------------------------------------------------------|
 | Added ingredient selection UI & API integration                                    | #155             | [IngredientSelect.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/components/IngredientSelect.js#L1-L80) |
 | Implemented offline caching for ingredients                                        | #158             | [cache.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/utils/cache.js#L1-L50)                            |
