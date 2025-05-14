@@ -11,6 +11,7 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
 * Python
 * Java
 * C++
+* Html5 - Css3
 
 ## 🎯 Personal interest
 * Algorithm Competitions
