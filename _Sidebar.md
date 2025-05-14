@@ -1,13 +1,13 @@
 # 👥 Team Members
-  - [Celil Özkan (Backend)](Celil-Özkan)
-  - [Cem Sarpkaya (Backend)](Cem-Sarpkaya)
-  - [Özgür Savaşçıoğlu (Backend)](Özgür-Savaşçıoğlu)
-  - [Ahmet Hacıoğlu (Frontend)](Ahmet-Hacıoğlu)
-  - [Ahmet Selçuk Ersoy (Frontend)](Ahmet-Selçuk-Ersoy)
-  - [Bahadır Demirel (Frontend)](Bahadır-Demirel)
-  - [Muhammed Ekinci (Frontend)](Muhammed-Ekinci)
-  - [Ali Gökçek (Mobile)](Ali-Gökçek)
-  - [Seyit Mustafa Demir (Mobile)](Seyit-Mustafa-Demir)
+  - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
+  - [Cem Sarpkaya (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
+  - [Özgür Savaşçıoğlu (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/%C3%96zg%C3%BCr-Sava%C5%9F%C3%A7%C4%B1o%C4%9Flu)
+  - [Ahmet Hacıoğlu (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hac%C4%B1o%C4%9Flu)
+  - [Ahmet Selçuk Ersoy (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)
+  - [Bahadır Demirel (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel)
+  - [Muhammed Ekinci (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)
+  - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
+  - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
 
 # 📌 Milestone Report
   - [PA Milestone Group6 Template](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template)
