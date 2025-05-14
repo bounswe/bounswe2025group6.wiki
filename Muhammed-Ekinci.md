@@ -198,6 +198,10 @@ Outside of coding, I enjoy:
     </tbody>
   </table>
 </details>
+      <tr>
+
+Right - Law - Justice
+      <tr>
 
 <details>
   <summary>📅 Week 11</summary>
@@ -246,10 +250,91 @@ Outside of coding, I enjoy:
         <td>Just Researching</td>
       </tr>
       <tr>
+        <td>Add Frontend Meeting Notes 1 to Wiki</td>
+        <td>Documentation</td>
+        <td>1h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/268">#268</a></td>
+      </tr>
+      <tr>
         <td>Update Personal Wiki Page and Mockups</td>
         <td>Documentation</td>
         <td>3h</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/124">#124</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+  <summary>📅 Week 13</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Implement Forgot Password by using endpoints</td>
+        <td>Development</td>
+        <td>2h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/227">#227</a></td>
+      </tr>
+      <tr>
+        <td>Finalize and push forgot password feature</td>
+        <td>Development</td>
+        <td>2h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/228">#228</a></td>
+      </tr>
+      <tr>
+        <td>General Frontend Fixations</td>
+        <td>Refactoring</td>
+        <td>4h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/248">#248</a></td>
+      </tr>
+      <tr>
+        <td>Add Frontend Meeting Notes 2 to Wiki</td>
+        <td>Documentation</td>
+        <td>1h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/269">#269</a></td>
+      </tr>
+      <tr>
+        <td>Recipe Improvements</td>
+        <td>Development</td>
+        <td>4h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/275">#275</a></td>
+      </tr>
+      <tr>
+        <td>Fetch Username and Dashboard Improvements</td>
+        <td>Development</td>
+        <td>2h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/276">#276</a></td>
+      </tr>
+      <tr>
+        <td>Hide edit and delete buttons from non-recipe creators</td>
+        <td>Development</td>
+        <td>1h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/285">#285</a></td>
+      </tr>
+      <tr>
+        <td>Fetch recipe images from external API: Wikidata</td>
+        <td>Development</td>
+        <td>4h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/307">#307</a></td>
+      </tr>
+      <tr>
+        <td>Improve Profile Page</td>
+        <td>Development</td>
+        <td>2h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/309">#309</a></td>
+      </tr>
+      <tr>
+        <td>Write Unit Tests for Button, ImageUploader, IngredientList</td>
+        <td>Testing</td>
+        <td>4h</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/315">#315</a></td>
       </tr>
     </tbody>
   </table>
