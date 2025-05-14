@@ -61,7 +61,7 @@ _Add some_
 
 > _Link to your high-level roadmap or Gantt chart._
 
-- **GitHub Roadmap**: https://github.com/orgs/bounswe/projects/85  
+- **GitHub Roadmap**: https://github.com/orgs/bounswe/projects/85/views/4  
 - **Project Libre file**: [Download here](../path/to/ProjectPlan.xml)  
 - **Milestones**:  
   - [1st Milestone: Review Requirements, Basic Implementation:](https://github.com/bounswe/bounswe2025group6/milestone/1) 02-May-2025  
@@ -178,19 +178,67 @@ _Add some_
 
 ## 4. Tools & Processes Evaluation
 
-- **GitHub Scrum Board** ([Project 85](https://github.com/orgs/bounswe/projects/85))  
-  - _Strengths_: real-time status, drag-and-drop, clear swimlanes  
-  - _Improvements_: refine column definitions, enforce WIP limits  
+### ✅ GitHub Scrum Board ([Scrum Board General](https://github.com/orgs/bounswe/projects/85)) ([Scrum Board Personal](https://github.com/orgs/bounswe/projects/85/views/2)) 
+- **Strengths**: 
+  - Provided real-time visibility into task statuses
+  - Drag-and-drop interface made sprint management smooth
+  - Clear swimlanes helped visualize ownership and task flow
+- **Improvements**:
+  - Column definitions (e.g., "In Progress" vs. "In Review") could be refined for clarity
+  - WIP (Work-In-Progress) limits should be enforced to prevent task overload
+  - The Discussions feature was available but underutilized. Future sprints could benefit from more asynchronous collaboration
 
-- **Issue Templates**  
-  - _Lessons learned_: standardized issues reduce back-and-forth on formatting  
+### 📝 Issue Templates
+- **Lessons Learned**:
+  - Standardized templates significantly reduced back-and-forth and formatting errors
+  - Helped guide contributors to include expected details such as subtasks, deadlines, and reviewers
 
-- **Wiki**  
-  - _Effectiveness_: centralizes artifacts, needs more interlinking  
+### 📚 Wiki
+- **Effectiveness**:
+  - Extensively used to store centralized documentation, including meeting notes, design documents, and many guidelines.
+  - Allowed asynchronous knowledge sharing among team members
+  - Needs stronger **interlinking** between related documents for better navigation (e.g., linking meeting notes to corresponding tasks or API specs)
 
-- **Tech Stack**  
-  - Docker, Django, React, React Native  
-  - _Reflections_: Docker simplified environment setup; consider more CI automation  
+### 💬 Communication & Meetings
+
+- We primarily relied on **GitHub** and **synchronous meetings** (mostly held on Google Meet) to stay aligned.
+- **Meetings were highly effective**:
+  - Most members consistently attended
+  - Updates were communicated promptly and clearly
+  - Enabled quick coordination, even without a live chat tool like Slack
+- Compared to larger teams (11–12 members), our **9-person team** faced occasional challenges due to limited manpower during busy sprint periods.
+
+### 🧠 Design & Engineering Practices
+- We produced **UML Class Diagrams, Use Case Diagrams, and Sequence Diagrams**, which were especially helpful in early design stages
+- Initially, the backend team tried a **"design-everything-upfront"** approach:
+  - While it helped align on architecture, we faced friction as real needs evolved
+  - Eventually shifted to a more agile, iterative design cycle
+- Backend code includes:
+  - **Automated tests** for model validation and critical endpoints, reducing the need for manual checks
+  - A reusable **`TimestampedModel`** abstract class that added `created_at`, `updated_at`, and `deleted_on` fields across nearly all models, which improved traceability and soft-delete handling
+  - **JWT authentication**, which worked seamlessly for session and access management
+  - **Swagger (OpenAPI)**, which was essential for visualizing and testing endpoints. Especially helpful for frontend-backend sync
+  - Deployed application on **DigitalOcean**, enabling cloud access for live testing and demos
+
+### 🧰 Tech Stack
+- **Technologies Used**:
+  - Docker, Django, React, React Native
+- **Reflections**:
+  - Docker made environment setup and consistency across machines effortless
+  - Django allowed rapid prototyping via its ORM system
+  - React Native provided shared logic between web and mobile platforms
+  - React's component system accelerated frontend UI development
+  - We should explore more **CI/CD automation** (e.g., auto-testing, deployment pipelines) in future phases
+
+---
+
+### 📌 Key Takeaways
+- Tools like Swagger, Docker, and standardized issue templates improved development speed and clarity
+- Effective meetings and clear role ownership made up for the lack of live chat tools like Slack
+- Automating backend tests and using reusable patterns (like `TimestampedModel`) saved significant effort
+- Being flexible in design and not overcommitting to pre implementation diagrams allowed us to adapt as requirements evolved
+- Our toolchain and processes served us well overall, but future improvements in **CI/CD, documentation linkage, and async workflows** could raise team productivity further
+
 
 ---
 
