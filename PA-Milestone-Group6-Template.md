@@ -36,22 +36,66 @@
 | Demo video (3–5 min)                 | Pending       | To be recorded and committed by May 12                                          |
 | Demo presentation (live session)     | Pending       | Date TBD; will be scheduled and announced                                       |
 
-### (c) Key decisions & conventions
+### (c) Key Decisions & Conventions
 
 - **Issue Management:**  
-  - **Issue tracking & labeling** moved to GitHub Scrum Board ([Project 85](https://github.com/orgs/bounswe/projects/85)) to visualize workflow, prioritize tasks and minimize per-issue labels.  
-  - PR template and review workflow  
+  - Adopted the **GitHub Scrum Board** ([Project 85](https://github.com/orgs/bounswe/projects/85)) for task tracking, sprint planning, and visual workflow  
+  - Reduced the need for excessive labels by using board columns for status tracking  
+  - Standardized the development flow with a clear **PR template** and structured **code review process**
+
 - **Meetings:**  
-  - Weekly Scrum on Mondays at 10 AM  
-  - Sub-team syncs via WhatsApp  
-- **Wiki Documentation:**  
-  - All artifacts organized under “📚 Project Artifacts” landing page  
-  - Milestone reports in `/wiki/Milestone-Reports`
+  - Weekly Scrum meetings were held every **Monday at 10 AM**  
+  - Sub-team coordination occurred via **WhatsApp**, ensuring fast communication and alignment
 
-### (d) Challenges & mitigation
-- **API authentication errors**: improved error messages and centralized token handling.
-- **Coordination across subteams**: established subgroup WhatsApp channels.
+- **Documentation Strategy:**  
+  - **Backend repository** included internal documentation for:
+    - **API endpoints** with example requests/responses
+    - JWT usage and structure
+    - Integration notes for **Wikidata** filtering
+  - **Wiki** served as the primary location for:
+    - UML class, use case, and sequence diagrams
+    - Subgroup and full-team **meeting notes**
+    - **Milestone reports**
+    - Shared **lecture notes** relevant to the project
 
+- **Backend Design & Reuse:**  
+  - Introduced a reusable **`TimestampedModel`** abstract class (adds `created_at`, `updated_at`, and `deleted_on`) to standardize model behavior  
+  - Applied **soft delete** logic across most models instead of physically removing records  
+  - Swagger UI was used for easy and interactive endpoint testing
+
+- **Authentication & Authorization:**  
+  - Implemented **JWT-based authentication** with role-aware permission logic across endpoints  
+  - Included token expiration, renewal mechanisms, and refresh flow
+
+---
+
+### (d) Challenges & Mitigation
+
+- **Soft Delete vs. Cascade Logic**:  
+  - Using `deleted_on` for soft deletes broke default **CASCADE** behaviors (e.g., forum and comment relationships)  
+  - Solved with custom delete methods and additional query filtering to simulate cascade behavior for soft-deleted data
+
+- **JWT Token Handling**:  
+  - Faced early challenges in managing invalid/expired tokens and securing endpoints  
+  - Mitigated by refining authentication middleware and adding structured token refresh logic
+
+- **CORS and CSRF Errors**:  
+  - Encountered configuration issues in early stages  
+  - Resolved through appropriate Django settings and middleware (e.g., `corsheaders`, CSRF exemption where needed)
+
+- **Backend–Frontend/Mobile Sync**:  
+  - Initially, some misalignment on request/response formats slowed integration  
+  - Resolved through detailed API docs stored in the codebase and frequent sync meetings  
+  - Swagger also helped frontend/mobile teams verify functionality independently
+
+- **Team Size Constraints**:  
+  - With a **smaller team of 9**, compared to other groups with 11–12, we had to be efficient with task distribution  
+  - Mitigated through strong meeting attendance, fast decision-making, and shared responsibilities
+
+- **Design Iteration Struggles**:  
+  - Initially attempted to finalize model and endpoint designs upfront  
+  - However, as requirements evolved, this rigid planning led to overhead from constant revisions  
+  - Shifted to a more **agile, iterative approach**, allowing for quicker adaptation
 
 _Add some_
 
