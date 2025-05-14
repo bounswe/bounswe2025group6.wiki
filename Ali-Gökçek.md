@@ -282,6 +282,57 @@ Unexpected events occurred
         <td>4 hours</td>
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/207">#207</a></td>
       </tr>
+      <tr>
+        <td>Implemented the logout feature on mobile app</td>
+        <td>Implementation</td>
+        <td>1 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/210">#210</a></td>
+      </tr>
+      <tr>
+        <td>Implemented Community forum</td>
+        <td>Implementation</td>
+        <td>20 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/218">#218</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+  <summary>📅 Week 14 (final week)</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Small bugfixes and upgrades to mobile app</td>
+        <td>Implementation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/218">#218</a></td>
+      </tr>
+      <tr>
+        <td>Implement an endpoint with external API</td>
+        <td>Implementation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/298">#298</a></td>
+      </tr>
+      <tr>
+        <td>Deployment and Creating the APK</td>
+        <td>Implementation</td>
+        <td>1 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/304">#304</a></td>
+      </tr>
+      <tr>
+        <td>Contribute to the milestone report</td>
+        <td>Documentation</td>
+        <td>2 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/305">#305</a></td>
+      </tr>
     </tbody>
   </table>
 </details>
