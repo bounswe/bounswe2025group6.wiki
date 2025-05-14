@@ -228,6 +228,69 @@ Hi, I'm Bahadır Demirel. I'm a 3rd year student in Boğaziçi University Comput
         <td>1 Hour</td>	
         <td><a href="https://github.com/bounswe/bounswe2025group6/issues/115">#115</a></td>	
       </tr>
+      <tr>	
+        <td>Fetch Recipe List</td>	
+        <td>Implementation</td>	
+        <td>8 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/236">#236</a></td>	
+      </tr>
+      <tr>	
+        <td>Update Recipe Detail Page</td>	
+        <td>Implementation</td>	
+        <td>4 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/244">#244</a></td>	
+      </tr>
+  </tbody>	
+ </table>
+</details>
+<details>
+  <summary>📅 Week 14</summary>	
+  <table>	
+    <thead>	
+      <tr>	
+        <th>Task</th>	
+        <th>Type of Work</th>	
+        <th>Duration</th>	
+        <th>Related Issue</th>	
+      </tr>	
+    </thead>	
+    <tbody>
+      <tr>	
+        <td>FRONTEND: Style FrontEnd Pages:RecipeDetailPage, RecipeDiscoveryPage, navbar, footer, ProfilePage</td>	
+        <td>Code</td>	
+        <td>19 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/259">#259(and its subissues)</a></td>	
+      </tr>
+      <tr>	
+        <td>BACKEND: Implement an endpoint with external API</td>	
+        <td>Code</td>	
+        <td>2 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/300">#300</a></td>	
+      </tr>
+      <tr>	
+        <td>FRONTEND: Fix Css Issues</td>	
+        <td>Code</td>	
+        <td>1 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/313">#313</a></td>	
+      </tr>
+      <tr>	
+        <td>FRONTEND: Unit tests for RecipeDetailPage</td>	
+        <td>Code</td>	
+        <td>2 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/319">#319)</a></td>	
+      </tr>
+      <tr>	
+        <td>Enter Real Life Examples to Database</td>	
+        <td>Documentation</td>	
+        <td>1 Hour</td>	
+        <td><a href="">NA</a></td>	
+      </tr>
+      <tr>	
+        <td>Milestone Report Contribution</td>	
+        <td>Documentation</td>	
+        <td>4 Hour</td>	
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/333">#333</a></td>	
+      </tr>
   </tbody>	
  </table>
 </details>
