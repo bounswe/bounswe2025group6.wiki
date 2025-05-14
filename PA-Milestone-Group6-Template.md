@@ -13,7 +13,7 @@
 **Current Status:**  
 - **Backend:** All core REST endpoints for recipes and ingredients are implemented, documented via Swagger, and secured with JWT.  
 - **Frontend:** Recipe list/detail and ingredient list/detail pages are integrated with real backend APIs; basic create/update flows wired up.  
-- **Mobile:** Initial React Native screens for recipe browsing and ingredient selection are prototyped.  
+- **Mobile:** The app is finalized, and the APK is ready for presentation. 
 - **Project Management:** Issue tracking and labeling fully migrated to GitHub Scrum Board for transparent prioritization; Wiki restructured with all major artifacts linked.  
 
 ### (b) Deliverables status
@@ -30,7 +30,7 @@
 | Meeting notes                        | Complete      | Notes for Meetings 1–12 in `Wiki/Meeting-Notes-*`                                |
 | Project plan                         | Complete      | GitHub Roadmap tracked in Scrum Board #85                                      |
 | Web frontend implementation          | Complete      | Basic UIs and Recipe/Ingredient API integration                                 |
-| Mobile frontend implementation       | In progress   | Initial screens built; further feature integration pending                      |
+| Mobile frontend implementation       | Complete      | The app is finalized, and the APK is ready for presentation.                    |
 | Backend implementation               | Complete      | Full CRUD recipes & read-only ingredients endpoints exposed via Swagger         |
 | Database (PostgreSQL & MySQL)        | In progress   | Schemas defined; migrations pending                                             |
 | Demo video (3–5 min)                 | Pending       | To be recorded and committed by May 12                                          |
@@ -67,6 +67,13 @@
   - Implemented **JWT-based authentication** with role-aware permission logic across endpoints  
   - Included token expiration, renewal mechanisms, and refresh flow
 
+- **Mobile Development:**
+
+  - Native Development Focus: Decided to build with Flutter to allow for a consistent codebase across Android and iOS (though currently focused on Android APK).
+  - Component-Based Architecture: Adopted a modular approach for UI components and services to enhance reusability and testability.
+  - State Management: Utilized setState for local component state and explored context API for simpler global state needs, avoiding more complex solutions like Redux or BLoC for this project phase.
+  - API Integration: Leveraged http package for network requests to the backend, with services structured to handle API interactions.
+  - Local Storage: Used flutter_secure_storage for securely storing sensitive data like JWT tokens.
 ---
 
 ### (d) Challenges & Mitigation
@@ -97,6 +104,17 @@
   - However, as requirements evolved, this rigid planning led to overhead from constant revisions  
   - Shifted to a more **agile, iterative approach**, allowing for quicker adaptation
 
+- **Mobile Team - API Response Synchronization:**
+  - Ensuring the mobile app's data models correctly matched the evolving backend API response structures, especially with nested data for recipes and ingredients.
+  - Mitigate the challenge by regular communication with the backend team, and creating flexible data models in Flutter that could gracefully handle minor variations in API responses. Swagger documentation was also a key reference.
+
+- **Mobile Team - State Management Complexity:**
+  - Managing state effectively across different screens (e.g., login status, user profile, community posts) without over-engineering.
+  - Started with setState for local UI changes. For global state like authentication, AuthService and StorageService were used to manage tokens and user data, propagating changes through widget rebuilds. This kept complexity manageable for the current scope.
+
+- **Mobile Team - Debugging API Calls**:
+  - Identifying issues in API request/response cycles, especially around authentication headers and data parsing, was challenging.
+  - Mitigate this challenge by extensive use of print statements during development for debugging network calls, careful inspection of response bodies and status codes, and using Flutter's DevTools for network inspection when possible.
 _Add some_
 
 ---
@@ -238,11 +256,34 @@ _Add some_
 <details>
 <summary>Ali Gökçek (Mobile)</summary>
 
-| Contributions                                                                      | Related Issue    | Code Reference                                                                                                             |
-|------------------------------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Set up React Native project & navigation                                           | #150             | [App.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/App.js#L1-L30)                                       |
-| Built basic recipe list & detail screens                                           | #152             | [RecipeListScreen.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/screens/RecipeListScreen.js#L1-L100)     |
-| …                                                                                  | …                | …                                                                                                                          |
+| Contributions                                                                                                | Related Task(s) (Issue/PR)                                     | Code/Artifact Reference                                                                                                                                                              |
+|--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Mobile Application Development (Flutter)** |                                                                | `mobile/lib/`                                                                                                                                                                                                   |
+| *Authentication & User Management* |                                                                |                                                                                                                                                                                                                   |
+| - Implemented Mobile Login Feature (UI & Backend Connection)                                                 | Issue: [#155](https://github.com/bounswe/bounswe2025group6/issues/155) <br> PR: [#157](https://github.com/bounswe/bounswe2025group6/pull/157), [#182](https://github.com/bounswe/bounswe2025group6/pull/182) | `mobile/lib/screens/login_screen.dart`, `mobile/lib/services/auth_service.dart`                                                                                                                                |
+| - Created Mobile "Forgot Password" Screen & Connected to Backend                                             | PR: [#159](https://github.com/bounswe/bounswe2025group6/pull/159), [#182](https://github.com/bounswe/bounswe2025group6/pull/182)                                                 | `mobile/lib/screens/forgot_pass_screen.dart`, `mobile/lib/screens/verify_code_screen.dart`, `mobile/lib/screens/new_password_screen.dart`, `mobile/lib/services/auth_service.dart`                         |
+| - Implemented Mobile Logout Feature                                                                          | Issue: [#210](https://github.com/bounswe/bounswe2025group6/issues/210) <br> PR: [#217](https://github.com/bounswe/bounswe2025group6/pull/217)                                       | `mobile/lib/screens/dashboard_screen.dart`, `mobile/lib/services/auth_service.dart`, `mobile/lib/services/storage_service.dart`                                                            |
+| *Dashboard* |                                                                |                                                                                                                                                                                                                   |
+| - Implemented Mobile Dashboard Page                                                                          | Issue: [#207](https://github.com/bounswe/bounswe2025group6/issues/207) <br> PR: [#211](https://github.com/bounswe/bounswe2025group6/pull/211)                                       | `mobile/lib/screens/dashboard_screen.dart`                                                                                                                                                                        |
+| *Community Forum* |                                                                |                                                                                                                                                                                                                   |
+| - Implemented Core Mobile Community Page/Forum                                                               | Issue: [#218](https://github.com/bounswe/bounswe2025group6/issues/218) <br> PR: [#292](https://github.com/bounswe/bounswe2025group6/pull/292)        | `mobile/lib/screens/community/community_screen.dart`, `mobile/lib/screens/community/post_detail_screen.dart`, `mobile/lib/screens/community/create_post_screen.dart`, `mobile/lib/services/community_service.dart` |
+| - Enhanced Community Forum: Auth System Update                                                               | PR: [#255](https://github.com/bounswe/bounswe2025group6/pull/255)                                                       | `mobile/lib/services/auth_service.dart`, `mobile/lib/services/community_service.dart`                                                                                                |
+| - Enhanced Community Forum: Implemented Upvote/Downvote Feature                                              | PR: [#256](https://github.com/bounswe/bounswe2025group6/pull/256)                                                       | `mobile/lib/screens/community/post_detail_screen.dart`, `mobile/lib/widgets/comment_card.dart`, `mobile/lib/services/community_service.dart`                                                          |
+| - Enhanced Community Forum: Prevented users from editing/deleting others' posts                              | PR: [#265](https://github.com/bounswe/bounswe2025group6/pull/265)                                                       | Backend logic primarily, potentially mobile UI adjustments in `mobile/lib/screens/community/post_detail_screen.dart`                              |
+| *General UI/UX & Setup (Mobile)* |                                                                |                                                                                                                                                                                                                   |
+| - Researched and Documented Flutter for Mobile Team                                                          | Issue: [#117](https://github.com/bounswe/bounswe2025group6/issues/117)                                                    | Wiki documentation (e.g., [Flutter guides](https://github.com/bounswe/bounswe2025group6/wiki/Flutter-Guide))                                                                                                                    |
+| - Initial Flutter Project Setup, Core Navigation, Theming          |               | `mobile/lib/main.dart`, `mobile/pubspec.yaml`, `mobile/lib/theme/app_theme.dart`                                                                                                                                    |
+| **Backend Development** |                                                                | `practice-app/backend/fithub/`                                                                                                                                                                                  |
+| - Implemented Backend Endpoint with External API Integration                                                 | Issue: [#298](https://github.com/bounswe/bounswe2025group6/issues/298) <br> PR: [#299](https://github.com/bounswe/bounswe2025group6/pull/299)          | `bounswe2025group6/practice-app/backend/fithub/ingredients/views.py`                                                                                              |
+| **Project Management, Documentation & Coordination** |                                                                |                                                                                                                                                                                                                   |
+| - Coordinated Mobile Subgroup Meeting #1                                                                     | Issue: [#136](https://github.com/bounswe/bounswe2025group6/issues/136)                                                    | [Mobile Meeting Notes 1 (29.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1)                                                                                         |
+| - Revised & Finalized Requirements and Diagrams Based on Feedback                                            | Issue: [#115](https://github.com/bounswe/bounswe2025group6/issues/115)                                                    | Wiki: [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)                                                                                                                |
+| - Updated & Created Sequence Diagrams (Post a question, Rate taste/difficulty, filter recipes)               | Issue: [#107](https://github.com/bounswe/bounswe2025group6/issues/107), [#101](https://github.com/bounswe/bounswe2025group6/issues/101)                                              | Wiki: [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)                                                                                                              |
+| - Created User Scenario 18                                                                                   | Issue: [#93](https://github.com/bounswe/bounswe2025group6/issues/93)                                                     | Wiki: [User Scenario 17](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-17:-A-User-Forgets-Her-Password)                                                                                                          |
+| - Documented Meeting Notes 4                                                                                 | Issue: [#80](https://github.com/bounswe/bounswe2025group6/issues/80)                                                     | Wiki: [Meeting Notes 4](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-4)                                                                                                                          |
+| - Created a separate page for elicitation questions & contributed to the first draft                         | Issue: [#69](https://github.com/bounswe/bounswe2025group6/issues/69), [#65](https://github.com/bounswe/bounswe2025group6/issues/65)                                                | Wiki: [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)                                                                                                           |
+| - Standardized Discussion Template (Changed announcements in discussion tab to discussion template)          | Issue: [#47](https://github.com/bounswe/bounswe2025group6/issues/47)                                                     | GitHub repository's discussions tab                                                                                                                              |
+| - Facilitated GitHub Education License Acquisition for Team Members                                          | Issue: [#29](https://github.com/bounswe/bounswe2025group6/issues/29)                                                     | Administrative/Coordination Task                                                                                                                                                                                  |
 
 </details>
 
@@ -306,12 +347,13 @@ _Add some_
 
 ### 🧰 Tech Stack
 - **Technologies Used**:
-  - Docker, Django, React, React Native
+  - Docker, Django, React, React Native (Flutter for Mobile)
 - **Reflections**:
   - Docker made environment setup and consistency across machines effortless
   - Django allowed rapid prototyping via its ORM system
   - React Native provided shared logic between web and mobile platforms
   - React's component system accelerated frontend UI development
+  - Flutter provided a good developer experience for building the mobile app with a single codebase. The wide range of available packages (e.g., http, flutter_secure_storage, flutter_typeahead) accelerated development.
   - We should explore more **CI/CD automation** (e.g., auto-testing, deployment pipelines) in future phases
 
 ---
@@ -322,6 +364,7 @@ _Add some_
 - Automating backend tests and using reusable patterns (like `TimestampedModel`) saved significant effort
 - Being flexible in design and not overcommitting to pre implementation diagrams allowed us to adapt as requirements evolved
 - Our toolchain and processes served us well overall, but future improvements in **CI/CD, documentation linkage, and async workflows** could raise team productivity further
+- Flutter proved to be a productive choice for mobile development, enabling relatively fast UI development and integration with backend services. Clear API documentation (Swagger) was crucial for mobile-backend sync.
 
 
 ---
