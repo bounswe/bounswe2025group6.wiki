@@ -199,6 +199,16 @@ _Add some_
 - **Repository**: https://github.com/bounswe/bounswe2025group6/  
 - **Scrum Board**: https://github.com/orgs/bounswe/projects/85  
 - **Wiki Landing Page**: https://github.com/bounswe/bounswe2025group6/wiki  
+- **Personal Pages**:
+  - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
+  - [Cem Sarpkaya (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
+  - [Özgür Savaşçıoğlu (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/%C3%96zg%C3%BCr-Sava%C5%9F%C3%A7%C4%B1o%C4%9Flu)
+  - [Ahmet Hacıoğlu (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hac%C4%B1o%C4%9Flu)
+  - [Ahmet Selçuk Ersoy (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)
+  - [Bahadır Demirel (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel)
+  - [Muhammed Ekinci (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)
+  - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
+  - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
 - **Communication Plan**: https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan  
 - **Project Plan**: https://github.com/bounswe/bounswe2025group6/wiki/Project-Plan  
 - **Requirements**: https://github.com/bounswe/bounswe2025group6/wiki/Requirements 
@@ -214,3 +224,25 @@ _Add some_
   - [Meeting Notes 9 (28.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-9)
   - [Meeting Notes 10 (01.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-10)
   - [Meeting Notes 11 (06.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-11)
+- **Backend Subgroup Meeting Notes**:
+  - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1) 
+  - [Backend Meeting Notes 2 (01.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-2)
+  - Several additional informal/small meetings have also been held.
+- **Frontend Subgroup Meeting Notes**:
+  - [Frontend Meeting Notes 1 (24.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-1) 
+  - [Frontend Meeting Notes 2 (05.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-2)
+  - Several additional informal/small meetings have also been held.
+- **Mobile Subgroup Meeting Notes**:
+  - [Mobile Meeting Notes 1 (29.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1) 
+- **Guidance**:
+  - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+  - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
+  - [Elicitation Q&A](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers)
+- **Guidance Drafts**:
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
+  - [Project Concept Design](https://github.com/bounswe/bounswe2025group6/wiki/Project-Concept-Design-(Draft))
+  - [Backend Endpoints (DRAFT)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Endpoints-(Draft))
+- **UML Diagrams**:
+  - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) 
+  - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram) 
+  - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram) 
