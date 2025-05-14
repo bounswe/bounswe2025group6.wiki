@@ -68,8 +68,8 @@ Below are links to important resources to keep everyone informed and aligned:
 Stay up-to-date with key milestones and deadlines for our project:
 
 - **Project Kick-off:** 12 Feb 2025
-- **First Milestone Review:** *??-??-????* **(TBA)**
-- **Final Submission Deadline:** *??-??-????* **(TBA)**
+- **First Milestone Review:** *04.05.2025* **(https://github.com/bounswe/bounswe2025group6/milestone/1)**
+- **Second (Main) Milestone Deadline:** *15.05.2025* **https://github.com/bounswe/bounswe2025group6/milestone/2**
 
 ---
 
