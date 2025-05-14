@@ -109,8 +109,8 @@ Hey, I'm Seyit Mustafa Demir, and I'm currently diving deep into Computer Engine
 
 | Task                                                                 | Type of work     | Duration | Related issue |
 |----------------------------------------------------------------------|------------------|----------|----------------|
-| **MOBILE:Implement Profile Page**                            | Code    | 5 hour   | [#216](https://github.com/bounswe/bounswe2025group6/issues/216) |
-| **MOBILE:Implement Recipes feature**                       | Code     | 5 hour   | [#215](https://github.com/bounswe/bounswe2025group6/issues/215) |
+| **MOBILE:Implement Profile Page**                            | Code    | 3 hour   | [#216](https://github.com/bounswe/bounswe2025group6/issues/216) |
+| **MOBILE:Implement Recipes feature**                       | Code     | 3 hour   | [#215](https://github.com/bounswe/bounswe2025group6/issues/215) |
 
 </details>
 
