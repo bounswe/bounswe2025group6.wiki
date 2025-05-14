@@ -234,9 +234,10 @@ _Add some_
 
 | Contributions                                                                      | Related Issue    | Code Reference                                                                                                       |
 |------------------------------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------|
-| Created meal planner & shopping list generation logic                              | #102             | [services.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/services.py#L120-L160)               |
-| Wrote ingredient search & filter APIs                                              | #199             | [views.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/views.py#L45-L70)                     |
-| …                                                                                  | …                | …                                                                                                                    |
+| Create personal wiki page template                              | [#6](https://github.com/bounswe/bounswe2025group6/issues/6)           | [Personal wiki page template](https://github.com/bounswe/bounswe2025group6/wiki/Personal-wiki-page-template)               |
+| Add the notes of meeting 2                                              | [#44](https://github.com/bounswe/bounswe2025group6/issues/44)           | [Notes of meeting 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)                     |
+| Create the First Draft of the Functional Requirements (Parent Issue)                                             | [#44](https://github.com/bounswe/bounswe2025group6/issues/44)           | [Notes of meeting 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)                     |
+| WILL BE UPDATED BEFORE THE DEADLINE                                                                              | …                | …                                                                                                                    |
 
 </details>
 
