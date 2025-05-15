@@ -133,4 +133,75 @@ Hello! I'm a senior Computer Engineering student at Bogazici University. I'm mai
     </tbody>
   </table>
 </details>
+<details>
+<summary>📅 Week 11</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Researched Django</td>
+        <td>Research</td>
+        <td>4~ hours</td>
+        <td>-</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>Initialized the backend, shared ideas on how to proceed</td>
+        <td>Review/Refactoring</td>
+        <td>4~ hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/125">#125</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+<summary>📅 Week 12</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Reviewed backend code, attended some problems</td>
+        <td>Review/Refactoring</td>
+        <td>4~ hours</td>
+        <td>-</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+<details>
+<summary>📅 Week 13</summary>
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Type of Work</th>
+        <th>Duration</th>
+        <th>Related Issue</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Tidied up the whole deployment process, fixed many problems</td>
+        <td>Deployment/Refactoring</td>
+        <td>at least 8 hours</td>
+        <td><a href="https://github.com/bounswe/bounswe2025group6/issues/206">#206</a>, PR <a href="https://github.com/bounswe/bounswe2025group6/pull/318">#318</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
