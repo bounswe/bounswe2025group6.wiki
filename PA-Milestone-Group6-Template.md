@@ -231,7 +231,7 @@ In addition to my technical contributions, although I was not officially assigne
 
 On the project management side, I played an active role in defining and tracking [milestones](https://github.com/bounswe/bounswe2025group6/issues/133) and facilitated backend subgroup meetings ([Issue #109](https://github.com/bounswe/bounswe2025group6/issues/109)) to coordinate efforts effectively. I was also involved in early stage deliverables, contributing to [requirements gathering](https://github.com/bounswe/bounswe2025group6/wiki/Requirements), drafting [use case diagrams](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram), and refining the [concept design](https://github.com/bounswe/bounswe2025group6/wiki/Project-Concept-Design-(Draft)) to ensure a shared understanding of project goals and scope.
 
-Overall, my contributions span a wide range of tasks—from technical implementation and troubleshooting to documentation, team motivation, and leadership—each vital to the successful delivery of our project.
+Overall, my contributions span a wide range of tasks from technical implementation and troubleshooting to documentation, team motivation, and leadership, each vital to the successful delivery of our project.
 
 </details>
 
