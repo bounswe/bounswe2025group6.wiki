@@ -267,6 +267,8 @@ _Add some_
 | Refactor Wikidata Integration to Improve Performance and Add New Features  | [#263](https://github.com/bounswe/bounswe2025group6/issues/263)          | [Relevant PR](https://github.com/bounswe/bounswe2025group6/pull/264) `WikidataInfo model` `WikidataViewSet` `WikidataInfoSerializer` `GET /ingredients/wikidata/list-with-wikidata` `GET /ingredients/wikidata/retrieve-with-wikidata` [Wikidata documentation](https://github.com/bounswe/bounswe2025group6/tree/main/practice-app/backend/docs/wikidata%20documentations)|
 | Extended WikidataViewSet and Model for Future Endpoint Support   | [#281](https://github.com/bounswe/bounswe2025group6/issues/281)          | [Relevant PR](https://github.com/bounswe/bounswe2025group6/pull/282)|
 | ADdd External API Endpoints For Each Member: Guided other team members to utilize wikidata integration and reviewed all of the relevant PRs   | [#212](https://github.com/bounswe/bounswe2025group6/issues/212)          | [1](https://github.com/bounswe/bounswe2025group6/pull/284) [2](https://github.com/bounswe/bounswe2025group6/pull/289) [3](https://github.com/bounswe/bounswe2025group6/pull/294) [4](https://github.com/bounswe/bounswe2025group6/pull/297) [5](https://github.com/bounswe/bounswe2025group6/pull/299) [6](https://github.com/bounswe/bounswe2025group6/pull/301) [7](https://github.com/bounswe/bounswe2025group6/pull/303) [8](https://github.com/bounswe/bounswe2025group6/pull/331)|
+| Participated in **issue commenting, PR reviewing, and coordination discussions**                   | Continuous| [Issue Activity](https://github.com/bounswe/bounswe2025group6/issues?q=commenter%3AOzgurSavascioglu)                                                                |
+
 </details>
 
 <details>
