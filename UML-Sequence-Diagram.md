@@ -20,7 +20,7 @@ System ->> Database : query(username, h)
 
 activate Database
 
-Database -->> System : status
+Database -->> System : response
 
 deactivate Database
 
