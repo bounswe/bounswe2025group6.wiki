@@ -487,7 +487,7 @@ Overall, my contributions span a wide range of tasks from technical implementati
   - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
   - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
 - **Communication Plan**: https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan  
-- **Project Plan**: https://github.com/bounswe/bounswe2025group6/wiki/Project-Plan  
+- **Project Plan**: https://github.com/orgs/bounswe/projects/85/views/4  
 - **Requirements**: https://github.com/bounswe/bounswe2025group6/wiki/Requirements 
 - **Meeting Notes**:
   - [Meeting Notes 1 (16.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
