@@ -97,6 +97,17 @@
   - State Management: Utilized setState for local component state and explored context API for simpler global state needs, avoiding more complex solutions like Redux or BLoC for this project phase.
   - API Integration: Leveraged http package for network requests to the backend, with services structured to handle API interactions.
   - Local Storage: Used flutter_secure_storage for securely storing sensitive data like JWT tokens.
+
+- **Frontend Development:**
+  - Technology Stack: We used React as the core frontend framework, allowing for a component-based architecture that promotes reusability and modularity across the application.
+  - Styling Approach: Instead of using external CSS libraries like Bootstrap or Tailwind, we wrote custom CSS tailored to our design needs. The color scheme and overall UI structure were designed to align with the project's branding, aiming for both visual harmony and usability.
+  - Testing: For frontend unit testing, we utilized Jest, which allowed us to verify the correctness of core components and logic without relying on full integration tests.
+  - Component Design: We built reusable components such as navigation bars, footers, modals, and recipe cards. This modular structure improved development speed and consistency across pages like Recipe Discovery, Recipe Detail, and Profile.
+  - API Integration: All frontend pages communicate with the backend via Axios-based API services, covering features like login/register, recipe retrieval, and community interactions.
+
+
+
+
 ---
 
 ### (d) Challenges & Mitigation
