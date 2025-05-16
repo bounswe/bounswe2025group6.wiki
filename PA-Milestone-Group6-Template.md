@@ -346,25 +346,23 @@ Overall, my contributions span a wide range of tasks from technical implementati
 | Poll for Meeting with TA                                                     | [#76](https://github.com/bounswe/bounswe2025group6/issues/76)                  |                    |
 | Create the Scenario 14                                                       | [#85](https://github.com/bounswe/bounswe2025group6/issues/85)                  | [Scenario 14: Rate and Comment the Recipe by User](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-14:-Rate-and-Comment-the-Recipe-by-User) |
 | Arrange Appointments for Diagram Draft                                       | [#87](https://github.com/bounswe/bounswe2025group6/issues/87)                  | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
-| Reflecting the System Requirements in a UML Class Diagram                    | [#88](https://github.com/bounswe/bounswe2025group6/issues/88)                  |                    |
+| Reflecting the System Requirements in a UML Class Diagram                    | [#88](https://github.com/bounswe/bounswe2025group6/issues/88)                  | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
 | Update Class Diagram                                                         | [#104](https://github.com/bounswe/bounswe2025group6/issues/104)                | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
 | Revise Class Diagram                                                         | [#118](https://github.com/bounswe/bounswe2025group6/issues/118)                | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
 | FRONTEND: Consume Ingredients API Using Documented Endpoints                 | [#199](https://github.com/bounswe/bounswe2025group6/issues/199)                |                    |
 | FRONTEND: Connect to Backend Register and Login Endpoints                    | [#200](https://github.com/bounswe/bounswe2025group6/issues/200)                |                    |
 | FRONTEND: Connect to Backend Recipe Endpoints Using Documented API           | [#201](https://github.com/bounswe/bounswe2025group6/issues/201)                |                    |
-| Add Meeting Notes 11                                                         | [#204](https://github.com/bounswe/bounswe2025group6/issues/204)                |                    |
+| Add Meeting Notes 11                                                         | [#204](https://github.com/bounswe/bounswe2025group6/issues/204)                | [Meeting Notes 11](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-11) |
 | Update Weekly Progress                                                       | [#115](https://github.com/bounswe/bounswe2025group6/issues/115)                | [Bahadir Demirel Personal Wiki Page](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel) |
-| Fetch Recipe List                                                            | [#236](https://github.com/bounswe/bounswe2025group6/issues/236)                |                    |
-| Update Recipe Detail Page                                                    | [#244](https://github.com/bounswe/bounswe2025group6/issues/244)                |                    |
-| FRONTEND: Style FrontEnd Pages: RecipeDetailPage, RecipeDiscoveryPage, navbar, footer, ProfilePage | [#259](https://github.com/bounswe/bounswe2025group6/issues/259)                |                    |
-| BACKEND: Implement an endpoint with external API                             | [#300](https://github.com/bounswe/bounswe2025group6/issues/300)                |                    |
-| FRONTEND: Fix Css Issues                                                     | [#313](https://github.com/bounswe/bounswe2025group6/issues/313)                |                    |
-| FRONTEND: Unit tests for RecipeDetailPage                                    | [#319](https://github.com/bounswe/bounswe2025group6/issues/319)                |                    |
-| Enter Real Life Examples to Database                                         | NA                                                                             |                    |
-| Milestone Report Contribution                                                | [#333](https://github.com/bounswe/bounswe2025group6/issues/333)                |                    |
+| Fetch Recipe List                                                            | [#236](https://github.com/bounswe/bounswe2025group6/issues/236)                | [PR237](https://github.com/bounswe/bounswe2025group6/pull/237) |
+| Update Recipe Detail Page                                                    | [#244](https://github.com/bounswe/bounswe2025group6/issues/244)                | [PR254](https://github.com/bounswe/bounswe2025group6/pull/254) |
+| FRONTEND: Style FrontEnd Pages: RecipeDetailPage, RecipeDiscoveryPage, navbar, footer, ProfilePage | [#259](https://github.com/bounswe/bounswe2025group6/issues/259)                | [PR261](https://github.com/bounswe/bounswe2025group6/pull/261) [PR271](https://github.com/bounswe/bounswe2025group6/pull/271) [PR274](https://github.com/bounswe/bounswe2025group6/pull/274) [PR280](https://github.com/bounswe/bounswe2025group6/pull/280) [PR291](https://github.com/bounswe/bounswe2025group6/pull/291) |
+| BACKEND: Implement an endpoint with external API                             | [#300](https://github.com/bounswe/bounswe2025group6/issues/300)                | [PR301](https://github.com/bounswe/bounswe2025group6/pull/301) |
+| FRONTEND: Fix Css Issues                                                     | [#313](https://github.com/bounswe/bounswe2025group6/issues/313)                | [PR314](https://github.com/bounswe/bounswe2025group6/pull/314) |
+| FRONTEND: Unit tests for RecipeDetailPage                                    | [#319](https://github.com/bounswe/bounswe2025group6/issues/319)                | [PR320](https://github.com/bounswe/bounswe2025group6/pull/320) |
+| Milestone Report Contribution                                                | [#333](https://github.com/bounswe/bounswe2025group6/issues/333)                | [Milestone Report](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template) |
 
 </details>
-
 
 <details>
 <summary>Muhammed Ekinci (Frontend)</summary>
