@@ -335,11 +335,35 @@ Overall, my contributions span a wide range of tasks from technical implementati
 <details>
 <summary>Bahadır Demirel (Frontend)</summary>
 
-| Contributions                                                                      | Related Issue    | Artifact  Reference                                                                                                                     |
-|------------------------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| Styled IngredientList component & upload page                                      | #199             | [IngredientList.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/components/recipe/IngredientList.jsx#L1-L80) |
-| Added responsive layouts for mobile views                                          | #90              | [RecipePages.css](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/styles/RecipePages.css#L1-L50)                 |
-| …                                                                                  | …                | …                                                                                                                                  |
+| Contributions                                                                 | Related Issue                                                                 | Artifact Reference |
+|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------|
+| Introduction in the Wiki ("Introduce Yourself")                              | [#14](https://github.com/bounswe/bounswe2025group6/issues/14)                  |                    |
+| Creating Resources Sidebar                                                    | [#20](https://github.com/bounswe/bounswe2025group6/issues/20)                  |                    |
+| Delete Weekly Progress From Personal Wiki Page                                | [#41](https://github.com/bounswe/bounswe2025group6/issues/41)                  |                    |
+| Poll for 2nd Scrum Date                                                       | [#54](https://github.com/bounswe/bounswe2025group6/issues/54)                  |                    |
+| Create the First Draft of the Elicitation Questions                          | [#64](https://github.com/bounswe/bounswe2025group6/issues/64)                  |                    |
+| Arrange an Appointment with TA for Elicitation Questions                     | [#72](https://github.com/bounswe/bounswe2025group6/issues/72)                  |                    |
+| Poll for Meeting with TA                                                     | [#76](https://github.com/bounswe/bounswe2025group6/issues/76)                  |                    |
+| Create the Scenario 15                                                       | [#85](https://github.com/bounswe/bounswe2025group6/issues/85)                  |                    |
+| Arrange Appointments for Diagram Draft                                       | [#87](https://github.com/bounswe/bounswe2025group6/issues/87)                  |                    |
+| Reflecting the System Requirements in a UML Class Diagram                    | [#88](https://github.com/bounswe/bounswe2025group6/issues/88)                  |                    |
+| Update Class Diagram                                                         | [#104](https://github.com/bounswe/bounswe2025group6/issues/104)                |                    |
+| Revise Class Diagram                                                         | [#118](https://github.com/bounswe/bounswe2025group6/issues/118)                |                    |
+| Commenting, reviewing and helping other issues                               | NA                                                                             |                    |
+| Learn React                                                                   | #                                                                              |                    |
+| FRONTEND: Consume Ingredients API Using Documented Endpoints                 | [#199](https://github.com/bounswe/bounswe2025group6/issues/199)                |                    |
+| FRONTEND: Connect to Backend Register and Login Endpoints                    | [#200](https://github.com/bounswe/bounswe2025group6/issues/200)                |                    |
+| FRONTEND: Connect to Backend Recipe Endpoints Using Documented API           | [#201](https://github.com/bounswe/bounswe2025group6/issues/201)                |                    |
+| Add Meeting Notes 11                                                         | [#204](https://github.com/bounswe/bounswe2025group6/issues/204)                |                    |
+| Update Weekly Progress                                                       | [#115](https://github.com/bounswe/bounswe2025group6/issues/115)                |                    |
+| Fetch Recipe List                                                            | [#236](https://github.com/bounswe/bounswe2025group6/issues/236)                |                    |
+| Update Recipe Detail Page                                                    | [#244](https://github.com/bounswe/bounswe2025group6/issues/244)                |                    |
+| FRONTEND: Style FrontEnd Pages: RecipeDetailPage, RecipeDiscoveryPage, navbar, footer, ProfilePage | [#259](https://github.com/bounswe/bounswe2025group6/issues/259)                |                    |
+| BACKEND: Implement an endpoint with external API                             | [#300](https://github.com/bounswe/bounswe2025group6/issues/300)                |                    |
+| FRONTEND: Fix Css Issues                                                     | [#313](https://github.com/bounswe/bounswe2025group6/issues/313)                |                    |
+| FRONTEND: Unit tests for RecipeDetailPage                                    | [#319](https://github.com/bounswe/bounswe2025group6/issues/319)                |                    |
+| Enter Real Life Examples to Database                                         | NA                                                                             |                    |
+| Milestone Report Contribution                                                | [#333](https://github.com/bounswe/bounswe2025group6/issues/333)                |                    |
 
 </details>
 
