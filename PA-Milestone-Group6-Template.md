@@ -337,25 +337,23 @@ Overall, my contributions span a wide range of tasks from technical implementati
 
 | Contributions                                                                 | Related Issue                                                                 | Artifact Reference |
 |-------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------|
-| Introduction in the Wiki ("Introduce Yourself")                              | [#14](https://github.com/bounswe/bounswe2025group6/issues/14)                  |                    |
+| Introduction in the Wiki ("Introduce Yourself")                              | [#14](https://github.com/bounswe/bounswe2025group6/issues/14)                  | [Bahadir Demirel Personal Wiki Page](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel) |
 | Creating Resources Sidebar                                                    | [#20](https://github.com/bounswe/bounswe2025group6/issues/20)                  |                    |
-| Delete Weekly Progress From Personal Wiki Page                                | [#41](https://github.com/bounswe/bounswe2025group6/issues/41)                  |                    |
+| Delete Weekly Progress From Personal Wiki Page                                | [#41](https://github.com/bounswe/bounswe2025group6/issues/41)                  | [Bahadir Demirel Personal Wiki Page](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel) |
 | Poll for 2nd Scrum Date                                                       | [#54](https://github.com/bounswe/bounswe2025group6/issues/54)                  |                    |
-| Create the First Draft of the Elicitation Questions                          | [#64](https://github.com/bounswe/bounswe2025group6/issues/64)                  |                    |
+| Create the First Draft of the Elicitation Questions                          | [#64](https://github.com/bounswe/bounswe2025group6/issues/64)                  | [Elicitation Questions Final Form](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers) |
 | Arrange an Appointment with TA for Elicitation Questions                     | [#72](https://github.com/bounswe/bounswe2025group6/issues/72)                  |                    |
 | Poll for Meeting with TA                                                     | [#76](https://github.com/bounswe/bounswe2025group6/issues/76)                  |                    |
-| Create the Scenario 15                                                       | [#85](https://github.com/bounswe/bounswe2025group6/issues/85)                  |                    |
-| Arrange Appointments for Diagram Draft                                       | [#87](https://github.com/bounswe/bounswe2025group6/issues/87)                  |                    |
+| Create the Scenario 14                                                       | [#85](https://github.com/bounswe/bounswe2025group6/issues/85)                  | [Scenario 14: Rate and Comment the Recipe by User](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-14:-Rate-and-Comment-the-Recipe-by-User) |
+| Arrange Appointments for Diagram Draft                                       | [#87](https://github.com/bounswe/bounswe2025group6/issues/87)                  | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
 | Reflecting the System Requirements in a UML Class Diagram                    | [#88](https://github.com/bounswe/bounswe2025group6/issues/88)                  |                    |
-| Update Class Diagram                                                         | [#104](https://github.com/bounswe/bounswe2025group6/issues/104)                |                    |
-| Revise Class Diagram                                                         | [#118](https://github.com/bounswe/bounswe2025group6/issues/118)                |                    |
-| Commenting, reviewing and helping other issues                               | NA                                                                             |                    |
-| Learn React                                                                   | #                                                                              |                    |
+| Update Class Diagram                                                         | [#104](https://github.com/bounswe/bounswe2025group6/issues/104)                | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
+| Revise Class Diagram                                                         | [#118](https://github.com/bounswe/bounswe2025group6/issues/118)                | [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) |
 | FRONTEND: Consume Ingredients API Using Documented Endpoints                 | [#199](https://github.com/bounswe/bounswe2025group6/issues/199)                |                    |
 | FRONTEND: Connect to Backend Register and Login Endpoints                    | [#200](https://github.com/bounswe/bounswe2025group6/issues/200)                |                    |
 | FRONTEND: Connect to Backend Recipe Endpoints Using Documented API           | [#201](https://github.com/bounswe/bounswe2025group6/issues/201)                |                    |
 | Add Meeting Notes 11                                                         | [#204](https://github.com/bounswe/bounswe2025group6/issues/204)                |                    |
-| Update Weekly Progress                                                       | [#115](https://github.com/bounswe/bounswe2025group6/issues/115)                |                    |
+| Update Weekly Progress                                                       | [#115](https://github.com/bounswe/bounswe2025group6/issues/115)                | [Bahadir Demirel Personal Wiki Page](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel) |
 | Fetch Recipe List                                                            | [#236](https://github.com/bounswe/bounswe2025group6/issues/236)                |                    |
 | Update Recipe Detail Page                                                    | [#244](https://github.com/bounswe/bounswe2025group6/issues/244)                |                    |
 | FRONTEND: Style FrontEnd Pages: RecipeDetailPage, RecipeDiscoveryPage, navbar, footer, ProfilePage | [#259](https://github.com/bounswe/bounswe2025group6/issues/259)                |                    |
