@@ -73,6 +73,7 @@
 -   During development, each team member used a local MySQL instance, which led to synchronization issues.
 -   We attempted to use an **AWS server**, but encountered billing limitations—our free tier didn’t support a publicly accessible server.
 -   Eventually, we deployed a **fully Dockerized version** on **DigitalOcean**, which resolved our hosting and collaboration issues.
+-   Later, we migrated to Vultr for reasons described below.
 
 **Deployment:**
 
