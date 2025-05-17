@@ -31,7 +31,7 @@
 | Project plan                         | Complete      | GitHub Roadmap tracked in Scrum Board #85                                      |
 | Web frontend implementation          | Complete      | Basic UIs and Recipe/Ingredient API integration                                 |
 | Mobile frontend implementation       | Complete      | The app is finalized, and the APK is ready for presentation.                    |
-| Backend implementation               | Complete      | Full CRUD recipes & read-only ingredients endpoints exposed via Swagger         |
+| Backend implementation               | Complete      | Full CRUD recipes and forum & read-only ingredients endpoints exposed via Swagger         |
 | Database (PostgreSQL & MySQL)        | Complete      | Schemas defined; migrations done                                             |
 | Demo video (3–5 min)                 | Complete      | Recorded and committed May15                                          |
 | Demo presentation (live session)     | Complete      | Done :15 May                                       |
