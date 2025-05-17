@@ -11,7 +11,7 @@
 **Scope:** A full-stack platform that enables users to discover, share and plan healthy, budget-friendly meals; compare grocery prices across markets; interact in a community forum; and receive expert nutritional guidance from certified dietitians.  
 
 **Current Status:**  
-- **Backend:** All core REST endpoints for recipes and ingredients are implemented, documented via Swagger, and secured with JWT.  
+- **Backend:** All core REST endpoints for recipes, forum, and ingredients are implemented, documented via Swagger, and secured with JWT.  
 - **Frontend:** Recipe list/detail and ingredient list/detail pages are integrated with real backend APIs; basic create/update flows wired up.  
 - **Mobile:** The mobile app, built with Flutter, is functional with features like recipe browsing, community interaction, and secure authentication. The APK is ready for presentation, and the app has been tested on multiple Android devices to ensure stability.
 - **Project Management:** Issue tracking and labeling fully migrated to GitHub Scrum Board for transparent prioritization; Wiki restructured with all major artifacts linked.  
@@ -20,9 +20,9 @@
 
 | Deliverable                          | Status        | Notes                                                                          |
 |--------------------------------------|---------------|--------------------------------------------------------------------------------|
-| Milestone report                     | In progress   | Template and draft sections created; awaiting team contributions               |
-| Project repository                   | In progress   | Code & issues in place; final verification of PR links pending                 |
-| Wiki documentation                   | In progress   | Landing page reorganized; core artifact pages added                            |
+| Milestone report                     | Complete   | Template and draft sections created; awaiting team contributions               |
+| Project repository                   | Complete   | Code & issues in place; final verification of PR links pending                 |
+| Wiki documentation                   | Complete   | Landing page reorganized; core artifact pages added                            |
 | Communication plan                   | Complete      | `Wiki/Communication-Plan`                                                      |
 | Requirements                         | Complete      | `Wiki/Requirements`                                                            |
 | Mockups & scenarios                  | Complete      | 18 scenarios in wiki; images & templates being refined                          |
