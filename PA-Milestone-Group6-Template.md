@@ -25,16 +25,16 @@
 | Wiki documentation                   | In progress   | Landing page reorganized; core artifact pages added                            |
 | Communication plan                   | Complete      | `Wiki/Communication-Plan`                                                      |
 | Requirements                         | Complete      | `Wiki/Requirements`                                                            |
-| Mockups & scenarios                  | In progress   | 18 scenarios in wiki; images & templates being refined                          |
+| Mockups & scenarios                  | Complete      | 18 scenarios in wiki; images & templates being refined                          |
 | Research                             | Complete      | Key tools, benchmarks, and domain studies documented                            |
 | Meeting notes                        | Complete      | Notes for Meetings 1–12 in `Wiki/Meeting-Notes-*`                                |
 | Project plan                         | Complete      | GitHub Roadmap tracked in Scrum Board #85                                      |
 | Web frontend implementation          | Complete      | Basic UIs and Recipe/Ingredient API integration                                 |
 | Mobile frontend implementation       | Complete      | The app is finalized, and the APK is ready for presentation.                    |
 | Backend implementation               | Complete      | Full CRUD recipes & read-only ingredients endpoints exposed via Swagger         |
-| Database (PostgreSQL & MySQL)        | In progress   | Schemas defined; migrations pending                                             |
-| Demo video (3–5 min)                 | Pending       | To be recorded and committed by May 12                                          |
-| Demo presentation (live session)     | Pending       | Date TBD; will be scheduled and announced                                       |
+| Database (PostgreSQL & MySQL)        | Complete      | Schemas defined; migrations done                                             |
+| Demo video (3–5 min)                 | Complete      | Recorded and committed May15                                          |
+| Demo presentation (live session)     | Complete      | Done :15 May                                       |
 
 ### (c) Key Decisions & Conventions
 
