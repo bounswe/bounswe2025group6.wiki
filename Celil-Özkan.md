@@ -15,7 +15,7 @@ Hello! I'm Celil Özkan, a passionate software developer with experience in back
 
 ## 🎯 Personal Interests
 Outside of coding, I enjoy:  
-- Playing volleyball at South Campus  
+- Playing volleyball
 - Watching films and movies  
 - Playing chess and strategy games  
 - Traveling and experiencing different cultures  
@@ -27,7 +27,7 @@ Outside of coding, I enjoy:
 - **Madlen**  
   *Position:* Backend - LLM  
   *Technologies:* Python, Spring Boot, React  
-  *Duration:* 11/2025 - Present
+  *Duration:* 11/2024 - 15.04.2025
 
 ## ✉️ Contact Information
 - **Email:** celilozkan76@gmail.com  
