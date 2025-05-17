@@ -97,6 +97,9 @@
   - State Management: Utilized setState for local component state and explored context API for simpler global state needs, avoiding more complex solutions like Redux or BLoC for this project phase.
   - API Integration: Leveraged http package for network requests to the backend, with services structured to handle API interactions.
   - Local Storage: Used flutter_secure_storage for securely storing sensitive data like JWT tokens.
+  - Codebase Organization: Adopted a feature-first (or layer-first, specify which) directory structure within the lib folder (e.g., screens/, widgets/, services/, models/). This was decided to improve code discoverability and make it easier for team members to locate and work on specific parts of the application.
+  - User Feedback and Experience Conventions: Established common patterns for user feedback, such as displaying modal progress indicators during API calls, using SnackBar widgets for transient notifications (e.g., success messages, minor errors). This aimed to create an intuitive and responsive user experience
+  - Debugging and Logging: While print() statements were used for immediate, localized debugging during development, a convention was adopted to use Flutter DevTools, especially the Network Inspector and Widget Inspector, for more thorough investigation of API request/response cycles and UI rendering issues
 
 - **Frontend Development:**
   - Technology Stack: We used React as the core frontend framework, allowing for a component-based architecture that promotes reusability and modularity across the application.
@@ -157,8 +160,9 @@ Team Reorganization:
 - **Mobile Team - Debugging API Calls**:
   - Identifying issues in API request/response cycles, especially around authentication headers and data parsing, was challenging.
   - Mitigate this challenge by extensive use of print statements during development for debugging network calls, careful inspection of response bodies and status codes, and using Flutter's DevTools for network inspection when possible.
-_Add some_
-
+- **Mobile Team - Package and Dependency Management**
+  - The Flutter ecosystem is dynamic, with frequent updates to the SDK and third-party packages. Ensuring all chosen packages were compatible with each other and with the current Flutter version, and managing updates without introducing breaking changes, required careful attention
+  - Maintained strict control over package versions in pubspec.yaml, pinning them to known stable releases. Before upgrading any package or the Flutter SDK itself, we reviewed changelogs for breaking changes and conducted thorough testing on a separate development branch to catch regressions early. Decisions to introduce new packages involved a quick review by the mobile team for stability and maintenance
 ---
 
 ## 2. Project Plan
@@ -454,11 +458,37 @@ I have started to learn Git and GitHub usage — I was completely new to version
 <details>
 <summary>Seyit Mustafa Demir (Mobile)</summary>
 
-| Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                            |
-|------------------------------------------------------------------------------------|------------------|---------------------------------------------------------------------------------------------------------------------------|
-| Added ingredient selection UI & API integration                                    | #155             | [IngredientSelect.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/components/IngredientSelect.js#L1-L80) |
-| Implemented offline caching for ingredients                                        | #158             | [cache.js](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/utils/cache.js#L1-L50)                            |
-| …                                                                                  | …                | …                                                                                                                         |
+| Contribution                                                             | Related Link                                              | Type of Link  | Artifact Reference                           |
+|----------------------------------------------------------------------|-------------------------------------------------------------------|----------------|------------------------------------------|
+| Creating Communication Plan                               | [#19](https://github.com/bounswe/bounswe2025group6/issues/19)     | Issue          | Communication Plan Document            |
+| Introduction in the Wiki ("Introduce Yourself")           | [#17](https://github.com/bounswe/bounswe2025group6/issues/17)     | Issue          | "Introduce Yourself" Wiki Page       |
+| Contribute to GitHub Commands Documentation               | [#27](https://github.com/bounswe/bounswe2025group6/issues/27)     | Issue          | GitHub Commands Documentation        |
+| Creating Introduce Yourself Wiki Sidebar & Template       | [#9](https://github.com/bounswe/bounswe2025group6/issues/9)      | Issue          | Wiki Sidebar & Template              |
+| Git Usage&Documentation                       | [#27](https://github.com/bounswe/bounswe2025group6/issues/27)     | Issue          | Git Usage Documentation              |
+| Delete Weekly Plan                 | [#41](https://github.com/bounswe/bounswe2025group6/issues/41)     | Issue          | Wiki Page Update                    |
+| Create the First Draft of User Requirements                       | [#53](https://github.com/bounswe/bounswe2025group6/issues/53)     | Issue          | User Requirements Draft Document     |
+| Updating System Requirements                 | [#70](https://github.com/bounswe/bounswe2025group6/issues/70)     | Issue          | System Requirements Document       |
+| Create User Scenario 20                       | [#97](https://github.com/bounswe/bounswe2025group6/issues/97)     | Issue          | User Scenario 20 Document          |
+| Create UML Class Diagram Draft                 | [#86](https://github.com/bounswe/bounswe2025group6/issues/86)     | Issue          | UML Class Diagram Draft              |
+| Review Diagrams                            | [#105](https://github.com/bounswe/bounswe2025group6/issues/105)   | Issue          | Reviewed Diagram Documents         |
+| Set a meeting for Mobile Subgroup                            | [#110](https://github.com/bounswe/bounswe2025group6/issues/110)   | Issue          | Meeting Notes/Schedule             |
+| Update class diagram(search system class, adding search functions to existing classes) | [#118](https://github.com/bounswe/bounswe2025group6/issues/118)   | Issue          | Updated Class Diagram              |
+| Update System Requirements                 | [#120](https://github.com/bounswe/bounswe2025group6/issues/120)   | Issue          | Updated System Requirements Document |
+| Initialize Mobile Codebase                            | [#138](https://github.com/bounswe/bounswe2025group6/issues/138) | Issue          | Code                                |
+| Initialize Mobile Codebase                            | [PR #139](https://github.com/bounswe/bounswe2025group6/pull/139) | Pull Request | Code                                |
+| MOBILE:Implement register feature                       | [#158](https://github.com/bounswe/bounswe2025group6/issues/158) | Issue          | Code                                |
+| MOBILE:Implement register feature                       | [PR #172](https://github.com/bounswe/bounswe2025group6/pull/172) | Pull Request | Code                                |
+| MOBILE:Implement register feature                       | [PR #166](https://github.com/bounswe/bounswe2025group6/pull/166) | Pull Request | Code                                |
+| MOBILE:Implement register feature                       | [PR #202](https://github.com/bounswe/bounswe2025group6/pull/202) | Pull Request | Code                                |
+| MOBILE: Review Widget Tests                 | [#169](https://github.com/bounswe/bounswe2025group6/issues/169) | Issue          | Code                                |
+| MOBILE:Implement Profile Page                            | [#216](https://github.com/bounswe/bounswe2025group6/issues/216) | Issue          | Code                                |
+| MOBILE:Implement Profile Page                            | [PR #219](https://github.com/bounswe/bounswe2025group6/pull/219) | Pull Request | Code                                |
+| MOBILE:Implement Recipes feature                       | [#215](https://github.com/bounswe/bounswe2025group6/issues/215) | Issue          | Code                                |
+| MOBILE:Implement Recipes feature                       | [PR #247](https://github.com/bounswe/bounswe2025group6/pull/247) | Pull Request | Code                                |
+| Add external API integration                      | [PR #297](https://github.com/bounswe/bounswe2025group6/pull/297) | Pull Request | Code                                |
+| Profile my recipes - ingredients list fixes               | [PR #278](https://github.com/bounswe/bounswe2025group6/pull/278) | Pull Request | Code                                |
+| Creating comment and fix for profile recipe count       | [PR #262](https://github.com/bounswe/bounswe2025group6/pull/262) | Pull Request | Code                                |
+| Fix for auth                               | [PR #253](https://github.com/bounswe/bounswe2025group6/pull/253) | Pull Request | Code                                |
 
 </details>
 
@@ -529,6 +559,7 @@ I have started to learn Git and GitHub usage — I was completely new to version
 - Being flexible in design and not overcommitting to pre implementation diagrams allowed us to adapt as requirements evolved
 - Our toolchain and processes served us well overall, but future improvements in **CI/CD, documentation linkage, and async workflows** could raise team productivity further
 - Flutter proved to be a productive choice for mobile development, enabling relatively fast UI development and integration with backend services. Clear API documentation (Swagger) was crucial for mobile-backend sync.
+-Flutter's Hot Reload and Hot Restart capabilities were particularly beneficial, significantly speeding up UI iteration and debugging cycles. The integrated Flutter DevTools also proved indispensable for troubleshooting API integrations and optimizing mobile performance
 - One major lesson was the importance of **continuous communication** between backend, frontend, and mobile teams. For example, there was a misunderstanding regarding the **forgot password workflow**: The backend team assumed users would receive an email with a reset link. The mobile team expected a 6-digit verification code. We resolved this by implementing **both workflows**, ensuring compatibility across platforms. We plan to establish **clearer initial agreements** on feature behavior to avoid misalignment.
 
 
