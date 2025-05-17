@@ -13,7 +13,7 @@
 **Current Status:**  
 - **Backend:** All core REST endpoints for recipes and ingredients are implemented, documented via Swagger, and secured with JWT.  
 - **Frontend:** Recipe list/detail and ingredient list/detail pages are integrated with real backend APIs; basic create/update flows wired up.  
-- **Mobile:** The app is finalized, and the APK is ready for presentation. 
+- **Mobile:** The mobile app, built with Flutter, is functional with features like recipe browsing, community interaction, and secure authentication. The APK is ready for presentation, and the app has been tested on multiple Android devices to ensure stability.
 - **Project Management:** Issue tracking and labeling fully migrated to GitHub Scrum Board for transparent prioritization; Wiki restructured with all major artifacts linked.  
 
 ### (b) Deliverables status
@@ -560,6 +560,7 @@ I have started to learn Git and GitHub usage — I was completely new to version
 - Our toolchain and processes served us well overall, but future improvements in **CI/CD, documentation linkage, and async workflows** could raise team productivity further
 - Flutter proved to be a productive choice for mobile development, enabling relatively fast UI development and integration with backend services. Clear API documentation (Swagger) was crucial for mobile-backend sync.
 - Flutter's Hot Reload and Hot Restart capabilities were particularly beneficial, significantly speeding up UI iteration and debugging cycles. The integrated Flutter DevTools also proved indispensable for troubleshooting API integrations and optimizing mobile performance
+- Testing features like recipe rendering and community interactions with realistic backend data early in development helped identify edge cases (e.g., missing image URLs or oversized API responses). Delaying such tests until late sprints led to rushed fixes.
 - One major lesson was the importance of **continuous communication** between backend, frontend, and mobile teams. For example, there was a misunderstanding regarding the **forgot password workflow**: The backend team assumed users would receive an email with a reset link. The mobile team expected a 6-digit verification code. We resolved this by implementing **both workflows**, ensuring compatibility across platforms. We plan to establish **clearer initial agreements** on feature behavior to avoid misalignment.
 
 
