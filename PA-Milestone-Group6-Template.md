@@ -74,6 +74,11 @@
 -   We attempted to use an **AWS server**, but encountered billing limitations—our free tier didn’t support a publicly accessible server.
 -   Eventually, we deployed a **fully Dockerized version** on **DigitalOcean**, which resolved our hosting and collaboration issues.
 
+**Deployment:**
+
+-   Latest version is deployed on a server rented from vultr.com, which (unlike DigitalOcean) doesn't block outbound mail ports, so that we could test and display the "register using mail" functionality.
+-   All components of the web application (frontend, backend, database servers) are dockerized and each one runs in their own container, on the remote server machine. Orchestration is configured via `docker-compose.yml` file.
+
 **API Design Choices:**
 
 -   We implemented a combination of **function-based views**, **class-based views**, and **ViewSets** in Django REST Framework.
@@ -255,10 +260,21 @@ Overall, my contributions span a wide range of tasks from technical implementati
 
 | Contributions                                                                      | Related Issue    | Artifact Reference                                                                                                     |
 |------------------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------|
-| Implemented authentication system & JWT handling                                    | #45              | [auth.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/auth.py#L1-L40)                        |
-| Developed follow/unfollow & like endpoints                                         | #78, #92         | [views.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/app/views.py#L75-L100)                   |
-| …                                                                                  | …                | …                                                                                                                  |
+| Reorganized requirements to be more consistent and concise                             |               | [commit](https://github.com/bounswe/bounswe2025group6/wiki/Requirements/d183bbbc5d1f332388a4f20d1096a70e33f0ea1f)                        |
+| Wrote sequence diagrams for Login, Register, Rate a recipe                                       | [#100](https://github.com/bounswe/bounswe2025group6/issues/100)         | [see the revision history](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)                   |
+| Created the Meeting Notes template                      | [#31](https://github.com/bounswe/bounswe2025group6/issues/31)               | [template] (https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)                                                                                                               |
+| Committed the initial backend code, set up the environment | |  [PR #125](https://github.com/bounswe/bounswe2025group6/pull/125) |
+| Set up the deployment configuration, and established initial deployment | [#206](https://github.com/bounswe/bounswe2025group6/issues/206) | [PR #214] (https://github.com/bounswe/bounswe2025group6/pull/214) |
+| Wrote a guide on how to deploy | | [readme.md](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/README.md) |
+| Updated deployment configuration according to the development status, connected several frontend variables to the remote server (via an environment variable) | | [PR #214](https://github.com/bounswe/bounswe2025group6/pull/214) |
+| Researched Wikidata, and wrote some suggestions we can implement as API endpoints | [#212](https://github.com/bounswe/bounswe2025group6/issues/212) | [wiki](https://github.com/bounswe/bounswe2025group6/wiki/API-Suggestions)
+| Wrote the endpoint `/ingredients/wikidata/retrieve-by-name` | [#312](https://github.com/bounswe/bounswe2025group6/issues/312) | [PR #331](https://github.com/bounswe/bounswe2025group6/pull/331) |
+| Finalized deployment configuration | | [PR #318](https://github.com/bounswe/bounswe2025group6/pull/318), [PR #329](https://github.com/bounswe/bounswe2025group6/pull/329)
 
+
+### Other contributions
+
+Other than above software and documentation contributions, I have tried to help my team at whatever problem they had, as much as possible. These include but are not limited to; docker problems, runtime errors, django configuration, frontend-backend connection, which endpoints to prioritize for the milestone, etc. We always made sure that everyone could continue developing as smoothly as possible, and everything was working the same on everyone's devices.
 </details>
 
 <details>
