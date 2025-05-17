@@ -559,7 +559,7 @@ I have started to learn Git and GitHub usage — I was completely new to version
 - Being flexible in design and not overcommitting to pre implementation diagrams allowed us to adapt as requirements evolved
 - Our toolchain and processes served us well overall, but future improvements in **CI/CD, documentation linkage, and async workflows** could raise team productivity further
 - Flutter proved to be a productive choice for mobile development, enabling relatively fast UI development and integration with backend services. Clear API documentation (Swagger) was crucial for mobile-backend sync.
--Flutter's Hot Reload and Hot Restart capabilities were particularly beneficial, significantly speeding up UI iteration and debugging cycles. The integrated Flutter DevTools also proved indispensable for troubleshooting API integrations and optimizing mobile performance
+- Flutter's Hot Reload and Hot Restart capabilities were particularly beneficial, significantly speeding up UI iteration and debugging cycles. The integrated Flutter DevTools also proved indispensable for troubleshooting API integrations and optimizing mobile performance
 - One major lesson was the importance of **continuous communication** between backend, frontend, and mobile teams. For example, there was a misunderstanding regarding the **forgot password workflow**: The backend team assumed users would receive an email with a reset link. The mobile team expected a 6-digit verification code. We resolved this by implementing **both workflows**, ensuring compatibility across platforms. We plan to establish **clearer initial agreements** on feature behavior to avoid misalignment.
 
 
