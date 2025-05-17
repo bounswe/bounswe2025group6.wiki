@@ -170,8 +170,6 @@ Team Reorganization:
 
 ## 2. Project Plan
 
-> _Link to your high-level roadmap or Gantt chart._
-
 - **GitHub Roadmap**: https://github.com/orgs/bounswe/projects/85/views/4  
 - **Project Libre file**: [Download here](../path/to/ProjectPlan.xml)  
 - **Milestones**:  
@@ -181,8 +179,6 @@ Team Reorganization:
 ---
 
 ## 3. Team Contributions
-
-> _Click on your name to expand and fill your contributions._
 
 <details>
 <summary>Celil Özkan (Backend)</summary>
