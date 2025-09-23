@@ -1,3 +1,12 @@
+# 💬 Communication Plan
+  - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
+
+
+<details>
+  <summary><h2>📚 Archive</h2></summary
+
+</details>
+
 # 👥 Team Members
   - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
   - [Cem Sarpkaya (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
