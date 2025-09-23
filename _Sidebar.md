@@ -1,0 +1,138 @@
+# 💬 Communication Plan
+  - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
+
+# 👥 Team Members
+  - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
+  - [Cem Sarpkaya (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
+  - [Özgür Savaşçıoğlu (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/%C3%96zg%C3%BCr-Sava%C5%9F%C3%A7%C4%B1o%C4%9Flu)
+  - [Ahmet Hacıoğlu (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hac%C4%B1o%C4%9Flu)
+  - [Ahmet Selçuk Ersoy (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)
+  - [Bahadır Demirel (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel)
+  - [Muhammed Ekinci (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)
+  - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
+  - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
+
+# 👥 Personal Folders
+
+
+<details>
+  <summary><h2>📚 Archives</h2></summary
+
+</details>
+
+# 👥 Team Members
+  - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
+  - [Cem Sarpkaya (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
+  - [Özgür Savaşçıoğlu (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/%C3%96zg%C3%BCr-Sava%C5%9F%C3%A7%C4%B1o%C4%9Flu)
+  - [Ahmet Hacıoğlu (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hac%C4%B1o%C4%9Flu)
+  - [Ahmet Selçuk Ersoy (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)
+  - [Bahadır Demirel (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel)
+  - [Muhammed Ekinci (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)
+  - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
+  - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
+
+# 📌 Milestone Report
+  - [PA Milestone Group6 Template](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template)
+
+# 💬 Communication Plan
+  - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
+
+# 📋 Meeting Agendas
+  - [Meeting Agenda 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-1)
+  - [Meeting Agenda 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-2)
+  - [Meeting Agenda 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-3)
+  - [Meeting Agenda 4](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-4)
+  - [Meeting Agenda 5](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-5)
+  - [Meeting Agenda 6](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-6)
+
+# 📅 Meeting Notes
+  - [Meeting Notes 1 (16.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
+  - [Meeting Notes 2 (24.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
+  - [Meeting Notes 3 (27.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-3)
+  - [Meeting Notes 4 (04.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-4)
+  - [Meeting Notes 5 (06.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-5)
+  - [Meeting Notes 6 (13.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-6)
+  - [Meeting Notes 7 (17.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-7)
+  - [Meeting Notes 8 (21.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-8)
+  - [Meeting Notes 9 (28.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-9)
+  - [Meeting Notes 10 (01.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-10)
+  - [Meeting Notes 11 (06.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-11)
+
+  #### 📂 Backend Subgroup Meeting Notes
+  - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1)
+  - [Backend Meeting Notes 2 (01.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-2)
+  #### 📂 Frontend Subgroup Meeting Notes
+  - [Frontend Meeting Notes 1 (24.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-1)
+  - [Frontend Meeting Notes 1 (05.05.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-2)
+  #### 📂 Mobile Subgroup Meeting Notes
+  - [Mobile Meeting Notes 1 (29.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1)
+
+
+# 📚 Lecture Notes
+  - [Lecture Notes 1 (13.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
+  - [Lecture Notes 2 (20.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
+  - [Lecture Notes 3 (27.02.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-3)
+  - [Lecture Notes 4 (06.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-4)
+  - [Lecture Notes 5 (13.03.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-5)
+
+# 🛠️ Team Best Practices
+  - [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices)
+
+# ✍️ Guidance
+  - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
+  - [Django Guide](https://github.com/bounswe/bounswe2025group6/wiki/Django-Usage-Guide)
+  - [MySQL Guide](https://github.com/bounswe/bounswe2025group6/wiki/MySQL-Usage-Guide)
+  - [Flutter Guide](https://github.com/bounswe/bounswe2025group6/wiki/Flutter-Guide)
+
+  
+# ❗ Issues
+ - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
+
+# 🚀 Project
+  - [Project Concept Design](https://github.com/bounswe/bounswe2025group6/wiki/Project-Concept-Design-(Draft))
+  - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
+  - [Elicitation Q&A](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers)
+  - [Backend Endpoints (DRAFT)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Endpoints-(Draft))
+# 🧱 Diagrams
+  - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
+  - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram)
+  - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)
+
+# 👩‍💼 **User Scenarios**  
+<details>
+  <summary>Click to Expand ⬇️</summary>
+
+  - [Scenario 1 - User Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-1-%E2%80%90-User-Register)
+  - [Scenario 2 - Dietitian Register](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-2-%E2%80%90-Dietitian-Register)
+  - [Scenario 3 - User Login](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-3-%E2%80%90-User-Login)
+  - [Scenario 4 - User Deletion](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-4-%E2%80%90-User-Deletion)
+  - [Scenario 5 - Upload & Edit Recipe](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-5-%E2%80%90-Upload-&-Edit-Recipe)
+  - [Scenario 6 - Single Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-6:-Single-Meal-Planning)
+  - [Scenario 7 - Grocery Price Comparison](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-7:-Grocery-Price-Comparison)
+  - [Scenario 8 - Community Forum](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-8:-Community-Forum-Interaction)
+  - [Scenario 9 - Recipe Discovery & Filter](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-9:-Recipe-Discovery-and-Filtering)
+  - [Scenario 10 - Local Food Discovery](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-10:-Local-Food-Resource-Discovery)
+  - [Scenario 11 - Nutritional Guidance Interaction](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-11:-Nutritional-Guidance-Interaction)
+  - [Scenario 12 - Market Inventory Management](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-12:-Market-Inventory-Management)
+  - [Scenario 13 - Profile Management and Preference Settings](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-13:-Profile-Management-and-Preference-Settings)
+  - [Scenario 14 - Rate and Comment the Recipe by User](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-14:-Rate-and-Comment-the-Recipe-by-User)
+  - [Scenario 15 - Bookmark a Meal and Access it in Profile Page](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-15-%E2%80%90-Bookmark-a-Meal-and-Access-it-in-Profile-Page)
+  - [Scenario 16 - Adding Nutrition Tips to a Dietitian Profile](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-16:-Adding-Nutrition-Tips-to-a-Dietitian-Profile)
+  - [Scenario 17 - User Forget Password](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-17:-A-User-Forgets-Her-Password)
+  - [Scenario 18 ‐ User Follows Unfollows Users](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-18-%E2%80%90-User-Follows-Unfollows-Users)
+  - [Scenario 19 - Allergen Alert and Meal Plan Adjustment](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-19-Allergen-Alert-and-Meal-Plan-Adjustment)
+  - [Scenario 20 - Dietitian Rating of a Recipe](https://github.com/bounswe/bounswe2025group6/wiki/Scenario-20-%E2%80%90-Dietitian-Rating)
+
+</details>
+
+# 🗂️ Templates 
+  - [Meeting Agenda Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Template)
+  - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
+  - [Lecture Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-Template)
+  - [Issue Template](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Template)
+  - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Effort-Template)
+  - [User Scenario Template](https://github.com/bounswe/bounswe2025group6/wiki/User-Scenario-Template)
+
+
+
