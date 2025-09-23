@@ -4,7 +4,7 @@
 # 👥 Lab1
   - [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Seyit_Mustafa_Demir)
   - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_AhmetSelcukErsoy)
-  - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Celil_%C3%96zkan)
+  - [Celil Özkan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Celil_%C3%96zkan)
 
 
 <details>
