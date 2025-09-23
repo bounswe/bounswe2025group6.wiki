@@ -1,17 +1,6 @@
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
-# 👥 Team Members
-  - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
-  - [Cem Sarpkaya (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
-  - [Özgür Savaşçıoğlu (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/%C3%96zg%C3%BCr-Sava%C5%9F%C3%A7%C4%B1o%C4%9Flu)
-  - [Ahmet Hacıoğlu (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Hac%C4%B1o%C4%9Flu)
-  - [Ahmet Selçuk Ersoy (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Ahmet-Sel%C3%A7uk-Ersoy)
-  - [Bahadır Demirel (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Bahad%C4%B1r-Demirel)
-  - [Muhammed Ekinci (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)
-  - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
-  - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
-
 # 👥 Lab1
   - [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Seyit_Mustafa_Demir)
   - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_AhmetSelcukErsoy)
