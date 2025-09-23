@@ -1,0 +1,4 @@
+- Created an issue to move all code files into archive folder
+- Opened a PR to move all code files into archive folder
+- Created personal folder
+- Written lab file
