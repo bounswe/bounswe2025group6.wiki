@@ -12,8 +12,9 @@
   - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
   - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
 
-# 👥 Personal Folders
+# 👥 Lab1
   - [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Seyit_Mustafa_Demir)
+  - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_AhmetSelcukErsoy)
 
 
 <details>
