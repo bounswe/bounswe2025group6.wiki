@@ -23,6 +23,7 @@
   - [Muhammed Ekinci (Frontend)](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)
   - [Ali Gökçek (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Ali-G%C3%B6k%C3%A7ek)
   - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
+  - [Talha Özdoğan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Talha-%C3%96zdo%C4%9Fan-(Backend))
 
 # 📌 Milestone Report
   - [PA Milestone Group6 Template](https://github.com/bounswe/bounswe2025group6/wiki/PA-Milestone-Group6-Template)
