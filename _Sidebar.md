@@ -5,6 +5,7 @@
   - [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Seyit_Mustafa_Demir)
   - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_AhmetSelcukErsoy)
   - [Celil Özkan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Celil_%C3%96zkan)
+  - [Talha_Ozdogan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Talha_Ozdogan)
 
 
 <details>
