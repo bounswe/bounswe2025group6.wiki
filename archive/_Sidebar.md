@@ -3,7 +3,7 @@
 
 
 <details>
-  <summary><h2>📚 Archive</h2></summary
+  <summary><h2>📚 Archives</h2></summary
 
 </details>
 
