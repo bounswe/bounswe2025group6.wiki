@@ -1,0 +1,5 @@
+- Introduced myself to the Group
+- Created Taha_Ensar_Kukul folder in wiki repository.
+- Got the project briefing from my new teammates.
+- Discussed the general plan with them.
+- Created the Initial Draft of the General Plan.
