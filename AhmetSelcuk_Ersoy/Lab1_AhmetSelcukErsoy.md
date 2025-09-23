@@ -1,2 +1,4 @@
-- Created my own personal folder.
-- Writed what have I done to the Lab1_AhmetSelcukErsoy.md file.
+- Created main issue for creating personal folders, #335
+- Created sub issue for creating my own personal folder, #336
+- Created my own personal folder, #336 (closed)
+- Writed what have I done to the Lab1_AhmetSelcukErsoy.md file. #336 (closed)
