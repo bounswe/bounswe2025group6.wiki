@@ -1,0 +1,2 @@
+- Created my own personal folder.
+- Writed what have I done to the Lab1_AhmetSelcukErsoy.md file.
