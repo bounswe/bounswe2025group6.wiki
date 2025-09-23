@@ -2,8 +2,8 @@
 
 | Platform       | Purpose(s)                     | Time                          | Participants   |
 |----------------|--------------------------------|------------------------------|----------------|
-| Face to face   | (PS hour)                      | Wednesday 15:00 - 16:00       | Team members   |
-| Face to face   | (Lecture hour)                 | Thursday 13:00 - 15:00        | Team members   |
+| Face to face   | (Lab hour)                      | Tuesday 15:00 - 17:00       | Team members   |
+| Face to face   | (Lecture hour)                 | Tuesday 13:00 - 14:00        | Team members   |
 | Teams Meeting  | Weekly meeting                 | Monday 21:00 - 22:00         | Team members   |
 | Teams Meeting  | Weekly 2nd meeting             | Thursday 22.00 - 23.00       | Team members   |
 | Whatsapp       | Casual communication platform  | Anytime needed               | Team members   |
