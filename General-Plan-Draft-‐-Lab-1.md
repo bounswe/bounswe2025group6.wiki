@@ -13,6 +13,7 @@
   - Audit the existing repo for outdated dependencies, structure, and documentation.  
   - Clean up old branches, standardize repo structure.  
   - Update README and add contributor guidelines.  
+  - Document the lab sessions.
 
 - **Requirements**
   - Review all pending requirements from the previous course.  
