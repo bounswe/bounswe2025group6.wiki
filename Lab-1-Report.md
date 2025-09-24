@@ -24,3 +24,20 @@
 - Created an issue to move all code files into archive folder
 - Opened a PR to move all code files into archive folder
 - Created lab 1 report [issue #346](https://github.com/bounswe/bounswe2025group6/issues/346)
+- Added team members who attended lab lecture.
+
+
+### Participants: 
+- Celil Özkan 
+- Özgür Savaşçıoğlu  
+- Ali Gökçek 
+- Muhammed Ekinci
+- Seyit Mustafa Demir
+- Ahmet Selçuk Ersoy
+- Cem Sarpkaya
+- Talha Özdoğan
+- Taha Ensar Kukul
+
+### Absent:
+- Bahadır Demirel
+- Ahmet Hacıoğlu
