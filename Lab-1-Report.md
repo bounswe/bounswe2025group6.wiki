@@ -12,3 +12,9 @@
 - Created the Milestones for the Fall 2025 Term [issue #341](https://github.com/bounswe/bounswe2025group6/issues/341)
 - Participated the general plan discussion and reviewed the draft plan [issue #343](https://github.com/bounswe/bounswe2025group6/issues/343)
 - Contributed to the Lab1 report [issue #337](https://github.com/bounswe/bounswe2025group6/issues/337)
+
+## Ahmet Selçuk Ersoy
+
+- Created main issue for contribution to lab1 report [issue #335](https://github.com/bounswe/bounswe2025group6/issues/335)
+- Contributed to the Lab1 report [issue #336](https://github.com/bounswe/bounswe2025group6/issues/336)
+- Participated the general plan discussion and wiki re-organization
