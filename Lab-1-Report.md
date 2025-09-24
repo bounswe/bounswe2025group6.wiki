@@ -18,3 +18,9 @@
 - Created main issue for contribution to lab1 report [issue #335](https://github.com/bounswe/bounswe2025group6/issues/335)
 - Contributed to the Lab1 report [issue #336](https://github.com/bounswe/bounswe2025group6/issues/336)
 - Participated the general plan discussion and wiki re-organization
+
+## Celil Özkan
+
+- Created an issue to move all code files into archive folder
+- Opened a PR to move all code files into archive folder
+- Created lab 1 report [issue #346](https://github.com/bounswe/bounswe2025group6/issues/346)
