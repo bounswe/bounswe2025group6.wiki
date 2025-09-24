@@ -6,6 +6,7 @@
   - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_AhmetSelcukErsoy)
   - [Celil Özkan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Celil_%C3%96zkan)
   - [Talha Ozdogan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Talha_Ozdogan)
+  - [Özgür Savaşcıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_OzgurSavascioglu)
 
 
 <details>
