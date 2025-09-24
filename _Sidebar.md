@@ -1,12 +1,10 @@
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
-# 👥 Lab1
-  - [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Seyit_Mustafa_Demir)
-  - [Ahmet Selçuk Ersoy](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_AhmetSelcukErsoy)
-  - [Celil Özkan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Celil_%C3%96zkan)
-  - [Talha Ozdogan](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_Talha_Ozdogan)
-  - [Özgür Savaşcıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/Lab1_OzgurSavascioglu)
+# 👥 Lab Reports
+  - [Lab1 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Report) 
+
+  - [Lab Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Lab-Report-Template)
 
 
 <details>
