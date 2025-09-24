@@ -1,1 +1,2 @@
-* Created personal folder and a Lab1 page
+* Created personal folder and a Lab1 page [#337](https://github.com/bounswe/bounswe2025group6/issues/337)
+* Created Milestones for This Term [#341](https://github.com/bounswe/bounswe2025group6/issues/341)
