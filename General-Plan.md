@@ -6,7 +6,7 @@
 **Activities:**
 - **Team Processes**
   - Introduce new members (roles, responsibilities, onboarding sessions).  
-  - Decide on communication tools (Slack, Discord, Teams, etc.) and meeting routines (weekly standups, milestone check-ins).  
+  - Decide on communication platforms and routines, then create the communication plan.
   - Define contribution guidelines (branching strategy, code review process, coding standards).  
 
 - **Repository & Codebase**
@@ -23,7 +23,7 @@
 - **Design & Deployment**
   - Revise architecture/design according to updated requirements.  
   - Update diagrams (UML, ER, component diagrams if needed).  
-  - Deploy the existing/basic version of the app to a staging environment (Heroku, Vercel, Docker server, etc.).  
+  - Deploy the existing/basic version of the app to the staging environment using Docker.  
 
 **Deliverables by end of Milestone 1:**
 - Revised requirements document.  
