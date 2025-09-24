@@ -26,6 +26,13 @@
 - Created lab 1 report [issue #346](https://github.com/bounswe/bounswe2025group6/issues/346)
 - Added team members who attended lab lecture.
 
+## Talha Özdoğan
+
+- Met the team members since I am a new member
+- Looked at the team's project and asked questions to team members
+- Created lab 1 report [issue #342](https://github.com/bounswe/bounswe2025group6/issues/342)
+- Reviewed the pull request for moving the project under archive folder 
+
 
 ### Participants: 
 - Celil Özkan 
