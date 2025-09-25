@@ -6,6 +6,8 @@
 
   - [Lab Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Lab-Report-Template)
 
+# 📅 Meeting Notes
+  - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
 
 <details>
   <summary><h2>📚 Archives</h2></summary
