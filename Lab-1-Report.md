@@ -50,6 +50,14 @@
 - Contribute to lab1 report [issue #351](https://github.com/bounswe/bounswe2025group6/issues/351)
 - Moved old wiki pages to archive folder as instructed [issue #348](https://github.com/bounswe/bounswe2025group6/issues/348)
 
+## Taha Ensar Kukul
+- Introduced myself to the Group
+- Got the project briefing from my new teammates.
+- Contribute to lab1 report [#340](https://github.com/bounswe/bounswe2025group6/issues/340)
+- Discussed the general plan with them.
+- Created the Initial Draft of the General Plan. [#343](https://github.com/bounswe/bounswe2025group6/issues/343)
+
+
 ### Participants: 
 - Celil Özkan 
 - Özgür Savaşçıoğlu  
