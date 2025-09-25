@@ -1,3 +1,4 @@
-* Move old wiki to archive
-* Add communication policies
-* Create personal folder and Lab1 page
+- Organized the wiki page
+- Update the new wiki communication plan
+- Contribute to lab1 report [#351](https://github.com/bounswe/bounswe2025group6/issues/351)
+- Moved old wiki pages to archive folder as instructed [#348](https://github.com/bounswe/bounswe2025group6/issues/348)
