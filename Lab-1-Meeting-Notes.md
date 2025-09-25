@@ -32,9 +32,9 @@ Participants:
 - Discussed and distributed the tasks for the lab
 - Went over the old wiki and talked about possible improvements
 - Worked on the lab tasks:
- - Create communication plan
- - Organize repository and wiki
- - Create general plan
+  - Create communication plan
+  - Organize repository and wiki
+  - Create general plan
 - Solved the issues with Github wiki system, **everyone** contributed a lot to figure how it works on this lab
 
 ## Action Items
