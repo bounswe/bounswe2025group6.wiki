@@ -47,4 +47,4 @@ Participants:
 | 4 | Create initial draft of the general plan | Ali Gokcek, Taha Ensar Kukul | Ozgur Savascioglu | 24.9.2025 | [#343](https://github.com/bounswe/bounswe2025group6/issues/343) |
 | 5 | Create milestones on Github Projects (Under the name Fithub 451) | Ozgur Savascioglu | Ahmet Selcuk Ersoy | 24.9.2025 | [#341](https://github.com/bounswe/bounswe2025group6/issues/341) |
 | 6 | Add the meeting notes of Lab 1 | Cem Sarpkaya | Muhammed Ekinci | 24.9.2025 | [#350](https://github.com/bounswe/bounswe2025group6/issues/350) |
-| 7 | Contribute to the lab report  | Everyone | Everyone | 24.9.2025 | #X |
+| 7 | Contribute to the lab report  | Everyone | Everyone | 24.9.2025 | [#335](https://github.com/bounswe/bounswe2025group6/issues/335) |
