@@ -44,6 +44,12 @@
 - Added Lab 1 meeting notes [#350](https://github.com/bounswe/bounswe2025group6/issues/350)
 - Contributed to the Lab 1 report [#349](https://github.com/bounswe/bounswe2025group6/issues/349)
 
+## Seyit Mustafa Demir
+- Organized the wiki page
+- Update the new wiki communication plan
+- Contribute to lab1 report [issue #351](https://github.com/bounswe/bounswe2025group6/issues/351)
+- Moved old wiki pages to archive folder as instructed [issue #348](https://github.com/bounswe/bounswe2025group6/issues/348)
+
 ### Participants: 
 - Celil Özkan 
 - Özgür Savaşçıoğlu  
