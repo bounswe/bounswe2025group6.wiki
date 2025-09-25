@@ -40,6 +40,10 @@
 - Contribute to lab1 report [issue #347](https://github.com/bounswe/bounswe2025group6/issues/347)
 - Moved old wiki pages to archive folder as instructed [issue #348](https://github.com/bounswe/bounswe2025group6/issues/348)
 
+## Cem Sarpkaya
+- Added Lab 1 meeting notes [#350](https://github.com/bounswe/bounswe2025group6/issues/350)
+- Contributed to the Lab 1 report [#349](https://github.com/bounswe/bounswe2025group6/issues/349)
+
 ### Participants: 
 - Celil Özkan 
 - Özgür Savaşçıoğlu  
