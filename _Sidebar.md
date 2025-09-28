@@ -13,6 +13,8 @@
 - [09‐22‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90TalhaOzdogan)
 - [09‐22‐CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90CelilOzkan)
 - [09-22-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/09-22-Seyit-Mustafa-Demir)
+- [09-22-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90TahaEnsarKukul)
+
 </details>
 
 
