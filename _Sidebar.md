@@ -10,7 +10,7 @@
 
 </details>
 
-- [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template)
+- [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
 # 👥 Lab Reports
   - [Lab1 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Report) 
