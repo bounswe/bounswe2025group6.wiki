@@ -11,7 +11,9 @@
 - [09-22-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/09‐22‐AliGökçek)
 - [09-22-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90MuhammedEkinci)
 - [09‐22‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90TalhaOzdogan)
+- [09‐22‐CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90CelilOzkan)
 </details>
+
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
