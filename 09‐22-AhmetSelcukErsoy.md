@@ -1,4 +1,4 @@
-# 09-22-AhmetSelcukErsoy
+# 09-22 AhmetSelcukErsoy
 
 ## 📝 Work Completed This Week
 
