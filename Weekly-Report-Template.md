@@ -10,10 +10,6 @@
 - PR #[number]: [Brief description and status]
 - PR #[number]: [Brief description and status]
 
-### Issues Resolved/Worked On
-- Issue #[number]: [What was accomplished]
-- Issue #[number]: [What was accomplished]
-
 ### Code Reviews
 - Reviewed PR #[number] by @[username]
 - Reviewed PR #[number] by @[username]
