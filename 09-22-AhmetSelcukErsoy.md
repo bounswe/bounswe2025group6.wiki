@@ -1,5 +1,3 @@
-# 09-22-AhmetSelcukErsoy
-
 ## 📝 Work Completed This Week
 
 ### Issues Created
