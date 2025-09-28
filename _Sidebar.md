@@ -7,6 +7,7 @@
 <summary><strong>09-22 Week 1</strong></summary>
 
 - [09-22-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09-22-AhmetSelcukErsoy)
+- [09-22-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/09-22-OzgurSavascioglu)
 
 </details>
 
