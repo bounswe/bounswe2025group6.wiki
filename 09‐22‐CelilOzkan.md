@@ -3,6 +3,7 @@
 ### Issues Created
 - Issue #338: Move all code-related files to the archive folder  
 - Issue #346: Write a lab report  
+- Issue #357: Write weekly efforts
 
 ### Pull Requests
 - PR #339: Move all code into the archive folder (created)  
