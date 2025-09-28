@@ -9,6 +9,7 @@
 - [09-22-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09-22-AhmetSelcukErsoy)
 - [09-22-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90OzgurSavascioglu)
 - [09-22-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/09‐22‐AliGökçek)
+- [09-22-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90MuhammedEkinci)
 </details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
