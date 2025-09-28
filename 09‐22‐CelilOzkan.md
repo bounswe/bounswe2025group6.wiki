@@ -1,5 +1,15 @@
-Works done this week 22.09 - 28.09:
-- Created issue #338 and #346. The first issue is about moving all code related files to archive folder. The second is about writing a lab report.
-- Created pr #339, to move all code into archive folder.
-- Reviewed some issues such as #342, #345, #, which are Talha's lab cont, Ali's lab report template in order.
-- And also communicated in both lab and Whatsapp group to remind the team current desired requirements such as first lab actions and lab reports.
+## 📝 Work Completed This Week
+
+### Issues Created
+- Issue #338: Move all code-related files to the archive folder  
+- Issue #346: Write a lab report  
+
+### Pull Requests
+- PR #339: Move all code into the archive folder (created)  
+
+### Code Reviews
+- Reviewed Issue #342 by @Talha (lab continuation)  
+- Reviewed Issue #345 by @Ali (lab report template)  
+
+### Other Contributions
+- Communicated with the team in both the lab and WhatsApp group to remind about current requirements, including first lab actions and lab reports.  
