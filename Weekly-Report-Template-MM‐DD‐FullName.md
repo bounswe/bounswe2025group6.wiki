@@ -1,5 +1,3 @@
-# MM-DD-FullName
-
 ## 📝 Work Completed This Week
 
 ### Issues Created
