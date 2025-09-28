@@ -1,6 +1,17 @@
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
+# 🆆 Weekly Reports
+
+<details>
+<summary><strong>09-22 Week 1</strong></summary>
+
+- [09-22-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09-22-AhmetSelcukErsoy)
+
+</details>
+
+- [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template)
+
 # 👥 Lab Reports
   - [Lab1 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Report) 
 
