@@ -15,7 +15,7 @@
 
 ## Talha Özdoğan
 - Update system requirements [#366](https://github.com/bounswe/bounswe2025group6/issues/366)
-- Revert _old from old wiki files [#363](https://github.com/bounswe/bounswe2025group6/issues/363)
+- Revert "_old" from old wiki file names [#363](https://github.com/bounswe/bounswe2025group6/issues/363)
 
 
 ## Muhammed Ekinci
