@@ -18,7 +18,7 @@
 
 
 ## Muhammed Ekinci
-- Update non-functional requirements [issue #367] (https://github.com/bounswe/bounswe2025group6/issues/367)
+- Update non-functional requirements [#367](https://github.com/bounswe/bounswe2025group6/issues/367)
 
 ## Cem Sarpkaya
 
