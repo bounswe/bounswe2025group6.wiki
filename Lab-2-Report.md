@@ -6,5 +6,5 @@
 
 ## Seyit Mustafa Demir
 
-- Update system requirements
+- Update system requirements [#366](https://github.com/bounswe/bounswe2025group6/issues/366)
 
