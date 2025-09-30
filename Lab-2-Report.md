@@ -37,6 +37,7 @@
 - Added Lab2 agenda [#362](https://github.com/bounswe/bounswe2025group6/issues/362)
 
 ## Cem Sarpkaya
+- Contributed to the System Requirements draft [#166](https://github.com/bounswe/bounswe2025group6/issues/366)
 
 ## Seyit Mustafa Demir
 - update system requirements [#366](https://github.com/bounswe/bounswe2025group6/issues/366)
