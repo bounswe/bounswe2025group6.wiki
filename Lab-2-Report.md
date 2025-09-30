@@ -4,4 +4,7 @@
 
 - Update user requirments
 
+## Seyit Mustafa Demir
+
+- Update system requirements
 
