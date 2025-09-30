@@ -27,6 +27,7 @@
 
 ## Muhammed Ekinci
 - Update non-functional requirements [#367](https://github.com/bounswe/bounswe2025group6/issues/367)
+- Added Lab2 agenda [#362](https://github.com/bounswe/bounswe2025group6/issues/362)
 
 ## Cem Sarpkaya
 
