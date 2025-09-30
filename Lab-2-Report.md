@@ -4,6 +4,12 @@
 - Update user requirements, detect which standards are already covered. [#365](https://github.com/bounswe/bounswe2025group6/issues/365)
 - Create lab2 report [#368](https://github.com/bounswe/bounswe2025group6/issues/368)
 
+## Ahmet Ertuğrul Hacıoğlu
+
+- Created sub issue [issue #367](https://github.com/bounswe/bounswe2025group6/issues/367) for non-functional requirements under updating requirements main issue [issue #364](https://github.com/bounswe/bounswe2025group6/issues/364)
+- Added internationalization requirements (Section 2.5) under non-functional requirements per CMPE451 guidelines.
+- Discussed which requirements should be added, updated, or deleted based on CMPE451 W3C standards and ethical design enhancements
+
 ## Özgür Savaşcıoğlu
 
 
