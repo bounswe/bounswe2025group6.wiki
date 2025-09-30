@@ -28,6 +28,8 @@
 
 ## Taha Ensar Kukul
 
+## Bahadir Demirel
+- Contribute and discuss user requirements. [#365](https://github.com/bounswe/bounswe2025group6/issues/365)
 
 ### Participants: 
 - Celil Özkan 
