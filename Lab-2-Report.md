@@ -43,6 +43,7 @@
 - update system requirements [#366](https://github.com/bounswe/bounswe2025group6/issues/366)
 
 ## Taha Ensar Kukul
+- Contributed and discussed new and refined user requirements for the project according to the W3C standards. [#365](https://github.com/bounswe/bounswe2025group6/issues/365)
 
 ## Bahadir Demirel
 - Contribute and discuss user requirements. [#365](https://github.com/bounswe/bounswe2025group6/issues/365)
