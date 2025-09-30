@@ -21,6 +21,7 @@
 ## Cem Sarpkaya
 
 ## Seyit Mustafa Demir
+- update system requirements [#366](https://github.com/bounswe/bounswe2025group6/issues/366)
 
 ## Taha Ensar Kukul
 
