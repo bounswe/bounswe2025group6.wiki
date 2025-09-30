@@ -54,6 +54,16 @@
    - 1.1.2.10 Registered users shall be able to permanently delete their account through account settings.
    - 1.1.2.11 Users shall be able to reset their password via email.
    - 1.1.2.12 Registered users shall have a "Bookmarked Recipes" section in their profile, where they can save and access selected recipes for future reference.
+-   1.1.2.13 Registered users shall be able to specify accessibility-related needs/disabilities (e.g. color blindness, blindness, etc.).   
+-   1.1.2.14 Registered users shall be able to select their preferred application language(s).    
+-   1.1.2.15 Registered users shall be able to select their preferred date format (e.g. DD/MM/YYYY, MM/DD/YYYY).  
+-   1.1.2.16 Registered users shall be able to select their preferred number format (e.g. decimal separator, thousands grouping).  
+-   1.1.2.17 Registered users shall be able to select their preferred currency.  
+-   1.1.2.18 Registered users shall be able to provide their date of birth.  
+-   1.1.2.19 Registered users shall be able to provide their nationality, or choose not to disclose it by selecting the “Do not specify” option. 
+-   1.1.2.20 Registered users shall be able to report harmful comments (e.g. spam, profanity, harassment). 
+-   1.1.2.21 Registered users may be able to appeal (object to) a ban imposed on their account, with the appeal addressed by an administrator.  
+-   1.1.2.22 Registered users shall be able to upload images for their recipes.
 
 ### **1.1.3 User Types**
 
