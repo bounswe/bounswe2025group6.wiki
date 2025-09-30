@@ -22,7 +22,7 @@
 
 # 👥 Lab Reports
   - [Lab1 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Report) 
-
+  - [Lab2 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Report) 
   - [Lab Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Lab-Report-Template)
 
 # 📅 Meeting Notes
