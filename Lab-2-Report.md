@@ -1,7 +1,8 @@
 # Lab 2 report
 
 ## Ali Gökçek
-
+- Update user requirements, detect which standards are already covered. [#365](https://github.com/bounswe/bounswe2025group6/issues/365)
+- Create lab2 report [#368](https://github.com/bounswe/bounswe2025group6/issues/368)
 
 ## Özgür Savaşcıoğlu
 
