@@ -8,6 +8,9 @@
 
 
 ## Ahmet Selçuk Ersoy
+- Created non functional requirements draft page [#370](https://github.com/bounswe/bounswe2025group6/issues/370)
+- Added Non Functional Requirements - Section 2.6 Interoperability for transitioning to CMPE451  [#367](https://github.com/bounswe/bounswe2025group6/issues/367)
+- Discussed what requirements should add update or delete
 
 
 ## Celil Özkan
