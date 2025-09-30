@@ -11,7 +11,8 @@
 - Discussed which requirements should be added, updated, or deleted based on CMPE451 W3C standards and ethical design enhancements
 
 ## Özgür Savaşcıoğlu
-
+- Update user requirements, determine the new requirement needs and reflect the necessary changes to the wiki. [#365](https://github.com/bounswe/bounswe2025group6/issues/365)
+- Create lab2 meeting notes [#371](https://github.com/bounswe/bounswe2025group6/issues/371)
 
 ## Ahmet Selçuk Ersoy
 - Created non functional requirements draft page [#370](https://github.com/bounswe/bounswe2025group6/issues/370)
