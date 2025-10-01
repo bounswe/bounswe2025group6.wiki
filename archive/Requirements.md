@@ -186,5 +186,13 @@
    - 2.2.5 The system shall securely remove all personal information from the platform’s database upon account deletion to ensure user privacy.  
    - 2.2.6 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process. 
 ### **2.3 Usability and Accessibility**  
-   - 2.3.1 There shall be a simple help section to assist users in navigating the platform.  
+   - 2.3.1 There shall be a simple help section to assist users in navigating the platform.
+
+### **2.4 Accessibility**  
+### **2.5 Internationalization**
+   - 2.5.1 The system shall support Unicode (UTF-8) encoding for all text content.
+   - 2.5.2 The system shall render both left-to-right (LTR) and right-to-left (RTL) text without layout corruption or visual artifacts.
+   - 2.5.3 The system shall conform to BCP 47 language tag standards for all language identifiers.
+   - 2.5.4 The system shall format all date, time, number, and currency displays according to ISO 8601, ISO 4217, and CLDR (Common Locale Data Repository) standards.
+   - 2.5.5 The system shall maintain text readability and UI element positioning when switching between different writing systems (Latin, Arabic, Cyrillic, etc.).
 
