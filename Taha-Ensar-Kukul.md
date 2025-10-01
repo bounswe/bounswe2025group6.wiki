@@ -8,7 +8,6 @@ Hi, my name is Taha Ensar Kukul. I'm a 4th-year computer engineering student at 
 ## 💻 Skills
 * Data Structures and Algorithms
 * Speaking English, Turkish, and Arabic
-* 
 
 ## Experiences
 * React
