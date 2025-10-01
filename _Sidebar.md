@@ -27,6 +27,7 @@
 
 # 📅 Meeting Notes
   - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
+  - [Lab 2 Meeting Notes (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)
 
 # 📋 Lab Agendas
   - [Lab 2 Agenda (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Agenda)
