@@ -30,7 +30,9 @@ We are a passionate and diverse group of individuals with unique skills and back
 - [Cem Sarpkaya](https://github.com/bounswe/bounswe2025group6/wiki/Cem-Sarpkaya)
 - [Muhammed Ekinci](https://github.com/bounswe/bounswe2025group6/wiki/Muhammed-Ekinci)  
 - [Özgür Savaşçıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/Özgür-Savaşçıoğlu)  
-- [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)  
+- [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
+- [Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/wiki/Taha-Ensar-Kukul)
+- [Talha Özdoğan](https://github.com/bounswe/bounswe2025group6/wiki/Talha-%C3%96zdo%C4%9Fan-(Backend))
 
 >  🌊 **"Individually, we are one drop. Together, we are an ocean."** 🌊  
 > _— Ryunosuke Satoro_
@@ -42,34 +44,23 @@ We are a passionate and diverse group of individuals with unique skills and back
 Below are links to important resources to keep everyone informed and aligned:
 
 - **Meeting Notes**: A collection of all our team meeting notes, where we discuss progress, challenges, and upcoming tasks:
-  - [Meeting Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-1)
-  - [Meeting Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-2)
-  - [Meeting Notes 3](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-3)
-  - [Meeting Notes 4](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-4)
-  - [Meeting Notes 5](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-5)
-  - [Meeting Notes 6](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-6)
-  - [Meeting Notes 7](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-7)
-  - **Backend Subgroup Meeting Notes**:
-    - [Backend Meeting Notes 1 (22.04.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1)
-- **Lecture Notes**: Materials and notes from the lectures relevant to our project:
-  - [Lecture Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-1)
-  - [Lecture Notes 2](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-2)
-  - [Lecture Notes 3](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-3)
-  - [Lecture Notes 4](https://github.com/bounswe/bounswe2025group6/wiki/Lecture-Notes-4)
-- [Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Team-Best-Practices) - Team best practices.
-- [Git Guide & Best Practices](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide) - A structured guide covering essential Git commands, workflows, and branching strategies.
-- [MySQL Usage Guide](https://github.com/bounswe/bounswe2025group6/wiki/MySQL-Usage-Guide)
-- [Resources](https://github.com/bounswe/bounswe2025group6/wiki/%F0%9F%93%81-Resources) - Resources we used during development processes.
+  - [Meeting Notes 1](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-01.10.2025)
+
+- **Lab Meeting Notes**: Materials and notes from the labs:
+  - [Lab 1 Meeting Notes](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
+  - [Lab 2 Meeting Notes](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)
+
+- **Lab Reports**: Reports from the labs:
+  - [Lab 1 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Report)
+  - [Lab 2 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Report)
 
 ---
 
-## 📅 Important Dates
+## 📅 Milestone Schedule
 
-Stay up-to-date with key milestones and deadlines for our project:
-
-- **Project Kick-off:** 12 Feb 2025
-- **First Milestone Review:** *04.05.2025* **(https://github.com/bounswe/bounswe2025group6/milestone/1)**
-- **Second (Main) Milestone Deadline:** *15.05.2025* **https://github.com/bounswe/bounswe2025group6/milestone/2**
+- **Initial Milestone:** 21 October 2025
+- **MVP Milestone:** 25 November 2025
+- **Final Milestone:** 16 December 2025
 
 ---
 
@@ -77,10 +68,9 @@ Stay up-to-date with key milestones and deadlines for our project:
 
 | Platform  | Purpose(s) | Time | Participants |
 |-----------|-----------|------|-------------|
-| **Face to face**  | (PS hour) | Wednesday 15:00 - 16:00 | Team members |
-| **Face to face**  | (Lecture hour) | Thursday 13:00 - 15:00 | Team members |
-| **Teams Meeting**  | Weekly meeting | Monday 21:00 - 22:00 | Team members |
-| **Teams Meeting**  | Weekly 2nd meeting | Thursday 22:00 - 23:00 | Team members |
+| **Face to face**  | Lecture hour | Tuesday 13:00 - 14:00 | Team members |
+| **Face to face**  | Lab hours | Tuesday 15:00 - 17:00 | Team members |
+| **Teams Meeting**  | Weekly meeting | Thursday 22:30 - 23:30 | Team members |
 | **Whatsapp**  | Casual communication platform | Anytime needed | Team members |
 | **GitHub**  | Organizing project development | Anytime needed | Team members |
 
