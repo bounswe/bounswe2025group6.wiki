@@ -196,3 +196,9 @@
    - 2.5.4 The system shall format all date, time, number, and currency displays according to ISO 8601, ISO 4217, and CLDR (Common Locale Data Repository) standards.
    - 2.5.5 The system shall maintain text readability and UI element positioning when switching between different writing systems (Latin, Arabic, Cyrillic, etc.).
 
+
+## **2.6 Interoperability**
+- 2.6.1 The system shall conform to Activity Streams 2.0 specification for representing user activities.
+- 2.6.2 The system shall conform to RESTful API design principles using standard HTTP methods and status codes.
+- 2.6.3 All data exports shall use standardized formats (JSON, JSON-LD, CSV) conforming to relevant specifications.
+- 2.6.4 The system shall use standard media types (MIME types) for all content negotiation.
