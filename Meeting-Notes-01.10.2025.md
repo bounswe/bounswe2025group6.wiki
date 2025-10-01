@@ -1,7 +1,11 @@
 # Meeting X 01.10.2025
+
 Date: 01.10.2025
+
 Location: Google Meets
+
 Note taker: Ahmet Selçuk Ersoy 
+
 Participants:
 - [x] Celil
 - [x] Özgür
