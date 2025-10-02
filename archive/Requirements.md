@@ -199,7 +199,13 @@
 - 2.3.1 The system shall be usable by individuals with varying levels of technical expertise, from novice to advanced users.  
 - 2.3.2 The system shall provide feedback to user actions within 1 second.  
 
-### **2.4 Accessibility**  
+## **2.4 Accessibility**
+- 2.4.1 The system shall conform to Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards.
+- 2.4.2 The system shall maintain a minimum color contrast ratio of 4.5:1 for normal text and 3:1 for large text.
+- 2.4.3 The system shall support text scaling up to 200% without loss of content or functionality.
+- 2.4.4 The system shall be fully operable through keyboard interface without requiring specific timings for individual keystrokes.
+- 2.4.5 The system shall be compatible with major assistive technologies including screen readers (JAWS, NVDA, VoiceOver).
+
 ### **2.5 Internationalization**
    - 2.5.1 The system shall support Unicode (UTF-8) encoding for all text content.
    - 2.5.2 The system shall render both left-to-right (LTR) and right-to-left (RTL) text without layout corruption or visual artifacts.
