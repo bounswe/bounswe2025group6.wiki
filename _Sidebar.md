@@ -11,6 +11,9 @@
   - [Seyit Mustafa Demir (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
   - [Talha Özdoğan (Mobile)](https://github.com/bounswe/bounswe2025group6/wiki/Talha-%C3%96zdo%C4%9Fan-(Backend))
 
+# 🚀 Project
+  - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
@@ -124,7 +127,6 @@
 
 # 🚀 Project
   - [Project Concept Design](https://github.com/bounswe/bounswe2025group6/wiki/Project-Concept-Design-(Draft))
-  - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
   - [Elicitation Q&A](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers)
   - [Backend Endpoints (DRAFT)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Endpoints-(Draft))
