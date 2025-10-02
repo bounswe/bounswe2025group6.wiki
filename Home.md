@@ -32,7 +32,7 @@ We are a passionate and diverse group of individuals with unique skills and back
 - [Özgür Savaşçıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/Özgür-Savaşçıoğlu)  
 - [Seyit Mustafa Demir](https://github.com/bounswe/bounswe2025group6/wiki/Seyit-Mustafa-Demir)
 - [Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/wiki/Taha-Ensar-Kukul)
-- [Talha Özdoğan](https://github.com/bounswe/bounswe2025group6/wiki/Talha-%C3%96zdo%C4%9Fan-(Backend))
+- [Talha Özdoğan](https://github.com/bounswe/bounswe2025group6/wiki/Talha-%C3%96zdo%C4%9Fan)
 
 >  🌊 **"Individually, we are one drop. Together, we are an ocean."** 🌊  
 > _— Ryunosuke Satoro_
