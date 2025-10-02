@@ -174,19 +174,30 @@
 # **2. Non-Functional Requirements**  
 
 ### **2.1 Performance and Responsiveness**  
-   - 2.1.1 The main website page shall load within 5 seconds.  
-   - 2.1.2 The mobile app shall launch within 5 seconds.  
-   - 2.1.3 The system shall be able to serve up to 1000 concurrent users.  
+- 2.1.1 The main website page shall load within 5 seconds.  
+- 2.1.2 The mobile app shall launch within 5 seconds.  
+- 2.1.3 The system shall be able to serve up to 1000 concurrent users.  
+- 2.1.4 The system shall maintain responsive performance across different network conditions (3G, 4G, WiFi).  
+- 2.1.5 The system shall respond to user interactions within 1 second under normal load conditions.  
 
 ### **2.2 Security and Privacy**  
-   - 2.2.1 Passwords shall have a minimum length of 8 characters, include at least one uppercase letter, one lowercase letter, and one number. 
-   - 2.2.2 Passwords shall be stored securely using hashing.   
-   - 2.2.3 Access to user information should be able to be protected by a secure authentication method (e.g., multi-factor authentication).  
-   - 2.2.4 The system shall comply with applicable data protection regulations (e.g., GDPR, KVKK).  
-   - 2.2.5 The system shall securely remove all personal information from the platform’s database upon account deletion to ensure user privacy.  
-   - 2.2.6 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process. 
+- 2.2.1 Passwords shall have a minimum length of 8 characters, include at least one uppercase letter, one lowercase letter, and one number.   
+- 2.2.2 Access to user information should be able to be protected by a secure authentication method (e.g., multi-factor authentication).  
+- 2.2.3 The system shall comply with applicable data protection regulations (e.g., GDPR, KVKK).  
+- 2.2.4 The system shall securely remove all personal information from the platform’s database upon account deletion to ensure user privacy.  
+- 2.2.5 The system shall ensure that any shared content (such as recipes or meal plans) is deleted as part of the account deletion process.  
+- 2.2.6 The system shall encrypt sensitive data at rest using industry-standard encryption algorithms (SHA-256 or higher).  
+- 2.2.7 The system shall encrypt all sensitive data in transit using TLS(HTTPS) 1.3 or higher.  
+- 2.2.8 The system shall implement CSRF protection for all state-changing operations.  
+- 2.2.9 The system shall maintain audit logs with a minimum retention period of 1 year for compliance purposes.  
+- 2.2.10 The system shall implement session timeout after 30 minutes of inactivity.  
+- 2.2.11 The system shall anonymize or pseudonymize user data when used for analytics or reporting purposes.  
+- 2.2.12 API endpoints shall implement rate limiting (100 requests per hour per user) to prevent abuse.  
+- 2.2.13 Failed login attempts shall be limited to 5 attempts per 15 minutes with temporary account lockout.
+
 ### **2.3 Usability and Accessibility**  
-   - 2.3.1 There shall be a simple help section to assist users in navigating the platform.
+- 2.3.1 The system shall be usable by individuals with varying levels of technical expertise, from novice to advanced users.  
+- 2.3.2 The system shall provide feedback to user actions within 1 second.  
 
 ### **2.4 Accessibility**  
 ### **2.5 Internationalization**
