@@ -14,18 +14,26 @@
 - **1.2.1.10**: The system shall enable users to search and filter the local-food directory based on metadata like distance and hours, using accessible controls and diverse output formats.  
 
 ## 1.2.2 Nutrition Education
-- **1.2.2.1**: The system shall provide a Q&A page for users to post nutrition questions, with accessible forms and standard formats for sharing content across platforms.  
-- **1.2.2.2**: The system shall restrict Q&A responses to verified dietitians, with answers highlighted accessibly and verification criteria clearly documented.  
-- **1.2.2.3**: The system shall allow verified dietitians to rate recipes based on nutrition, using accessible controls and fair, auditable ratings.  
-- **1.2.2.4**: The system shall provide nutrition tips based on user allergies, in accessible and local formats, inclusive of diverse dietary needs.  
+- **1.2.2.1**: The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition, using accessible forms that support screen readers and keyboard navigation.  
+- **1.2.2.2**: The system shall restrict responses to user questions on the Q&A page to verified dietitians only, with their answers highlighted or prioritized, and shall clearly indicate verification status in an accessible format.  
+- **1.2.2.3**: The system shall allow verified dietitians to rate recipes based on nutrition values, using fair and transparent rating criteria.  
+- **1.2.2.4**: The system shall allow registered users to access nutrition tips based on their food allergies, presented in accessible and multilingual formats.  
+- **1.2.2.5**: The system shall store and present nutrition-related content in compliance with WCAG 2.1 AA standards, including text alternatives for non-text content, sufficient contrast, and scalable text.  
+- **1.2.2.6**: The system shall support internationalization (i18n) by displaying nutrition tips and Q&A content in the user’s preferred language and locale-specific formats.  
+- **1.2.2.7**: The system shall provide transparent documentation of moderation rules for Q&A content to ensure fairness and non-discrimination.  
 
 ## 1.2.3 Community Recipe Sharing
-- **1.2.3.1**: The system shall provide step-by-step meal preparation guides for each recipe, with clear, accessible formatting and multilingual support.  
-- **1.2.3.2**: The system shall display cost breakdowns per serving for each recipe, in local currency and accessible tables.  
-- **1.2.3.3**: The system shall display ingredient lists with quantities, allergen information and market-specific prices, in accessible and local formats with clear allergen warnings.  
-- **1.2.3.4**: The system shall provide a ranking system for users to comment and rate recipes on taste and difficulty, with accessible forms, standard sharing formats, and moderation for harmful content.  
-- **1.2.3.5**: The system shall display recipe media correctly, using standard formats and adapting to user devices.  
-- **1.2.3.6**: The system shall include alternative text for media and a placeholder thumbnail if media fails to load, ensuring accessibility.  
+- **1.2.3.1**: The system shall provide step-by-step guides for meal preparation for each recipe, formatted for accessibility and multilingual support.  
+- **1.2.3.2**: The system shall display detailed cost breakdowns per serving for each recipe, using the user’s local currency and accessible tables.  
+- **1.2.3.3**: The system shall display detailed ingredient lists for each recipe, including quantities, allergen information, and market-specific prices, with accessible allergen warnings.  
+- **1.2.3.4**: The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty, with accessible input forms and moderation for harmful or exclusionary content.  
+- **1.2.3.5**: The system shall ensure that media are correctly displayed with recipe details, using broadly supported formats.  
+- **1.2.3.6**: The system shall ensure that images and videos are displayed at a high enough quality and within common aspect ratios to appear sharp, undistorted, and smoothly playable on modern devices.  
+- **1.2.3.7**: The system shall ensure that all media assets include descriptive alternative text for accessibility and that a visually appropriate placeholder thumbnail is displayed if a media asset fails to load.  
+- **1.2.3.8**: The system shall provide accessible options for recipe presentation, including text, visual, and audio formats, to support diverse user needs.  
+- **1.2.3.9**: The system shall support activity feeds (based on Activity Streams 2.0) to represent recipe-sharing activities (e.g., uploads, ratings, comments) in a standardized and interoperable format.  
+- **1.2.3.10**: The system shall highlight positive contributions (e.g., recipe quality, constructive comments) through acknowledgments such as badges or reactions, while ensuring moderation against harmful content.  
+- **1.2.3.11**: The system shall provide transparent community guidelines and fair moderation processes to handle harmful behavior such as harassment, spam, or exclusionary practices.  
 
 ## 1.2.4 Meal Planning
 - **1.2.4.1**: The system shall display random recipes fitting the user’s budget for breakfast, lunch, and dinner, in accessible and local formats.  
