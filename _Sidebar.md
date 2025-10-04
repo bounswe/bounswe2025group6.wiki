@@ -41,7 +41,6 @@
 
 </details>
 
-
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
 # 👥 Lab Reports
@@ -53,17 +52,14 @@
   - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
   - [Lab 2 Meeting Notes (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)
 
-# 📋 Lab Agendas
-  - [Lab 2 Agenda (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Agenda)
-
 # 📅 Meeting Notes
   - [Meeting Notes 1 (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-01.10.2025)
 
   - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
 
+# 📂 Backend Subgroup Meeting Notes
+  - [Backend Meeting 1 (04.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1-(451))
   
-# 📋 Weekly Meeting Agendas
-  - [Week 2 Meeting Agenda (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Week-2-%E2%80%90-451)
 
 <details>
   <summary><h2>📚 Archives</h2></summary
