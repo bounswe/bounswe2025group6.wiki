@@ -38,6 +38,7 @@
 - [09-29-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90Bahad%C4%B1rDemirel)
 - [09-29-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90CelilOzkan)
 - [09‐29‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90OzgurSavascioglu)
+- [09-29-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90AhmetSelcukErsoy)
 
 </details>
 
