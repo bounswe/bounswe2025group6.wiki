@@ -12,6 +12,5 @@
 - Attended weekly meeting on 01.10.2025
 - Reviewed Özgür's weekly contribution issue [#388](https://github.com/bounswe/bounswe2025group6/issues/388)
 - Reviewed Celil's personal wiki page issue [#384](https://github.com/bounswe/bounswe2025group6/issues/384)
-- Reviewed the upadate of the personal wikis issue [#377](https://github.com/bounswe/bounswe2025group6/issues/377)
 
 ---
