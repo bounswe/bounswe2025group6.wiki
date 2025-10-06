@@ -31,6 +31,7 @@
 - [09-22-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/09-22-SeyitMustafaDemir)
 - [09-22-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90TahaEnsarKukul)
 
+
 </details>
 <details>
 <summary><strong>09-29 Week 2</strong></summary>
@@ -42,6 +43,7 @@
 - [09‐29‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/09‐29‐AliGokcek)
 - [09‐29‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90TalhaOzdogan)
 - [09-29-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90MuhammedEkinci)
+- [09-29-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/09-22-SeyitMustafaDemir)
 
 </details>
 
