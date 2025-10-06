@@ -41,6 +41,7 @@
 - [09-29-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90AhmetSelcukErsoy)
 - [09‐29‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/09‐29‐AliGokcek)
 - [09‐29‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90TalhaOzdogan)
+- [09-29-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90MuhammedEkinci)
 
 </details>
 
