@@ -18,9 +18,6 @@
 - Briefly planned what will be done and some action items for backend group in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Talha Özdoğan
-- Wrote the lab report for week 3 and put into lab reports file. [#406](https://github.com/bounswe/bounswe2025group6/issues/406)
-- Attended to the discussion on what will be done in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
-- Discussed how the new requirements can be implemented in the mobile team side. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 
 ## Muhammed Ekinci
@@ -35,6 +32,8 @@
 ## Taha Ensar Kukul
 
 ## Bahadir Demirel
+- Discussed milestones deliverables with teammates. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Discussed milestone items with frontend team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ### Participants: 
 - Celil Özkan 
