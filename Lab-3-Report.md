@@ -7,7 +7,10 @@
 ## Ahmet Ertuğrul Hacıoğlu
 - Participated in team discussions to outline milestone strategies and deliverables. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 - Collaborated on defining frontend team objectives and tasks for each milestone phase. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+
 ## Özgür Savaşcıoğlu
+- Contributed to the discussion of the plan for each milestones with the team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Contributed to the for backend group project plan for each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Ahmet Selçuk Ersoy
 
