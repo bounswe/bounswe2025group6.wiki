@@ -58,6 +58,8 @@
 
 # 📋 Lab Agendas
   - [Lab 2 Agenda (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Agenda)
+  - [Lab 3 Agenda (07.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Agenda)
+
 
 # 📋 Weekly Meeting Agendas
   - [Week 2 Meeting Agenda (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Week-2-%E2%80%90-451)
