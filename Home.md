@@ -11,7 +11,6 @@ Welcome to the home of our project wiki! This page serves as a central hub where
 ## 📚 Table of Contents
 - [Meet the Team](#-meet-the-team)
 - [Key Resources](#-key-resources)
-- [Important Dates](#-important-dates)
 - [Communication Plan](#-communication-plan)
 - [Get Involved!](#-get-involved)
 - [Thank You!](#-thank-you)
