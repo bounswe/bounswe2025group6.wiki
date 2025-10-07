@@ -72,7 +72,7 @@
 # 📂 Backend Subgroup Meeting Notes
   - [Backend Meeting 1 (04.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1-(451))
 # 📂 Frontend Subgroup Meeting Notes
-  - [Frontend Meeting 1 (04.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-1-(451))
+  - [Frontend Meeting 1 (05.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-1-(451))
  
 <details>
   <summary><h2>📚 Archives</h2></summary
