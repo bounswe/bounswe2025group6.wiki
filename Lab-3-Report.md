@@ -5,7 +5,8 @@
 - Briefly planned what will be done and some action items for the mobile group in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Ahmet Ertuğrul Hacıoğlu
-
+- Participated in team discussions to outline milestone strategies and deliverables. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Collaborated on defining frontend team objectives and tasks for each milestone phase. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 ## Özgür Savaşcıoğlu
 
 ## Ahmet Selçuk Ersoy
