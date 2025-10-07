@@ -45,6 +45,7 @@
 - [09-29-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90MuhammedEkinci)
 - [09-29-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/09-22-SeyitMustafaDemir)
 - [09-29-AhmetErtuğrulHacıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90AhmetErtuğrulHacıoğlu)
+- [09-29-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90TahaEnsarKukul)
 
 </details>
 
