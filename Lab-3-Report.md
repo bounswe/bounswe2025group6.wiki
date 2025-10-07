@@ -13,7 +13,9 @@
 - Contributed to the for backend group project plan for each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Ahmet Selçuk Ersoy
-
+- Contributed to the discussion of the plan for each milestones with the team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Contributed to the for frontend group project plan for each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Discussed and aligned frontend-backend integration requirements, including necessary endpoints and response formats. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Celil Özkan
 - Written lab report for week 3 and added into lab reports file. [#406](https://github.com/bounswe/bounswe2025group6/issues/406)
