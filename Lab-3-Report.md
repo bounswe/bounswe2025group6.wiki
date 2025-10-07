@@ -36,6 +36,10 @@
 - Briefly planned what will be done and some action items for the mobile group in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Taha Ensar Kukul
+- Written lab report for week 3 and added into lab reports file. [#406](https://github.com/bounswe/bounswe2025group6/issues/406)
+- Discussed milestones deliverables with teammates. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Discussed milestone items with frontend team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Took the Lab 3 meeting notes. [#409](https://github.com/bounswe/bounswe2025group6/issues/409)
 
 ## Bahadir Demirel
 - Discussed milestones deliverables with teammates. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
