@@ -30,6 +30,8 @@
  - Briefly planned what will be done and some action items for the mobile group in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 ## Cem Sarpkaya
 
+- Contributed to the discussion on milestone planning. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+
 ## Seyit Mustafa Demir
 - Written lab report for week 3 and added into lab reports file. [#406](https://github.com/bounswe/bounswe2025group6/issues/406)
 - Created Milestone Roadmap issue [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
