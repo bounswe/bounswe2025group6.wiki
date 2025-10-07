@@ -11,6 +11,9 @@
 
 
 ## Celil Özkan
+- Written lab report for week 3 and added into lab reports file. [#406](https://github.com/bounswe/bounswe2025group6/issues/406)
+- Discussed plan for each milestones with the team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Briefly planned what will be done and some action items for backend group in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 
 ## Talha Özdoğan
 
