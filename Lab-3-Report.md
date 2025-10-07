@@ -20,7 +20,10 @@
 
 
 ## Muhammed Ekinci
-
+ - Created [Lab 3 agenda](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Agenda) in [issue #404](https://github.com/bounswe/bounswe2025group6/issues/404)
+ - Created [Lab 3 report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Report) in [issue #406](https://github.com/bounswe/bounswe2025group6/issues/406)
+ - Discussed plan for each milestones with the team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+ - Briefly planned what will be done and some action items for the mobile group in each milestone. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
 ## Cem Sarpkaya
 
 ## Seyit Mustafa Demir
