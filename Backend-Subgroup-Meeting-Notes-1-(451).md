@@ -16,11 +16,8 @@
 ### 2.2.13
 - Failed login attempts shall be limited to **5 attempts within 15 minutes**, after which the account will be temporarily locked.
 
-### Other Requirements
-- Only dietitians can update the **health rate**.
-- Dietitians can approve recipes.
-  - If a user has ≥ **5 approved recipes** → status changes to **Home Cook**.
-  - If a user has ≥ **10 approved recipes** → status changes to **Experienced Cook**.
+### 2.2.2
+- Access to user information should be able to be protected by a secure authentication method (e.g., multi-factor authentication). 
 
 ---
 
@@ -29,19 +26,18 @@
 ### 1.1.2.22
 - Registered users shall be able to upload images for their recipes.
 
+### 2.2.11 
+- The system shall anonymize or pseudonymize user data when used for analytics or reporting purposes. Backend will provide only one get endpoint (number of users, recipes, ingredients, posts, comments)
+
 ### 2.2.12
 - API endpoints shall implement **rate limiting** (100 requests per hour per user) to prevent abuse.
-
-### Q/A Page Endpoints
-- A forum like page.
-- Users can ask questions.
-- Only dietitians can provide answers.
 
 ---
 
 ## CEM
 
 - All traffic shall be redirected from **HTTP → HTTPS**.
+- Fix pagination logic. Currently filters works only for current page.
 
 ---
 
@@ -53,6 +49,18 @@
 
 ## Other Milestones
 
+### First Milestone 
+
+#### Admin & Reporting
+- Posts and comments will have a **Report** button.
+- When reported:
+  - Create a model of reported item (item id, reported item id, reported item type (post, comment, recipe), reason (multichoice harrasment, nudity, other), status (waiting, resolved)
+  - Admin will have a dedicated page to view **only reported posts/comments/recipes**.
+  - Admin must review and take action:
+    - If problematic → mark as deleted (soft delete) and status resolved.
+    - If not problematic → status resolved, no action.
+- Admin can **create accounts** and **log in**.
+
 ### Second Milestone
 
 #### Ingredient Prices
@@ -63,35 +71,15 @@
 #### Meal Planner
 - A meal planning feature will be implemented.
 
-
 ### Third Milestone
 
-#### Admin & Reporting
-- Posts and comments will have a **Report** button.
-- When reported:
-  - `isReported = true`
-  - Admin will have a dedicated page to view **only reported posts/comments**.
-  - Admin must review and take action:
-    - If problematic → mark as deleted (soft delete).
-    - If not problematic → reset `isReported = false`.
-- Admin must **write a comment** for each decision, which will also be sent via **email**.
-- Admin can **create accounts** and **log in**.
+### Other Requirements
+- Only dietitians can update the **health rate**.
+- Dietitians can approve recipes.
+  - If a user has ≥ **5 approved recipes** → status changes to **Home Cook**.
+  - If a user has ≥ **10 approved recipes** → status changes to **Experienced Cook**.
 
----
-
-## Other topics
-
-#### Account Deletion (Need to discuss)
-- What happens when an account is deleted?
-  - Posts
-  - Comments
-  - Upvotes
-  - Liked recipes
-  - Bookmarked recipes
-
-#### Analytics Page (Extra, if time permits)
-- Metrics to display:
-  - Number of users
-  - Total likes
-  - Total recipes
-  - Total ingredients
+#### Q/A Page Endpoints
+- A forum like page.
+- Users can ask questions.
+- Only dietitians can provide answers.
