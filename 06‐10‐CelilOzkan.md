@@ -13,3 +13,4 @@
 
 ### Other Contributions
 - Reviewed all uncompleted issues (5-6 in total) and added comments where necessary.
+- Reviewed backend milestone plan [Backend Plan](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1-(451))
