@@ -51,9 +51,9 @@
 </details>
 
 <details>
-<summary><strong>11-13 Week 3</strong></summary>
+<summary><strong>10-13 Week 3</strong></summary>
 
-- [11-13-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/13%E2%80%9011%E2%80%90Bahad%C4%B1rDemirel)
+- [10-13-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/13%E2%80%9011%E2%80%90Bahad%C4%B1rDemirel)
 
 </details>
 
