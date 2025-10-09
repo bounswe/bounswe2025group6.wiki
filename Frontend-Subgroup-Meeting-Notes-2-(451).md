@@ -53,7 +53,6 @@
   - Report options/categories
 
 ### BAHADIR
-- Home Cook, Experienced Cook, and Dietitian role implementation with badges
 - Recipe image upload feature
   - **Note:** Storage solution to be discussed with backend
 - Alt text for all media
