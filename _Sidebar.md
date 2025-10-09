@@ -50,6 +50,13 @@
 
 </details>
 
+<details>
+<summary><strong>11-13 Week 3</strong></summary>
+
+- [11-13-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/13%E2%80%9011%E2%80%90Bahad%C4%B1rDemirel)
+
+</details>
+
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
 # 👥 Lab Reports
