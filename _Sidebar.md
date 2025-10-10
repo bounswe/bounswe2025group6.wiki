@@ -54,6 +54,7 @@
 <summary><strong>10-06 Week 3</strong></summary>
 
 - [10-06-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90Bahad%C4%B1rDemirel)
+- [10-06-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90CelilOzkan)
 
 </details>
 
