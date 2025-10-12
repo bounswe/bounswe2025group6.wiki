@@ -87,6 +87,7 @@
 
 # 📅 Meeting Notes
   - [Meeting Notes 1 (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-01.10.2025)
+  - [Meeting Notes 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-09.10.2025)
 
   - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-notes-template)
 
