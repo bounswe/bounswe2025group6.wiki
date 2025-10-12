@@ -57,6 +57,7 @@
 - [10-06-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90CelilOzkan)
 - [10-06-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90SeyitMustafaDemir)
 - [10-06-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90OzgurSavascioglu)
+- [10-06-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90MuhammedEkinci)
 
 
 </details>
