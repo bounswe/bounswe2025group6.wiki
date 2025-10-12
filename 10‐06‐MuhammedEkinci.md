@@ -10,12 +10,12 @@
 ### Pull Requests
 - PR [#424](https://github.com/bounswe/bounswe2025group6/pull/424): [Mobile] Implement WCAG 2.1 Level AA Color Contrast Standards — Adjusted UI elements to ensure minimum contrast ratio of 4.5:1 for normal text and 3:1 for large text.
 
-### Code Reviews
-- None
+
 
 ### Other Contributions
+- Issue [#426](https://github.com/bounswe/bounswe2025group6/issues/426): Attended to [group meeting](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-09.10.2025)
 - Issue [#407](https://github.com/bounswe/bounswe2025group6/issues/407): Contributed to the Milestone Roadmap during lab hours, helping determine the overall project plan: [Project Plan/ Roadmap](https://github.com/bounswe/bounswe2025group6/wiki/Milestones-Roadmap).  
-- Participated in the customer meeting for elicitation questions and roadmap review.  
+- Issue [#396](https://github.com/bounswe/bounswe2025group6/issues/396): Participated in the [customer meeting](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-1) for elicitation questions and roadmap review.  
 
 ### Blocks / Challenges
 - Transitioned from frontend to mobile team due to necessity.  
