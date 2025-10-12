@@ -81,6 +81,9 @@
 # 📋 Weekly Meeting Agendas
   - [Week 2 Meeting Agenda (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Agenda-Week-2-%E2%80%90-451)
 
+# 👨‍🏫 Customer Meeting Notes
+  - [Customer Meeting Notes 1 (10.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-1)
+
 # 🧪 Lab Meeting Notes
   - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
   - [Lab 2 Meeting Notes (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)  
