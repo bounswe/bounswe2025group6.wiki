@@ -60,6 +60,7 @@
 - [10-06-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90MuhammedEkinci)
 - [10-06-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐06‐AliGokcek)
 - [10-06-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90TalhaOzdogan)
+- [10-06-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90AhmetSelcukErsoy)
 
 
 </details>
