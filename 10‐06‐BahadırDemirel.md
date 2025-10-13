@@ -1,6 +1,7 @@
 ## 📝 Work Completed This Week
 
 ### Issues Created
+- Issue [#407](https://github.com/bounswe/bounswe2025group6/issues/407): [Discussed the plan for each milestone with the team]
 - Issue [#410](https://github.com/bounswe/bounswe2025group6/issues/410): [Reviewed weekly efforts of team members]
 - Issue [#411](https://github.com/bounswe/bounswe2025group6/issues/411): [Reviewed frontend sub group meeting notes 2]
 
