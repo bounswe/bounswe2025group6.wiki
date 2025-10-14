@@ -14,7 +14,8 @@
 # 🚀 Project
   - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
   - [Milestones Roadmap](https://github.com/bounswe/bounswe2025group6/wiki/Milestones-Roadmap)
-
+# Milestone 1 Demo Plan
+  - [Milestone 1 Demo Plan](https://github.com/bounswe/bounswe2025group6/wiki/Milestone-1-Demo-Plan)
 # 💬 Communication Plan
   - [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan)
 
