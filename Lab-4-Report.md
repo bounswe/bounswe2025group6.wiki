@@ -1,6 +1,10 @@
 # Lab 4 report
 
 ## Ali Gökçek
+- Created issue for milestone demo planning and execution. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Documented lab 1 demo scenarios and [Milestone 1 Demo Plan](https://github.com/bounswe/bounswe2025group6/wiki/Milestone-1-Demo-Plan)
+- Wrote lab 4 report. [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
+- Discussed with mobile team for implementations according to Milestone 1 Demo
 
 ## Ahmet Ertuğrul Hacıoğlu
 
