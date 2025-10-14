@@ -52,6 +52,9 @@
 
 ## Taha Ensar Kukul
 
+- Contributed to the discussion of the plan for milestone 1 with the team. [#433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Discussed Milestone 1 Presentation (user scenario, presenters selection, general plan etc.)
+- Discussed with frontend team for implementations according to Milestone 1 Demo
 
 ## Bahadir Demirel
 - Contributed to the discussion of the plan for milestone 1 with the team. [#433](https://github.com/bounswe/bounswe2025group6/issues/433)
