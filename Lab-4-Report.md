@@ -17,7 +17,9 @@
 - Discussed newly implemented backend enpoints and checked the status of frontend and mobile teams related to these endpoints.
 
 ## Talha Özdoğan
-
+- Contributed to demo planning for the first milestone [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Wrote lab 4 report [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
+- Discussed thing to implement to Milestone 1 Demo with the mobile team
 
 ## Muhammed Ekinci
 
