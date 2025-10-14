@@ -29,6 +29,9 @@
 
 
 ## Bahadir Demirel
+- Contributed to the discussion of the plan for milestone 1 with the team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Documented Lab 4 Meeting Notes[#431](https://github.com/bounswe/bounswe2025group6/issues/431)
+
 
 ### Participants: 
 - Celil Özkan 
