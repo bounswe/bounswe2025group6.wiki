@@ -1,4 +1,4 @@
-#  Milestone Scenario Document
+#  Milestone Demo Structure 
 
 ---
 
@@ -14,6 +14,7 @@
 6. While scrolling through the community posts, they encounter a message that seems inappropriate.  
    → The user reports that community message as well.  
 
+**Presenter**: Muhammed Ekinci
 
 ---
 
@@ -27,6 +28,8 @@
 5. He then reports another community comment saying:  
    “Menemen should always have onions.”  
 
+**Presenter**: Ahmet Selçuk Ersoy
+
 ---
 
 ##  Admin User Scenario
@@ -36,3 +39,5 @@
 3. The admin examines each reported item:  
    - For valid reports, they remove the inappropriate content (e.g., misleading recipes, offensive comments).  
    - For invalid or unreasonable reports, they reject them.  
+
+**Presenter**: Cem Sarpkaya
