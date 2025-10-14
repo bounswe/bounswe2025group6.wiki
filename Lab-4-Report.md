@@ -29,8 +29,9 @@
 
 
 ## Bahadir Demirel
-- Contributed to the discussion of the plan for milestone 1 with the team. [#407](https://github.com/bounswe/bounswe2025group6/issues/407)
+- Contributed to the discussion of the plan for milestone 1 with the team. [#433](https://github.com/bounswe/bounswe2025group6/issues/433)
 - Documented Lab 4 Meeting Notes[#431](https://github.com/bounswe/bounswe2025group6/issues/431)
+- Discussed Milestone 1 Presentation (user scenario, presenters selection, general plan etc.)
 
 
 ### Participants: 
