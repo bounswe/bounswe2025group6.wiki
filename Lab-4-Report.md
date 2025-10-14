@@ -26,7 +26,7 @@
 
 ## Celil Özkan
 - Contributed to milestone demo planning and execution. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
-- Write lab 4 report. [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
+- Contributed to lab 4 report. [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
 - Discussed newly implemented backend enpoints and checked the status of frontend and mobile teams related to these endpoints.
 
 ## Talha Özdoğan
