@@ -19,7 +19,10 @@
 - Discussed the implementation of newly added endpoints and checked the status and clarify the questions of frontend and mobile teams related to these endpoints.
 
 ## Ahmet Selçuk Ersoy
-
+- Contributed to milestone demo planning and execution. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Contributed to lab 4 report. [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
+- Discussed Milestone 1 Presentation (user scenario, presenters selection, general plan etc.)
+- Discussed with frontend team for implementations according to Milestone 1 Demo
 
 ## Celil Özkan
 - Contributed to milestone demo planning and execution. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
