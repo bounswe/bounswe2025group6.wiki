@@ -25,6 +25,7 @@ Participants:
 - Discussed user scenarios for milestone 1.
 - Key features are discussed and selected.
 - Discussed subgroups tasks for collaboration.
+- Presenters selected.
    
 ## Action Items   
 |   | Details | Assignee(s) | Reviewer(s) |                Due | Issue |
