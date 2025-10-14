@@ -88,7 +88,8 @@
   - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
   - [Lab 2 Meeting Notes (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)  
   - [Lab 3 Meeting Notes (07.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Meeting-Notes)
-
+  - [Lab 4 Meeting Notes (14.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Meeting-Notes)
+https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Meeting-Notes
 # 📅 Meeting Notes
   - [Meeting Notes 1 (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-01.10.2025)
   - [Meeting Notes 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-09.10.2025)
