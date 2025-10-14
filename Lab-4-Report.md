@@ -43,7 +43,7 @@
 
 ## Cem Sarpkaya
 
-Contributed to the discussion for the plan and scenarios for the presentation of the first milestone.  [#433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Contributed to the discussion for the plan and scenarios for the presentation of the first milestone.  [#433](https://github.com/bounswe/bounswe2025group6/issues/433)
 
 
 ## Seyit Mustafa Demir
