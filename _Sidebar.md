@@ -62,7 +62,7 @@
 - [10-06-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90TalhaOzdogan)
 - [10-06-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90AhmetSelcukErsoy)
 - [10-06-AhmetErtugrulHacioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90AhmetErtugrulHacioglu)
-
+- [10-06-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90TahaEnsarKukul)
 </details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
