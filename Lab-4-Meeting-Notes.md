@@ -29,6 +29,6 @@ Participants:
 ## Action Items   
 |   | Details | Assignee(s) | Reviewer(s) |                Due | Issue |
 |:--|:--------|:------------|:------------|:-------------------|:------|
-| 1 |       X |           X |        X, Y | dd.mm.yyyy @ hh.mm | #link |
+| 1 | Cfeate and document scenario for Milestone 1 | Muhammed Ekinci | Seyit Mustafa Demir | 14.10.2025 | [#433](https://github.com/bounswe/bounswe2025group6/issues/433) |
 
    
