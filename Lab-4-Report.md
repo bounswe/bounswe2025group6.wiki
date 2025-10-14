@@ -26,6 +26,12 @@
 
 ## Seyit Mustafa Demir
 
+- Contributed to milestone demo planning and execution. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Create lab 4 report issue [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
+- Discussed with mobile team for implementations according to Milestone 1 Demo
+
+
+
 
 ## Taha Ensar Kukul
 
