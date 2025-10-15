@@ -14,6 +14,8 @@
 
 ### Code Reviews
 - Review [#415](https://github.com/bounswe/bounswe2025group6/pull/415): Ozgur's user update and report endpoints.
+- Review [#436](https://github.com/bounswe/bounswe2025group6/pull/436): Comment reporting pr.
+- Review [#438](https://github.com/bounswe/bounswe2025group6/pull/438): Ozgur's update for session timeout
 
 ### Other Contributions
 - Reviewed all uncompleted issues (5-6 in total) and added comments where necessary.
