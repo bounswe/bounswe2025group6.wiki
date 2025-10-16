@@ -69,7 +69,7 @@
 <details>
 <summary><strong>10-13 Week 4</strong></summary>
 
-- [10-06-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐13‐AliGokcek
+- [10-13-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐13‐AliGokcek)
 
 </details>
 
