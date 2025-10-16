@@ -68,7 +68,9 @@
 
 <details>
 <summary><strong>10-13 Week 4</strong></summary>
-- [10-13-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐13‐AliGokcek)
+
+- [10-06-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐13‐AliGokcek
+
 </details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
