@@ -5,9 +5,10 @@
 - Issue [#446](https://github.com/bounswe/bounswe2025group6/issues/446): [Created an issue to track adding weekly efforts week 4 for each member]
 
 ### Pull Requests
-- PR [#457](https://github.com/bounswe/bounswe2025group6/pull/457): [Image upload task]
+
 
 ### Code Reviews
+- PR [#457](https://github.com/bounswe/bounswe2025group6/pull/457): [Image upload task]
 
 ### Other Contributions
 - Attended Lab 4 on 14.10.2025
