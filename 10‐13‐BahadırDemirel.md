@@ -6,7 +6,7 @@
 - Issue [#460](https://github.com/bounswe/bounswe2025group6/issues/460): [Edit json files for translating between TR and EN]
 
 ### Pull Requests
-
+- PR [#461](https://github.com/bounswe/bounswe2025group6/pull/461): [Tranlation between TR and EN]
 
 ### Code Reviews
 - PR [#457](https://github.com/bounswe/bounswe2025group6/pull/457): [Image upload task]
