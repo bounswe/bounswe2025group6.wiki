@@ -5,7 +5,7 @@
 - Issue [#413](https://github.com/bounswe/bounswe2025group6/issues/413): BACKEND: Refactor RegisteredUser Model.
 
 ### Pull Requests
-- PR [#415](https://github.com/bounswe/bounswe2025group6/pull/415): [Contributed to write weekly efforts](backend: Update RegisteredUser model and implement reporting functionality).
+- PR [#415](https://github.com/bounswe/bounswe2025group6/pull/415): (backend: Update RegisteredUser model and implement reporting functionality).
 
 ### Code Reviews
 - None
