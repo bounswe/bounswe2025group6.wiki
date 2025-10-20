@@ -75,6 +75,7 @@
 - [10-13-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90SeyitMustafaDemir)
 - [10-13-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90OzgurSavascioglu)
 - [10-13-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90MuhammedEkinci)
+- [10-13-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TalhaOzdogan)
 
 
 </details>
