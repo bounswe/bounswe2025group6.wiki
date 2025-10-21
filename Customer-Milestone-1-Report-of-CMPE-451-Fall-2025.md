@@ -1,7 +1,19 @@
 # Revised Software Requirements Specification (SRS)
 # Revised software design (UML diagrams)
+
 # Team development policies: communication plan, Git development policies (e.g., branching, committing)
+
+## Communication Plan
+| Platform  | Purpose(s) | Time | Participants |
+|-----------|-----------|------|-------------|
+| **Face to face**  | Lecture hour | Tuesday 13:00 - 14:00 | Team members |
+| **Face to face**  | Lab hours | Tuesday 15:00 - 17:00 | Team members |
+| **Teams Meeting**  | Weekly meeting | Thursday 22:30 - 23:30 | Team members |
+| **Whatsapp**  | Casual communication platform | Anytime needed | Team members |
+| **GitHub**  | Organizing project development | Anytime needed | Team members |
+
 # Project plan
+
 # Weekly Reports and Additional Meeting Notes
 ## Weekly Reports
 ### Week 1
