@@ -5,13 +5,13 @@
 ##  Mobile User Scenario
 
 1. The mobile user logs into the application.  
-2. After finishing a workout, they decide to check some meal options.  
-3. They browse two different recipes and then navigate to the Meal Planner page.  
+2. After finishing a workout, he decide to check some meal options.  
+3. He browse two different recipes   
 4. While viewing one recipe, they notice that its title does not match the content (e.g., an unrelated recipe).  
    → The user reports this recipe.  
 5. Then, they move to the Community section to ask a question:  
    “What should I eat after a workout?”  
-6. While scrolling through the community posts, they encounter a message that seems inappropriate.  
+6. While scrolling through the community posts, he encounter a message that seems inappropriate.  
    → The user reports that community message as well.  
 
 **Presenter**: Muhammed Ekinci
