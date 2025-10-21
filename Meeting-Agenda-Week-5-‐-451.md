@@ -21,7 +21,7 @@ From now on:
 - **Everything must be done at least 2 DAYS before each milestone.**  
 - Team leaders will be assigned and must ensure this rule is followed.
 - We need site to be up all the time with auto deploy when the main branch is updated. That way we will always be able to see what tasks are implemented and track bugs not the day before milestone, but always. @cem
-- Each week weekly efforts issue will be closed at **Sunday 20.00**(at the beginning of the next week). We will not wait for any team member who is not contributed with no exception.
+- Each week weekly efforts issue will be closed at **Monday 12.00**(at the beginning of the next week). We will not wait for any team member who is not contributed with no exception.
 
 ---
 
