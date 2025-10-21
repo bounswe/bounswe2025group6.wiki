@@ -1,7 +1,7 @@
 # 📋 Meeting Agenda - Week 5 (451)
 
 **Date & Time:**  
-21.10.2025 — 18:00–19:00  
+21.10.2025 — 22.30–00:00  
 
 **Location:**  
 Google Meet  
