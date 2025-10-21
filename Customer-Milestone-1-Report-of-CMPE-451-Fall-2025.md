@@ -49,6 +49,31 @@
 - [10-13-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetSelcukErsoy)
 - [10-13-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TahaEnsarKukul)
 
+## Additional Meeting Notes
+### Meeting Notes
+- [Meeting Notes 1 (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-01.10.2025)
+- [Meeting Notes 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-09.10.2025)
+- [Meeting Notes 3 (21.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-21.10.2025)
+
+### Backend Subgroup Meeting Notes
+- [Backend Meeting 1 (04.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1-(451))
+
+### Frontend Subgroup Meeting Notes
+- [Frontend Meeting 1 (05.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-1-(451))
+- [Frontend Meeting 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-2-(451))
+
+### Mobile Subgroup Meeting Notes
+- [Mobile Meeting 1 (08.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1-(451))
+
+### Customer Meeting Notes
+- [Customer Meeting Notes 1 (10.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-1)
+
+### Lab Meeting Notes
+- [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
+- [Lab 2 Meeting Notes (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)  
+- [Lab 3 Meeting Notes (07.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Meeting-Notes)
+- [Lab 4 Meeting Notes (14.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Meeting-Notes)
+
 # Milestone review
 # Individual contributions
 
