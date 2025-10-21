@@ -14,5 +14,5 @@
 - PR [#475](https://github.com/bounswe/bounswe2025group6/pull/475): A hotfix for steps field parsing in recipes page.
 
 ### Other Contributions
-- Reviewed all many uncompleted issues and reminded those tasks to assignees and reviewers.
+- Reviewed many uncompleted issues and reminded those tasks to assignees and reviewers.
 - Planned the second milestone roadmap and tasks to do. Discussed weak points at our first milestone demo. 
