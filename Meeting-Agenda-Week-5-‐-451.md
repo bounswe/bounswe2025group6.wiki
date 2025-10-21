@@ -71,7 +71,16 @@ From now on:
 
 ---
 
-### 🧾 8. Milestone 1 Deliverables Review
+###  8. Unhandled Endpoints (Frontend/Mobile Teams)
+- Fix any 352 text, the site still says 352?
+- Analytics endpoint written but not implemented?
+- Recipe rating is implemented in the backend but not in frontend or mobile.
+- **Responsible:** Front and mobile team most distribute the tasks.
+- **Deadline:** 16.11.2025  
+
+---
+
+### 9. Milestone 1 Deliverables Review
 - Review all Milestone 1 deliverables and open subissues if needed.  
 - **Responsible:** @celil, @talha  
 - Volunteers are welcome, since nobody wanted @celil picked 2 person.
