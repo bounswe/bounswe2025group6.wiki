@@ -67,6 +67,7 @@ From now on:
 - Display them on both ingredients and recipe pages.  
 - This was requested by **Suzan Hoca in Milestone 1 demo**
 - **Responsible:** @celil or @özgür  
+- **Deadline:** 16.11.2025  
 
 ---
 
@@ -74,7 +75,7 @@ From now on:
 - Review all Milestone 1 deliverables and open subissues if needed.  
 - **Responsible:** @celil, @talha  
 - Volunteers are welcome, since nobody wanted @celil picked 2 person.
-- Everyone must submit their related efforts by **10:00 AM, 24.11.2025**.  
+- Everyone must submit their related efforts by **12:00 AM, 24.10.2025**.  
   After that, **it will be submitted regardless of missing contributions.**
 
 ---
