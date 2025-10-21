@@ -77,6 +77,12 @@
 - [10-13-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90MuhammedEkinci)
 - [10-13-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TalhaOzdogan)
 - [10-13-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetSelcukErsoy)
+</details>
+
+<details>
+<summary><strong>10-20 Week 5</strong></summary>
+
+- [10-20-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90CelilOzkan)
 
 
 </details>
