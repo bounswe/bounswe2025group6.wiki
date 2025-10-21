@@ -1,6 +1,7 @@
 ## 📝 Work Completed This Week
 
 ### Issues Created
+- Issue [#484](https://github.com/bounswe/bounswe2025group6/issues/484): [Reviewed Meeting Agenda Week 5]
 
 
 ### Pull Requests
