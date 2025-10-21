@@ -113,6 +113,15 @@ The following action items will be distributed among subgroups with a **November
 
 ---
 
-**Key Decisions:**
-1. PR freeze 1 week before milestone deadlines
-2. All action items must be completed by November 2
+## Deliverables Action Items
+
+### Milestone Report
+- [ ] **Everyone must contribute to the Milestone Report** for individual contributions
+- [ ] Milestone report draft - **@bahadır & @talha**
+
+### Documentation & Diagram Updates
+- [ ] Class diagram update - **@özgür & @muhammed**
+- [ ] Requirements update - **@özgür & @muhammed**
+- [ ] Use case diagram update - **@celil & @ahmet**
+- [ ] Sequence diagram update - **@selçuk & @ali**
+- [ ] Add updated diagrams to sidebar
