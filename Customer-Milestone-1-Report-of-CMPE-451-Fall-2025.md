@@ -88,7 +88,76 @@
 - [Lab 3 Meeting Notes (07.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Meeting-Notes)
 - [Lab 4 Meeting Notes (14.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Meeting-Notes)
 
-# Milestone review
+# Milestone Review
+
+## Summary of Project Status and Planned Changes
+Milestone 1 focused on delivering the core platform and moderation functionality as defined in our roadmap. The team implemented user management and authentication, reporting functionality for recipes, forum posts, and forum comments, moderation workflows, localization for language, currency, and date/month format, optional user nationality selection, and UI accessibility checks including color-blind support. The mobile and web applications are functional, and the admin panel allows moderators to review and resolve reports. While the pre-release demo demonstrated most of these features, additional components such as session timeout handling, failed login attempt tracking, and full report status tracking were implemented but not shown. Moving forward, the team plans to refine the user interface and implement the next roadmap features, including **Meal Planning functionality and the Q&A page**, ensuring consistent progress and earlier internal testing to avoid last-minute integration issues.
+
+Three user roles were demonstrated during the Milestone 1 demo:
+- **Mobile user**: Logged in, switched language to Turkish, browsed recipes, reported a mismatched recipe, and reported inappropriate community content.  
+- **Web user**: Logged in, searched for a recipe in the dicover recipes section, and reported another community comment.  
+- **Admin**: Logged in to review some of submitted reports, removed inappropriate content when valid, and rejected unreasonable reports.
+
+
+## Summary of Customer Feedback and Reflections
+During the demo and subsequent discussion with the customer (professor and TAs), the team actively requested feedback on the implementation. The customer suggested additional improvements: the system should display more **domain-specific information** for each recipe, such as carbohydrate, fat, protein and other nutritional details, since some users may want more information than the dietitian-provided health rating alone. They highlighted that dynamic ingredients stored in the backend are not yet translated, and suggested these should be translated in addition to the static content. The customer emphasized that users should consistently see all content in their **preferred language**, reinforcing the importance of accurate localization throughout the platform. Additionally, they noted that ingredient prices may vary across countries and suggested that the system should handle **multi-country price tracking** for recipe cost calculations.
+
+
+## List and Status of All Project Deliverables
+- [ ] **Revised SRS** – Updated software requirements specification incorporating initial feedback (addressed in this report)  
+- [ ] **Revised UML Design** – Updated system architecture and class diagrams (addressed in this report)  
+- [ ] **Team Development Policies** – Communication plan, Git branching, and commit policies (addressed in this report)  
+- [ ] **Project Plan** – Updated schedule, milestones, and tasks (addressed in this report)  
+- [x] **Weekly Reports & Meeting Notes** – Documentation of weekly progress and internal meetings (addressed in this report)  
+- [ ] **Pre-release Software (v0.x.0-beta)** – Containerized version of web and mobile apps deployed for demo (addressed in this report)  
+
+
+## Evaluation of the Status of Deliverables and Its Impact on the Project Plan (Reflection)
+All required deliverables for Milestone 1 were completed and submitted on time. The pre-release version demonstrates the core functionality for user management, reporting, moderation, localization, and accessibility, with additional features implemented but not demonstrated, such as session timeout handling and failed login attempt tracking. While these deliverables show strong technical progress, some issues during development, such as last-minute pull requests and incomplete automated deployment, highlighted the need for improved time management and continuous integration practices. Moving forward, the project plan will be adjusted to enforce **earlier completion of tasks**, ensure a **continuously deployed live environment**, and allocate time for **incremental internal testing**. Despite these areas for improvement, it is important to recognize that the team successfully implemented complex multi-platform functionality and maintained a containerized environment, providing a solid foundation for the next milestones, which focus on Meal Planning and the Q&A page as outlined in the roadmap.
+
+
+## Evaluation of Tools and Processes Used to Manage the Team Project
+For Milestone 1, the team relied on several tools and processes to coordinate work and track progress. **Google Meet** and **WhatsApp** were used for daily communication and quick problem-solving, and the team held **extra weekly group meetings** as well as **subgroup meetings when needed** to discuss specific tasks or resolve blockers. **Google Docs** and the **wiki** were used to share documentation, design artifacts, and weekly reports. GitHub and Docker were used as standard development tools to manage code contributions and containerized deployments.
+
+These communication and coordination practices generally supported collaboration and progress tracking, but some weaknesses were identified. For example, last-minute pull requests and incomplete automated deployment made it difficult to continuously validate changes before the milestone. Moving forward, the team plans to enforce earlier completion of tasks and maintain **consistent meetings and documentation** to improve visibility and coordination. Similar tools and processes will be used for future milestones to ensure continuity and effective team collaboration. Despite these challenges, the structured communication, regular meetings, and shared documentation helped the team stay organized, manage tasks effectively, and successfully deliver the Milestone 1 requirements.
+
+
+## The Requirements Addressed in This Milestone
+
+Milestone 1 focused on implementing core platform and moderation features, localization, accessibility, and basic user profile functionality. The following requirements were addressed:
+
+### User Profile & Preferences
+- Users can provide their **date of birth** (**1.1.2.17**).  
+- Users can provide **nationality** or select **“Do not specify”** (**1.1.2.18**).  
+- Users can select **preferred language(s)** (**1.1.2.13**).  
+- Users can select **preferred date format** (**1.1.2.14**).  
+- Users can select **preferred currency format** (**1.1.2.16**).  
+- Users can specify **accessibility-related needs/disabilities** (e.g., color blindness) (**1.1.2.12**).  
+
+### Reporting & Moderation
+- Users can **report harmful content** on recipes, forum posts, and Q&A (**1.1.2.19**).  
+- System provides a **flag system** with four types (Inappropriate, Spam, Copyright, Incorrect Data) and review queue statuses (Open, In Review, Resolved) (**1.2.5.1, 1.2.5.2**).  
+- Admin can **review and take action** on reported content (soft delete or resolve).  
+
+### Accessibility
+- Minimum **color contrast ratio**: 4.5:1 for normal text, 3:1 for large text (**2.4.2**).  
+
+### Localization & Internationalization
+- Support for **left-to-right (LTR) and right-to-left (RTL) text** (**2.5.2**).  
+- Dynamic and static content adapted for **preferred language** (**1.1.2.13, 2.5.5**).  
+- **Date and currency formats** adapt to user locale (**1.1.2.14, 1.1.2.15, 1.1.2.16**).  
+
+### Security & Session Management
+- **Login security**: failed attempts limited to 5 per 15 minutes with temporary account lockout (**2.2.11**).  
+
+### Other Features
+- **Recipe image upload** functionality implemented (**1.1.2.20**).  
+
+### Notes
+- Some features were implemented but **not demonstrated** in the pre-release demo, e.g., failed login attempt tracking, nationality, and currency selection.
+- Meal planning and QA page features are planned for **Milestones 2 and 3** according to the roadmap.
+
+
 # Individual contributions
 
 ## Bahadır Demirel
