@@ -207,6 +207,43 @@ Milestone 1 focused on implementing core platform and moderation features, local
 
 ## Celil Özkan
 
+## Celil Özkan
+- **Responsibilities:** I was a member of the backend team along with Özgür and Cem. Cem was responsible for deployment related things. Özgür and I were responsible for implementing and maintaining the backend functionalities of the project. Since our backend team consisted of only two members, we handled a relatively higher workload compared to other teams. In addition to backend development, I took responsibility for organizing the team, planning milestones, and ensuring progress consistency across different subgroups. I also actively communicated with the team to address ongoing issues and guide development priorities. Although we did not have an officially assigned team leader, I often found myself taking the initiative to organize and oversee the overall progress and wellbeing of the project, together with the support of three or four other active team members related to this problem.
+
+- **Main contributions:** I contributed primarily to the backend implementation, including the **analytics endpoint**, **rate limiting**, **optional image upload for recipes**, and **currency-based ingredient and recipe pricing** functionalities. I also worked on maintaining and updating documentation such as **lab reports, weekly efforts, and wikis**, and coordinated milestone planning. Moreover, I frequently reviewed pending issues, provided feedback, and ensured that every subgroup was aligned and ready for the milestone.
+
+- **Code-related significant issues:**
+    - [Issue #338 – Move all code-related files to the archive folder](https://github.com/bounswe/bounswe2025group6/issues/338)
+    - [Issue #369 – Copy archive folders also to root folder.](https://github.com/bounswe/bounswe2025group6/issues/369)
+    - [Issue #416 – Optional image upload to recipes](https://github.com/bounswe/bounswe2025group6/issues/416)
+    - [Issue #417 – Add analytics endpoint](https://github.com/bounswe/bounswe2025group6/issues/417)
+    - [Issue #418 - Add rate limit per user request on hourly basis](https://github.com/bounswe/bounswe2025group6/issues/418)
+    - [Issue #419 – Implement pricing system using user currency preference and real market data](https://github.com/bounswe/bounswe2025group6/issues/419)
+
+- **Non-code-related significant issues:**
+    - [Issue #346 – Write a lab report](https://github.com/bounswe/bounswe2025group6/issues/346) – Authored the lab report for the first week.
+    - [Issue #357 – Write weekly efforts](https://github.com/bounswe/bounswe2025group6/issues/357) – Documented weekly efforts to track progress.
+    - [Issue #372 – Add week 2 weekly meeting agenda](https://github.com/bounswe/bounswe2025group6/issues/372) – Organized and documented the meeting agenda.
+    - [Issue #376 – Add weekly efforts for week 2, general parent issue for the team](https://github.com/bounswe/bounswe2025group6/issues/376) – Created and managed the parent issue for the team’s weekly effort tracking.
+    - [Issue #383 - Weekly efforts week 2](https://github.com/bounswe/bounswe2025group6/issues/383) – Written weekly efforts for the second week
+    - [Issue #384 - Personal wikipage update](https://github.com/bounswe/bounswe2025group6/issues/384) – Updated my personal wiki page.
+    - [Issue #390 - Document Backend Meeting](https://github.com/bounswe/bounswe2025group6/issues/390) – Document backend subgroup meeting.
+    - [Discuss milestone planning for backend team](https://github.com/bounswe/bounswe2025group6/issues/407) – Planned backend group tasks for upcoming milestones.
+
+- **Pull requests that you have created, merged, and reviewed**
+    - [PR #339 – Move all code into the archive folder](https://github.com/bounswe/bounswe2025group6/pull/339)
+    - [PR #379 – Move all code back into root folder (maintain archive)](https://github.com/bounswe/bounswe2025group6/pull/379)
+    - [PR #421 – Added analytics endpoint](https://github.com/bounswe/bounswe2025group6/pull/421)
+    - [PR #422 – Add rate limit for requests (100/hour per user)](https://github.com/bounswe/bounswe2025group6/pull/422)
+    - [PR #427 – Optional image upload for recipes](https://github.com/bounswe/bounswe2025group6/pull/427)
+    - Reviewed [PR #415 – User update and report endpoints by Özgür](https://github.com/bounswe/bounswe2025group6/pull/415)
+    - Reviewed [PR #436 – Comment reporting PR](https://github.com/bounswe/bounswe2025group6/pull/436)
+    - Reviewed [PR #438 – Session timeout update](https://github.com/bounswe/bounswe2025group6/pull/438)
+    - *No major conflicts occurred during merges. Minor merge issues related to dependency synchronization were resolved through communication with the backend teammate.*
+
+- **Additional information:**  
+    In addition to backend development, I actively participated in organizing team progress, communicating requirements, and ensuring readiness for the first milestone. I contributed to **non-functional requirements updates**, **planning sessions**, and **issue tracking**. I also frequently reviewed and commented on incomplete issues to maintain workflow efficiency and was one of the members monitoring the overall progress and success of the project.
+
 ## Cem Sarpkaya
 
 ## Özgür Savaşçıoğlu
