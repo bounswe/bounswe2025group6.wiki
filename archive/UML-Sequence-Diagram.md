@@ -120,46 +120,55 @@ deactivate Dietitian
 *: In these diagrams, error/exception handling due to reasons unrelated to the user input are omitted for the sake of simplicity.
 
 <details>
-<summary> Like A Recipe</summary>
+<summary> Like A Post</summary>
 
 ```mermaid
 sequenceDiagram
     actor U as User (logged in)
     participant RU as RegisteredUser
-    participant R as Recipe
+    participant FP as ForumPost
+    participant FPV as ForumPostVote
     participant DB as Database
 
-    Note over RU: RU.likedRecipes: List<Recipe>
-    Note over R: R.likes: int
+    Note over FP: FP.upvote_count: int
+    Note over FPV: FPV.user, FPV.post, FPV.vote_type
 
-    U->>RU: likeRecipe(R)
-    alt R NOT in RU.likedRecipes
-        RU->>R: addLike()
-        R->>DB: addLike(RU, R)
-        DB-->>R: {status}
-        alt status = success
-            R-->>RU: {status}
-            RU->>RU: likedRecipes.add(R)
-            RU->>U: show "Recipe liked successfully"
-        else status = failure
-            R-->>RU: {status}
-            RU->>U: show "Failed to like recipe"
-        end
-    else R in RU.likedRecipes
-        RU->>R: removeLike()
-        R->>DB: removeLike(RU, R)
-        DB-->>R: {status}
-        alt status = success
-            R-->>RU: {status}
-            RU->>RU: likedRecipes.remove(R)
-            RU->>U: show "Recipe unliked successfully"
-        else status = failure
-            R-->>RU: {status}
-            RU->>U: show "Failed to unlike recipe"
-        end
+    U->>RU: upvotePost(FP)
+    RU->>FPV: checkExistingVote(RU, FP)
+    FPV->>DB: query vote by user and post
+    DB-->>FPV: {existingVote}
+    
+    alt existingVote is null
+        RU->>FPV: createVote(RU, FP, 'up')
+        FPV->>DB: insert new vote record
+        DB-->>FPV: {status: success}
+        FPV-->>RU: {status: success}
+        RU->>FP: incrementUpvote()
+        FP->>DB: update upvote_count++
+        DB-->>FP: {status: success}
+        FP-->>RU: {status: success}
+        RU->>U: show "Post upvoted successfully"
+    else existingVote.vote_type == 'up'
+        RU->>FPV: removeVote(RU, FP)
+        FPV->>DB: delete vote record
+        DB-->>FPV: {status: success}
+        FPV-->>RU: {status: success}
+        RU->>FP: decrementUpvote()
+        FP->>DB: update upvote_count--
+        DB-->>FP: {status: success}
+        FP-->>RU: {status: success}
+        RU->>U: show "Upvote removed successfully"
+    else existingVote.vote_type == 'down'
+        RU->>FPV: updateVote(RU, FP, 'up')
+        FPV->>DB: update vote record to 'up'
+        DB-->>FPV: {status: success}
+        FPV-->>RU: {status: success}
+        RU->>FP: incrementUpvote() + decrementDownvote()
+        FP->>DB: update upvote_count++, downvote_count--
+        DB-->>FP: {status: success}
+        FP-->>RU: {status: success}
+        RU->>U: show "Vote changed to upvote successfully"
     end
-
-
 ```
 </details>
 <details>
@@ -216,7 +225,7 @@ sequenceDiagram
 ```
 </details>
 <details>
-<summary> Post a Question (Ali Gokcek) </summary>
+<summary> Post a Question </summary>
 
 ```mermaid
 sequenceDiagram
@@ -250,7 +259,7 @@ sequenceDiagram
 ```
 </details>
 <details>
-<summary> Rate Taste/Difficulty Score (Ali Gokcek) </summary>
+<summary> Rate Taste/Difficulty Score </summary>
 
 ```mermaid
 sequenceDiagram
@@ -286,7 +295,7 @@ sequenceDiagram
 ```
 </details>
 <details>
-<summary> Filter Recipes (Ali Gokcek) </summary>
+<summary> Filter Recipes </summary>
 
 ```mermaid
 sequenceDiagram
@@ -311,7 +320,7 @@ sequenceDiagram
 ```
 </details>
 <details>
-<summary>Report A Comment (Selcuk Ersoy)</summary>
+<summary>Report A Comment</summary>
 
 ```mermaid
 sequenceDiagram
