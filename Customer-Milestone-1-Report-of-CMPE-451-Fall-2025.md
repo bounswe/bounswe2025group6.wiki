@@ -186,7 +186,6 @@ I was a member of the **4-person Frontend team**. My key responsibilities includ
 **Main Contributions:**
 For this milestone, I was primarily responsible for the **Report Functionality**. My work focused on enabling the correct reporting of **community forum posts** and **recipes**, as well as ensuring the reported data was structured and persisted in the database as required. Additionally, I took part in integrating the **recipe image upload** endpoint on the frontend, which was not originally under my direct responsibility in the milestone division.
 
----
 ### Code-related Significant Issues:
 
 My main coding efforts focused on the reporting system and assisting with the image upload functionality:
