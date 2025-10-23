@@ -179,6 +179,39 @@ Milestone 1 focused on implementing core platform and moderation features, local
 
 ## Ahmet Selçuk Ersoy
 
+
+**Responsibilities:**
+I was a member of the **4-person Frontend team**. My key responsibilities included determining the **Frontend subgroup tasks** for the current term and ensuring the **fair and balanced distribution** of these tasks among the team members. I also actively participated in the implementation work.
+
+**Main Contributions:**
+For this milestone, I was primarily responsible for the **Report Functionality**. My work focused on enabling the correct reporting of **community forum posts** and **recipes**, as well as ensuring the reported data was structured and persisted in the database as required. Additionally, I took part in integrating the **recipe image upload** endpoint on the frontend, which was not originally under my direct responsibility in the milestone division.
+
+---
+### Code-related Significant Issues:
+
+My main coding efforts focused on the reporting system and assisting with the image upload functionality:
+
+* **Implement report system for Forum/Recipes** [[Issue #439]](https://github.com/bounswe/bounswe2025group6/issues/439): Initial assignment for the main functionality.
+* **Image upload functionality implementation** [[Issue #456]](https://github.com/bounswe/bounswe2025group6/issues/456): Issue assigned, completed the frontend integration of this endpoint.
+* **Contributed to the image upload feature (Helper):** Provided assistance to my teammate on the image upload functionality (Issue #456), which was not my original responsibility, to ensure the feature was completed on time.
+
+### Non-code-related Significant Issues:
+
+* **Add meeting notes 01.10.2025** [[Issue #375]](https://github.com/bounswe/bounswe2025group6/issues/375): Created and uploaded the meeting notes for the designated week.
+* **Attended Frontend Subgroup Meeting (Requirements)** [[Issue #395]](https://github.com/bounswe/bounswe2025group6/issues/395): Attended the meeting and actively participated in deciding which requirement additions/updates belong to which milestone throughout the semester.
+* **Attended/Documented Frontend Subgroup Meeting (Milestone Impl.)** [[Issue #411]](https://github.com/bounswe/bounswe2025group6/issues/411): Attended the second subgroup meeting, discussed, and documented changes to milestone implementations based on the lab discussion.
+* **Revise the UML sequence diagrams** [[Issue #490]](https://github.com/bounswe/bounswe2025group6/issues/490):
+Revised the UML sequence diagrams with Ali.
+
+### Pull requests:
+
+* **Hotfix milestone PR** [[PR #475]](https://github.com/bounswe/bounswe2025group6/pull/475): Created and merged a crucial hotfix PR to address an urgent issue related to the milestone delivery.
+* **Report system implementation** [[PR #440]](https://github.com/bounswe/bounswe2025group6/pull/440) (Created)
+* **Image upload implementation** [[PR #457]](https://github.com/bounswe/bounswe2025group6/pull/457) (Created)
+* **FRONTEND - Implement Multilanguage Support Setup** [[PR #453]](https://github.com/bounswe/bounswe2025group6/pull/453) (Reviewed)
+* **FRONTEND - Implement Admin Report Dashboard and Login System** [[PR #459]](https://github.com/bounswe/bounswe2025group6/pull/459) (Reviewed)
+* **FRONTEND - Add date format preference selection** [[PR #477]](https://github.com/bounswe/bounswe2025group6/pull/477) (Reviewed)
+
 ## Ali Gökçek
 - Responsibilities: I'm a part of the mobile team, like in the CMPE352.  Since I'm knowledgeable about the codebase of the mobile app, I was responsible for reviewing and orienting the codebase to the new group members.
 - Main contributions: I was mostly responsible for the implementation of the report functionalities, focused on community forum contents. Additionally, I improved user preferences-related features, such as language, currency preferences.
