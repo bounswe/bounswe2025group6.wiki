@@ -6,6 +6,7 @@
 - Issue [#480](https://github.com/bounswe/bounswe2025group6/issues/480): Contributed to weekly efforts issue.
 - Issue [#389](https://github.com/bounswe/bounswe2025group6/issues/389): Prepared (with talha) general structure of the milestone 1 report.
 - Issue [#481](https://github.com/bounswe/bounswe2025group6/issues/481): Deeply analyzed milestone 1 mistakes and introduced a roadmap and task distribution for milestone 2. Also places some new restrictions to ensure last minute task handling.
+- Issue [#481](https://github.com/bounswe/bounswe2025group6/issues/483): Ingredients nutrion info update
 - Issue [#489](https://github.com/bounswe/bounswe2025group6/issues/489): Fix a bug related to cost per serving is always calculated in the currency that was used as preferredCurrency when the recipe is created.
 
 ### Pull Requests
