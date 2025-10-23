@@ -27,7 +27,10 @@ Some references:
 - [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
 - [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
 
-# Project plan
+# Project Plan
+- [Milestone Roadmap](https://github.com/bounswe/bounswe2025group6/wiki/Milestones-Roadmap)
+- [Milestone 1 Demo Plan](https://github.com/bounswe/bounswe2025group6/wiki/Milestone-1-Demo-Plan)
+- [Project Roadmap](https://github.com/orgs/bounswe/projects/134/views/4)
 
 # Weekly Reports and Additional Meeting Notes
 ## Weekly Reports
