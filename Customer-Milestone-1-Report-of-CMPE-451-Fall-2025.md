@@ -206,8 +206,6 @@ Milestone 1 focused on implementing core platform and moderation features, local
 ## Talha Özdoğan
 
 ## Celil Özkan
-
-## Celil Özkan
 - **Responsibilities:** I was a member of the backend team along with Özgür and Cem. Cem was responsible for deployment related things. Özgür and I were responsible for implementing and maintaining the backend functionalities of the project. Since our backend team consisted of only two members, we handled a relatively higher workload compared to other teams. In addition to backend development, I took responsibility for organizing the team, planning milestones, and ensuring progress consistency across different subgroups. I also actively communicated with the team to address ongoing issues and guide development priorities. Although we did not have an officially assigned team leader, I often found myself taking the initiative to organize and oversee the overall progress and wellbeing of the project, together with the support of three or four other active team members related to this problem.
 
 - **Main contributions:** I contributed primarily to the backend implementation, including the **analytics endpoint**, **rate limiting**, **optional image upload for recipes**, and **currency-based ingredient and recipe pricing** functionalities. I also worked on maintaining and updating documentation such as **lab reports, weekly efforts, and wikis**, and coordinated milestone planning. Moreover, I frequently reviewed pending issues, provided feedback, and ensured that every subgroup was aligned and ready for the milestone.
