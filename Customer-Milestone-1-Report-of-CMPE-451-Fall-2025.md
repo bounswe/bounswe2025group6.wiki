@@ -13,6 +13,9 @@
 | **GitHub**  | Organizing project development | Anytime needed | Team members |
 
 ## Git Development Policies
+The team used a feature-branch workflow to manage development across frontend, backend, and mobile. Branches were named with a prefix for the area (f, b, m), a task ID, the developer's name, and a short description of the feature.
+
+All changes were merged via pull requests, which required review and approval by another team member. Commits were descriptive and focused on a single logical change. Merges were done only after testing and conflict resolution.
 
 # Project plan
 
