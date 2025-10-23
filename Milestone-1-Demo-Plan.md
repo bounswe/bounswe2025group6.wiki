@@ -46,4 +46,4 @@
 ## Web Deployment Information
 
 The web application has been successfully deployed and is accessible at:  
-[http://95.179.161.59:5173](http://95.179.161.59:5173)
+[https://fithubmp.xyz/](https://fithubmp.xyz/)
