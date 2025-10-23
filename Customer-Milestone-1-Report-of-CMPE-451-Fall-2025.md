@@ -1,4 +1,6 @@
 # Revised Software Requirements Specification (SRS)
+- [Revised requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+
 # Revised software design (UML diagrams)
 
   - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
