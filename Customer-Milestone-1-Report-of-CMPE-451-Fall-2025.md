@@ -172,6 +172,28 @@ Milestone 1 focused on implementing core platform and moderation features, local
 ## Ahmet Selçuk Ersoy
 
 ## Ali Gökçek
+- Responsibilities: I'm a part of the mobile team, like in the CMPE352.  Since I'm knowledgeable about the codebase of the mobile app, I was responsible for reviewing and orienting the codebase to the new group members.
+- Main contributions: I was mostly responsible for the implementation of the report functionalities, focused on community forum contents. Additionally, I improved user preferences-related features, such as language, currency preferences.
+- Code-related significant issues:
+    - [MOBILE- Implementing flag system to the community page](https://github.com/bounswe/bounswe2025group6/issues/429)
+    - [MOBILE - Add language + date of birth + currency + disabilites + date format + nationality preferences to user settings.](https://github.com/bounswe/bounswe2025group6/issues/430)
+    - [MOBILE - Implement report for post comments](https://github.com/bounswe/bounswe2025group6/issues/445)
+    - [MOBILE - fix I10n auto build bug](https://github.com/bounswe/bounswe2025group6/issues/465)
+    - [MOBILE - Create and deploy the APK for the customer meeting](https://github.com/bounswe/bounswe2025group6/issues/464)
+- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.
+    - [Create the Initial Draft of the General Plan](https://github.com/bounswe/bounswe2025group6/issues/343) - Contributed to the draft
+    - [Create lab report template](https://github.com/bounswe/bounswe2025group6/issues/345)
+    - [Update requirements](https://github.com/bounswe/bounswe2025group6/issues/364) - Contributed to the update of the requirements
+    - [Revise the UML sequence diagrams for the first milestone deliver](https://github.com/bounswe/bounswe2025group6/issues/490)
+- Pull requests that you have created, merged, and reviewed
+    - [M-0009-Community-Report](https://github.com/bounswe/bounswe2025group6/pull/441)
+    - [User-Preference-Update](https://github.com/bounswe/bounswe2025group6/pull/444)
+    - [Forum-Comment-Report-Revised-Report-User-Dialog](https://github.com/bounswe/bounswe2025group6/pull/451)
+    - [Fixed-I10n-Auto-Build-Bug](https://github.com/bounswe/bounswe2025group6/pull/466)
+    - Reviewed [Recipe-Image-Upload-Recipe-Report](https://github.com/bounswe/bounswe2025group6/pull/450)
+    - Reviewed [WCAG-Standards-Update](https://github.com/bounswe/bounswe2025group6/pull/424)
+    - Reviewed [Translation-Update](https://github.com/bounswe/bounswe2025group6/pull/454)
+- Additional information: Since the names of the issues and the pr's are already explanatory, I did not write additional explanations. Also, other than these issues, I have reviewed several weekly reports and small issues like personal wiki updates.
 
 ## Ahmet Hacıoğlu
 
@@ -187,3 +209,4 @@ Milestone 1 focused on implementing core platform and moderation features, local
 
 
 # A pre-release version of your software
+[fithub-v0.0.2-beta](https://github.com/bounswe/bounswe2025group6/releases/tag/v0.0.2-beta)
