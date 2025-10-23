@@ -17,6 +17,11 @@
 # 🚀 Project
   - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
   - [Milestones Roadmap](https://github.com/bounswe/bounswe2025group6/wiki/Milestones-Roadmap)
+# 🧱 Diagrams
+  - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
+  - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram)
+  - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)
+
 # Milestone 1 Demo Plan
   - [Milestone 1 Demo Plan](https://github.com/bounswe/bounswe2025group6/wiki/Milestone-1-Demo-Plan)
 # 💬 Communication Plan
@@ -202,10 +207,7 @@
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
   - [Elicitation Q&A](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers)
   - [Backend Endpoints (DRAFT)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Endpoints-(Draft))
-# 🧱 Diagrams
-  - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
-  - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram)
-  - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)
+
 
 # 👩‍💼 **User Scenarios**  
 <details>
