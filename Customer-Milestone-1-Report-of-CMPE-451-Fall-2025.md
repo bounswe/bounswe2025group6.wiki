@@ -206,6 +206,30 @@ Milestone 1 focused on implementing core platform and moderation features, local
 - **Additional information:** I actively participated to the almost all team organization like weekly meetings, sub group meetings etc. I contributed to the user requirements during lab session, I tracked issues like adding weekly efforts to the wiki, I suggested scenario for Milestone 1 demo. I commented to issues to not only notify teammates but also push them to complete their task.
 
 ## Seyit Mustafa Demir
+- **Responsibilities**: I'm a part of the mobile team along with Ali and Talha. I was responsible for actively contributing to the implementation work, focusing primarily on recipe-related functionalities and user interaction features. I also participated in critical project-wide documentation tasks, including system requirements updates and milestone planning coordination, and maintained project organization standards throughout the milestone period.
+
+- Main contributions: I was primarily responsible for implementing recipe-related functionalities on the mobile platform, with a particular focus on recipe image upload and recipe reporting features. These features enable users to enhance their recipes with visual content. Additionally, I contributed significantly to project documentation by updating the system requirements document to align with current project scope and backend architecture decisions, ensuring consistency across all teams (mobile, frontend, and backend). I also created the comprehensive project milestone roadmap that integrated all subgroup decisions and actively participated in lab reports and weekly effort tracking activities. I played a key role in maintaining project organization by archiving old documentation and ensuring the team stayed aligned with project requirements through regular communication.
+
+- Code-related significant issues:
+    - [MOBILE: Recipe Image Upload and Recipe Report](https://github.com/bounswe/bounswe2025group6/issues/447) - Implemented the recipe image upload functionality that allows users to attach images to their recipes from gallery or camera, along with the reporting system that enables users to flag inappropriate or incorrect recipe content. This feature includes image validation, progress indicators, error handling, and integration with backend API endpoints for image storage. This feature is critical for content moderation and user-generated content quality.
+    - [MOBILE: Add Account Deletion Option to User Profile Settings](https://github.com/bounswe/bounswe2025group6/issues/449) - Started implementation of the account deletion feature that would allow users to permanently remove their accounts from the system. After detailed discussions with the backend team regarding data persistence, cascading deletions, and user data handling policies, this feature was postponed to a future milestone to ensure proper implementation of data privacy compliance and backend API endpoint priorities.
+
+- Non-code-related significant issues:
+    - [Update System Requirements](https://github.com/bounswe/bounswe2025group6/issues/366) - Reviewed and updated the system requirements document to align with current project scope.
+    - [Move old wiki pages to archive folder](https://github.com/bounswe/bounswe2025group6/issues/348) - Organized and moved all old wiki pages from the previous semester into an archive folder to maintain a clean and organized project documentation structure for the new term.
+    - [Update personal wiki pages](https://github.com/bounswe/bounswe2025group6/issues/402) - Updated personal wiki page with current information, responsibilities, and contact details to ensure all team members have access to up-to-date information.
+    - [Arrange mobile subgroup meeting](https://github.com/bounswe/bounswe2025group6/issues/405) - Arranged and coordinated the mobile team subgroup meeting to discuss milestone requirements, task distribution, and technical implementation details specific to the mobile platform.
+
+    - [Create project milestone roadmap](https://github.com/bounswe/bounswe2025group6/issues/407) - Created the comprehensive project milestone roadmap wiki page by incorporating and synthesizing decisions, requirements, and implementation plans from all three subgroups (frontend, backend, and mobile), ensuring a unified project vision and timeline. This was a crucial coordination task that required understanding and integrating input from all teams.
+ 
+
+- Pull requests that I have created, merged, and reviewed:
+    - [MOBILE: Recipe Image Upload and Recipe Report](https://github.com/bounswe/bounswe2025group6/pull/450) - Created and successfully merged the implementation for recipe image upload functionality and recipe reporting system on the mobile platform. This PR includes full implementation with image picker integration, validation logic, error handling, progress indicators, and backend API integration. Tested across multiple Android and iOS devices to ensure cross-platform compatibility.
+    - Reviewed [Translation-Update](https://github.com/bounswe/bounswe2025group6/pull/454) by @talhaozdogan - Reviewed the translation update PR, which improved the localization support for the mobile application.
+    - Reviewed [User-Preference-Update](https://github.com/bounswe/bounswe2025group6/pull/444) by @aligokcek1 - Reviewed Ali's implementation of user preference updates, including language, currency, and accessibility settings.
+    - Reviewed [WCAG-Standards-Update](https://github.com/bounswe/bounswe2025group6/pull/424) by @ekincimuhammed - Reviewed Muhammed's WCAG accessibility standards implementation to ensure the mobile app meets required accessibility guidelines.
+
+- Additional information: Beyond the listed issues and pull requests, I actively participated in team coordination and communication efforts. I regularly communicated with team members through lab sessions and WhatsApp to remind them about current requirements, upcoming deadlines, and action items. I attended all scheduled meetings including Labs and mobile sub-meetings.
 
 ## Muhammed Ekinci
 
