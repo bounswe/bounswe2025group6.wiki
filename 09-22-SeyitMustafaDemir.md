@@ -2,7 +2,7 @@
 
 ### Issues Created
 - Issue [#366](https://github.com/bounswe/bounswe2025group6/issues/366):Update System Requirements
-- Issue [#351](https://github.com/bounswe/bounswe2025group6/issues/392: Week 2 efforts
+- Issue [#351](https://github.com/bounswe/bounswe2025group6/issues/392): Week 2 efforts
 
 
 ### Code Reviews
