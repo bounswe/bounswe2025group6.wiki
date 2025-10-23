@@ -310,3 +310,69 @@ sequenceDiagram
 
 ```
 </details>
+
+<details>
+<summary> Report A Comment (Selcuk Ersoy) </summary>
+<img width="1292" height="761" alt="seq" src="https://github.com/user-attachments/assets/a38cd46d-3dad-4a93-8997-84ca96fec9bb" />
+<details>
+<summary> code </summary>
+
+```plantuml
+@startuml
+actor "User (Logged In)" as User
+participant RegisteredUser as RU
+participant ReportingService as RS
+participant ForumComment as FC
+database Database as DB
+
+note over User, DB: Scenario: Report a Forum Comment
+
+User -> RU: reportComment(commentId, reportType)
+activate RU
+
+RU -> RS: createReport(commentId, reporter, reportType)
+activate RS
+
+' 1. Validate Comment Existence
+RS -> DB: getCommentById(commentId)
+activate DB
+DB --> RS: commentObject
+deactivate DB
+
+alt commentObject == NULL
+    RS --> RU: {status: "error", message: "Comment not found"}
+else commentObject FOUND
+
+    ' 2. Save the Report
+    RS -> DB: saveNewReport(commentId, reporter, reportType)
+    activate DB
+    DB --> RS: {reportStatus, reportId}
+    deactivate DB
+
+    alt reportStatus == "success"
+        ' 3. Update Comment Count
+        RS -> FC: incrementReportCount(commentId)
+        activate FC
+        FC -> DB: updateCommentReportCount()
+        activate DB
+        DB --> FC: status
+        deactivate DB
+        deactivate FC
+
+        RS --> RU: {status: "success", message: "Report submitted"}
+
+    else reportStatus == "failure"
+        RS --> RU: {status: "error", message: "Failed to save report"}
+    end
+end
+deactivate RS
+
+alt status == "success"
+    RU --> User: show "Report Submitted Successfully"
+else status == "error"
+    RU --> User: show error message
+end
+deactivate RU
+@enduml
+</details>
+</details>
