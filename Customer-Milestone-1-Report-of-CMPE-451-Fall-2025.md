@@ -174,6 +174,33 @@ Milestone 1 focused on implementing core platform and moderation features, local
 # Individual contributions
 
 ## Bahadır Demirel
+- **Responsibilities:** We were 4 people in front-end team; Taha, Ahmet, Selçuk and Me. We discussed the tasks together and shared them fairly. First, we determined the new requirements according to specifications for Cmpe451 lectures. And then, we figured out the changes on our project. Finally, we are all participated to the implementation phase. 
+
+- **Main Contributions:** Fundamentally, I was responsible for creating tr.json and en.json files for the project. In Cmpe352, we had a web site which was in English. For accessibility requirements, we need to also have an additional translation for the web site. For this purpose, I convert all English sentences and words into a variables, and that variables changes according to selection of language. I also implemented a feature that prints a popup because of entering the password more than 5 times in login page.
+
+- **Code-related significant issues:**
+  - Issue [#460](https://github.com/bounswe/bounswe2025group6/issues/460): [Edit json files for translating between TR and EN]
+  - Issue [#468](https://github.com/bounswe/bounswe2025group6/issues/468): [Edit all .jsx file for i18n import, add 5 invalid login attempt penalty]
+
+- **Non-code-related significant issues:**
+  - Issue [#365](https://github.com/bounswe/bounswe2025group6/issues/365#issue-3469176435): [User requirements are updated according to W3C Standards]
+  - Issue [#371](https://github.com/bounswe/bounswe2025group6/issues/371#issue-3469518823): [Reviewed the issue about meeting notes for lab 2]
+  - Issue [#374](https://github.com/bounswe/bounswe2025group6/issues/374): [Reviewed one of my friend's personal page]
+  - Issue [#380](https://github.com/bounswe/bounswe2025group6/issues/380#issue-3474539956): [Personal wiki page is updated]
+  - Issue [#382](https://github.com/bounswe/bounswe2025group6/issues/382#issue-3474667312): [Update Team's Wiki Home Page according to Cmpe451]
+  - Issue [#395](https://github.com/bounswe/bounswe2025group6/issues/395): [Made an arrangement for front end team meeting 1]
+  - Issue [#407](https://github.com/bounswe/bounswe2025group6/issues/407): [Discussed the plan for each milestone with the team]
+  - Issue [#410](https://github.com/bounswe/bounswe2025group6/issues/410): [Reviewed weekly efforts of team members]
+  - Issue [#411](https://github.com/bounswe/bounswe2025group6/issues/411): [Reviewed frontend sub group meeting notes 2]
+  - Issue [#431](https://github.com/bounswe/bounswe2025group6/issues/431): [Created and Documented Lab 4 Meeting Notes]
+  - Issue [#446](https://github.com/bounswe/bounswe2025group6/issues/446): [Created an issue to track adding weekly efforts week 4 for each member]
+
+- **Pull requests that you have created, merged, and reviewed**
+  - PR [#461](https://github.com/bounswe/bounswe2025group6/pull/461): [Tranlation between TR and EN]
+  - PR [#469](https://github.com/bounswe/bounswe2025group6/pull/469): [Edit all .jsx file for i18n import, add 5 invalid login attempt penalty]
+  - PR [#457](https://github.com/bounswe/bounswe2025group6/pull/457): [Image upload task]
+
+- **Additional information:** I actively participated to the almost all team organization like weekly meetings, sub group meetings etc. I contributed to the user requirements during lab session, I tracked issues like adding weekly efforts to the wiki, I suggested scenario for Milestone 1 demo. I commented to issues to not only notify teammates but also push them to complete their task.
 
 ## Seyit Mustafa Demir
 
