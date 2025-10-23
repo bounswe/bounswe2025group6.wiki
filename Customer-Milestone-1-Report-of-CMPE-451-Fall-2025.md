@@ -281,7 +281,41 @@ Revised the UML sequence diagrams with Ali.
 ## Cem Sarpkaya
 
 ## Özgür Savaşçıoğlu
+- **Responsibilities:** I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
 
+- **Main contributions:** My main contributions are related to backend development, including the **reporting and admin system**, **session timeout**, **login attempt security**, and **registered user model updates** functionalities. I also worked on maintaining and updating documentation such as **lab reports, weekly efforts, and wikis**, and participated milestone planning. In addition, I reviewed the backend related PRs.
+
+- **Code-related significant issues:**
+    - [Issue #413 – BACKEND: Refactor RegisteredUser Model](https://github.com/bounswe/bounswe2025group6/issues/413)
+    - [Issue #436 – BACKEND: Comment reporting option is added](https://github.com/bounswe/bounswe2025group6/issues/436)
+    - [Issue #414 – BACKEND: Implement Content Reporting System ](https://github.com/bounswe/bounswe2025group6/issues/414)
+    - [Issue #437 – BACKEND: Implement Session Timeout and Login Attempt Security](https://github.com/bounswe/bounswe2025group6/issues/437)
+    - [Issue #435 - BACKEND: Add Forum Comment Reporting Option](https://github.com/bounswe/bounswe2025group6/issues/418)
+
+- **Non-code-related significant issues:**
+    - [Issue #341 – Create the Milestones for the Fall 2025 Term](https://github.com/bounswe/bounswe2025group6/issues/341)
+    - [Issue #486 - Update UML Class Diagram for Customer Milestone 1](https://github.com/bounswe/bounswe2025group6/issues/486)
+    - [Issue #361 – Reintroducing Issue Labels](https://github.com/bounswe/bounswe2025group6/issues/361)
+    - [Issue #365 – Integrate the W3C Standards & Smart Environments to the user requirements](https://github.com/bounswe/bounswe2025group6/issues/365)
+    - [Issue #371 – Add Meeting Notes for Lab 2](https://github.com/bounswe/bounswe2025group6/issues/371)
+    - [Issue #387 - Personal Wiki Update - Özgür Savaşcıoğlu](https://github.com/bounswe/bounswe2025group6/issues/387)
+    - [Issue #388 - Add Week-2 Weekly Efforts - Özgür Savaşcıoğlu](https://github.com/bounswe/bounswe2025group6/issues/388)
+    - [Issue #337 - Personal contribution to the Lab1 report - Özgür](https://github.com/bounswe/bounswe2025group6/issues/337)
+    - [Issue #354 - Write personal weekly report - 22.09.2025 - Ozgur Savascioglu ](https://github.com/bounswe/bounswe2025group6/issues/354)
+  
+
+- **Pull requests that you have created, merged, and reviewed**
+    - [PR #438 – BACKEND: Implement Session Timeout and Login Security Features](https://github.com/bounswe/bounswe2025group6/pull/438)
+    - [PR #436 – BACKEND: Comment reporting option is added](https://github.com/bounswe/bounswe2025group6/pull/436)
+     - [PR #415 – backend: Update RegisteredUser model and implement reporting functionality](https://github.com/bounswe/bounswe2025group6/pull/415)
+    
+    - Reviewed [PR #421 – Added analytics endpoint by Celil](https://github.com/bounswe/bounswe2025group6/pull/421)
+    - Reviewed [PR #422 – Add rate limit for requests (100/hour per user) by Celil](https://github.com/bounswe/bounswe2025group6/pull/422)
+    - Reviewed [PR #427 – Optional image upload for recipes by Celil](https://github.com/bounswe/bounswe2025group6/pull/427)
+    - *No major conflicts occurred during merges. Minor merge issues related to dependency synchronization were resolved through communication with the backend teammate.*
+
+- **Additional information:**  
+    As part of my backend role, I regularly communicated with the frontend and mobile team members regarding the usage of Backend endpoıints. I regularly answered their questions regarding the documentation and clarify any misunderstandings. I also contributed to **user requirements updates**, **requirements finalization before the milestone 1**, and **issue tracking**.
 
 # A pre-release version of your software
 [fithub-v0.0.2-beta](https://github.com/bounswe/bounswe2025group6/releases/tag/v0.0.2-beta)
