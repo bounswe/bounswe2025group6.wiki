@@ -296,6 +296,11 @@ Revised the UML sequence diagrams with Ali.
 ## Taha Ensar Kukul
 
 ## Talha Özdoğan
+- **Responsibilities:**  I was a member of the mobile development team along with **Ali Seyit** and **Muhammet**. As a new member of the group, I dedicated my first week to understanding the overall project structure, development workflow, and Flutter codebase. After getting familiar with the system, I took responsibility for implementing the **language and currency selection** features in the mobile application, which were part of our milestone plan. My work primarily involved enhancing the app’s **internationalization (i18n)** and **localization (l10n)** capabilities to support multi-language and multi-currency use.
+
+- **Main contributions:**  My main contribution was the **integration of the language choice functionality**. I identified all hardcoded static texts across the mobile app and replaced them with dynamic, language-dependent strings. I consolidated these into a structured localization file and created a **Turkish translation file** alongside the existing English version. I then used Flutter’s **`intl`** and **`l10n`** packages to enable the selection and switching of languages within the app. In addition, I implemented a **currency selection feature** that allows users to view monetary values in their preferred currency. This required updating the data formatting and UI components to dynamically reflect the user’s choice.
+
+
 
 ## Celil Özkan
 - **Responsibilities:** I was a member of the backend team along with Özgür and Cem. Cem was responsible for deployment related things. Özgür and I were responsible for implementing and maintaining the backend functionalities of the project. Since our backend team consisted of only two members, we handled a relatively higher workload compared to other teams. In addition to backend development, I took responsibility for organizing the team, planning milestones, and ensuring progress consistency across different subgroups. I also actively communicated with the team to address ongoing issues and guide development priorities. Although we did not have an officially assigned team leader, I often found myself taking the initiative to organize and oversee the overall progress and wellbeing of the project, together with the support of three or four other active team members related to this problem.
