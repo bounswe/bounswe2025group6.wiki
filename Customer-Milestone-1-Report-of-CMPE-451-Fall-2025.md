@@ -300,6 +300,24 @@ Revised the UML sequence diagrams with Ali.
 
 - **Main contributions:**  My main contribution was the **integration of the language choice functionality**. I identified all hardcoded static texts across the mobile app and replaced them with dynamic, language-dependent strings. I consolidated these into a structured localization file and created a **Turkish translation file** alongside the existing English version. I then used Flutter’s **`intl`** and **`l10n`** packages to enable the selection and switching of languages within the app. In addition, I implemented a **currency selection feature** that allows users to view monetary values in their preferred currency. This required updating the data formatting and UI components to dynamically reflect the user’s choice.
 
+- **Code-related significant issues:**
+    - [Issue #448](https://github.com/bounswe/bounswe2025group6/issues/448): Issue for implementing language and currency selection for the mobile application
+    - [Issue #467](https://github.com/bounswe/bounswe2025group6/issues/467): Issue for applying user language selection in login page to account preference
+
+- **Non-code-related significant issues:**
+    - [Issue #389](https://github.com/bounswe/bounswe2025group6/issues/389): Prepare First Milestone Report
+    - [Issue #366](https://github.com/bounswe/bounswe2025group6/issues/366): Update System Requirements
+    - [Issue #385](https://github.com/bounswe/bounswe2025group6/issues/385): Create personal wiki page
+    - [Issue #363](https://github.com/bounswe/bounswe2025group6/issues/363): Update the names of the Wiki files
+
+- **Pull requests that you have created, merged, and reviewed**
+    - Created [PR #454](https://github.com/bounswe/bounswe2025group6/pull/454): Mobile user language selection functionality and currency selection.
+    - Created [PR #470](https://github.com/bounswe/bounswe2025group6/pull/470): Mix of an issue in the language selection according to the feedback from subteam members.
+    - Reviewed [PR #466](https://github.com/bounswe/bounswe2025group6/pull/466): Review of a PR of Ali on fixing a build bug.
+    - Reviewed [PR #474](https://github.com/bounswe/bounswe2025group6/pull/474): Review of a PR of Seyit on fixing add recipe image layout.
+    - Reviewed [PR #339](https://github.com/bounswe/bounswe2025group6/pull/339): Review of a PR of Celil on moving old code into archive folder.
+
+- **Additional information:**  I did not include my work on documenting lab reports and weekly effort issues here since they would take so much space, even though they are a big part of the project progress.
 
 
 ## Celil Özkan
