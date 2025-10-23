@@ -17,6 +17,10 @@ The team used a feature-branch workflow to manage development across frontend, b
 
 All changes were merged via pull requests, which required review and approval by another team member. Commits were descriptive and focused on a single logical change. Merges were done only after testing and conflict resolution.
 
+Some references: 
+- [Git Guide](https://github.com/bounswe/bounswe2025group6/wiki/Git-Guide)
+- [Issue Rules](https://github.com/bounswe/bounswe2025group6/wiki/Issue-Rules)
+
 # Project plan
 
 # Weekly Reports and Additional Meeting Notes
