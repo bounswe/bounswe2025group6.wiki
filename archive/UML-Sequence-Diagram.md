@@ -189,28 +189,28 @@ sequenceDiagram
 
 ```
 </details><details>
-<summary> Delete A Recipe Comment</summary>
+<summary> Delete A Post Comment</summary>
 
 ```mermaid
 sequenceDiagram
     actor U as User (logged in)
     participant RU as RegisteredUser
-    participant RC as RecipeComment
-    participant R as Recipe
+    participant FP as ForumPost
+
     participant DB as Database
 
-    U->>RU: deleteRecipeComment(RC)
-    RU->>RC: deleteRecipeComment()
-    RC->>DB: deleteRecipeComment(RC)
-    DB-->>RC: {status}
+    U->>RU: navigateCommunityForum()
+    RU->>FP: showForumPost(postID)
+    FP->>DB: deletePostComment(commentID)
+    DB-->>FP: {status}
     alt status = success
-        RC-->>RU: {status}
-        RU->>R: removeComment(RC)
-        RU->>U: show "Comment deleted successfully"
+        FP->>DB: removeComment(commentID)
+        DB->>U: show "Comment deleted successfully"
     else status = failure
-        RC-->>RU: {status}
-        RU->>U: show "Failed to delete comment"
+        FP->>U: show "Failed to delete comment"
     end
+
+
 
 
 ```
@@ -310,69 +310,53 @@ sequenceDiagram
 
 ```
 </details>
-
 <details>
-<summary> Report A Comment (Selcuk Ersoy) </summary>
-<img width="1292" height="761" alt="seq" src="https://github.com/user-attachments/assets/a38cd46d-3dad-4a93-8997-84ca96fec9bb" />
-<details>
-<summary> code </summary>
+<summary>Report A Comment (Selcuk Ersoy)</summary>
 
-```plantuml
-@startuml
-actor "User (Logged In)" as User
-participant RegisteredUser as RU
-participant ReportingService as RS
-participant ForumComment as FC
-database Database as DB
+```mermaid
+sequenceDiagram
+    actor User as User (Logged In)
+    participant RU as RegisteredUser
+    participant RS as ReportingService
+    participant FC as ForumComment
+    participant DB as Database
 
-note over User, DB: Scenario: Report a Forum Comment
+    Note over User,DB: Scenario: Report a Forum Comment
 
-User -> RU: reportComment(commentId, reportType)
-activate RU
-
-RU -> RS: createReport(commentId, reporter, reportType)
-activate RS
-
-' 1. Validate Comment Existence
-RS -> DB: getCommentById(commentId)
-activate DB
-DB --> RS: commentObject
-deactivate DB
-
-alt commentObject == NULL
-    RS --> RU: {status: "error", message: "Comment not found"}
-else commentObject FOUND
-
-    ' 2. Save the Report
-    RS -> DB: saveNewReport(commentId, reporter, reportType)
-    activate DB
-    DB --> RS: {reportStatus, reportId}
-    deactivate DB
-
-    alt reportStatus == "success"
-        ' 3. Update Comment Count
-        RS -> FC: incrementReportCount(commentId)
-        activate FC
-        FC -> DB: updateCommentReportCount()
-        activate DB
-        DB --> FC: status
-        deactivate DB
-        deactivate FC
-
-        RS --> RU: {status: "success", message: "Report submitted"}
-
-    else reportStatus == "failure"
-        RS --> RU: {status: "error", message: "Failed to save report"}
+    User->>+RU: reportComment(commentId, reportType)
+    RU->>+RS: createReport(commentId, reporter, reportType)
+    
+    Note right of RS: 1. Validate Comment Existence
+    RS->>+DB: getCommentById(commentId)
+    DB-->>-RS: commentObject
+    
+    alt commentObject == NULL
+        RS-->>RU: {status: "error", message: "Comment not found"}
+    else commentObject FOUND
+        Note right of RS: 2. Save the Report
+        RS->>+DB: saveNewReport(commentId, reporter, reportType)
+        DB-->>-RS: {reportStatus, reportId}
+        
+        alt reportStatus == "success"
+            Note right of RS: 3. Update Comment Count
+            RS->>+FC: incrementReportCount(commentId)
+            FC->>+DB: updateCommentReportCount()
+            DB-->>-FC: status
+            deactivate FC
+            RS-->>RU: {status: "success", message: "Report submitted"}
+        else reportStatus == "failure"
+            RS-->>RU: {status: "error", message: "Failed to save report"}
+        end
     end
-end
-deactivate RS
-
-alt status == "success"
-    RU --> User: show "Report Submitted Successfully"
-else status == "error"
-    RU --> User: show error message
-end
-deactivate RU
-@enduml
-</details>
+    
+    deactivate RS
+    
+    alt status == "success"
+        RU-->>User: show "Report Submitted Successfully"
+    else status == "error"
+        RU-->>User: show error message
+    end
+    
+    deactivate RU
+```
 </details>
