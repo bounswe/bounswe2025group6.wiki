@@ -18,6 +18,8 @@
 | **Whatsapp**  | Casual communication platform | Anytime needed | Team members |
 | **GitHub**  | Organizing project development | Anytime needed | Team members |
 
+Also please refer to [Communication Plan](https://github.com/bounswe/bounswe2025group6/wiki/Communication-Plan) page for more detail.
+
 ## Git Development Policies
 The team used a feature-branch workflow to manage development across frontend, backend, and mobile. Branches were named with a prefix for the area (f, b, m), a task ID, the developer's name, and a short description of the feature.
 
