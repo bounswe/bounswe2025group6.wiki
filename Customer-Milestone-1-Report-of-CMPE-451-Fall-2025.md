@@ -401,6 +401,13 @@ My main coding efforts focused on the admin dashboard system and code review act
 - [Add Week-2 Weekly Efforts - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/403)
 - [Lab 3 Meeting Notes](https://github.com/bounswe/bounswe2025group6/issues/408)
 - [Add Week 3 report - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/428)
+- [Lab1 Contribution - Cem](https://github.com/bounswe/bounswe2025group6/issues/349)(Reviewed)
+- [Personal Wiki Update - Bahadır Demirel](https://github.com/bounswe/bounswe2025group6/issues/380)(Reviewed)
+- [FrontEnd Sub Meeting 1 Arrangement](https://github.com/bounswe/bounswe2025group6/issues/395)(Reviewed)
+- [Create Lab Meeting Notes 4](https://github.com/bounswe/bounswe2025group6/issues/431)(Reviewed)
+- [FRONTEND: Add 5 times invalid login penalty](https://github.com/bounswe/bounswe2025group6/issues/468)(Reviewed)
+
+**
 
 
 **Pull requests that you have created, merged, and reviewed:**
@@ -413,7 +420,9 @@ My main coding efforts focused on the admin dashboard system and code review act
 - [FRONTEND - Add translations to JSON files for TR-EN](https://github.com/bounswe/bounswe2025group6/pull/461)
 
 **Other Contributions:**
-
+* **Lab Attendance:** Attended all of the labs to stay updated with project requirements and receive feedback.
+* **Team Collaboration:** Configured some of my friends' environments for using Docker without having any problems. Showed the team some of the useful extensions to make i18n translations easier.
+* **Meeting Participation:** Regularly attended all weekly team meetings and frontend subgroup meetings to maintain project coordination and communication.
 
 ## Talha Özdoğan
 - **Responsibilities:**  I was a member of the mobile development team along with Ali, Seyit and Muhammet. As a new member of the group, I dedicated my first week to understanding the overall project structure, development workflow, and Flutter codebase. After getting familiar with the system, I took responsibility for implementing the language and currency selection features in the mobile application, which were part of our milestone plan. My work primarily involved enhancing the app’s internationalization (i18n) and localization (l10n) capabilities to support multi-language and multi-currency use.
