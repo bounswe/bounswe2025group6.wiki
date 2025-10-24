@@ -125,7 +125,7 @@ During the demo and subsequent discussion with the customer (professor and TAs),
 - [ ] **Team Development Policies** – Communication plan, Git branching, and commit policies (addressed in this report)  
 - [ ] **Project Plan** – Updated schedule, milestones, and tasks (addressed in this report)  
 - [x] **Weekly Reports & Meeting Notes** – Documentation of weekly progress and internal meetings (addressed in this report)  
-- [ ] **Pre-release Software (v0.x.0-beta)** – Containerized version of web and mobile apps deployed for demo (addressed in this report)  
+- [x] **Pre-release Software (v0.x.0-beta)** – Containerized version of web and mobile apps deployed for demo (addressed in this report)  
 
 
 ## Evaluation of the Status of Deliverables and Its Impact on the Project Plan (Reflection)
@@ -358,6 +358,24 @@ Revised the UML sequence diagrams with Ali.
     In addition to backend development, I actively participated in organizing team progress, communicating requirements, and ensuring readiness for the first milestone. I contributed to **non-functional requirements updates**, **planning sessions**, and **issue tracking**. I also frequently reviewed and commented on incomplete issues to maintain workflow efficiency and was one of the members monitoring the overall progress and success of the project.
 
 ## Cem Sarpkaya
+
+- **Responsibilities**: I was the communicator of the team that handled the communication between the team and the customer (e.g asking project related questions, gathering feedback, arranging meetings) and I was also mainly responsible for the DevOps related tasks. I have prepared the container configuration and tested it through our development.
+
+- **Main contributions**: I have bought the domain name and wrote the necessary records at the registrar. Then I have made the whole project routable through HTTPS, and deployed it to our remote server for our demonstration to the customer. I also reviewed the old requirements and made the necessary changes.
+
+- **Code-related significant issues**:
+
+  - [#455](https://github.com/bounswe/bounswe2025group6/issues/455): Made the configuration changes for the HTTPS and deployed the project
+
+- **Non-code-related significant issues**:
+
+  - [#396](https://github.com/bounswe/bounswe2025group6/issues/396): Scheduled a metting with the customer before the milestone to receive feedback for our plan.
+  - [#350](https://github.com/bounswe/bounswe2025group6/issues/350): Took the notes of the 1st Lab meeting and added them to the wiki.
+  - [#366](https://github.com/bounswe/bounswe2025group6/issues/366): Revised the system requirements according to the web standards, accessibility and security features.
+
+**Additional infortmation**:
+
+- I participated in most of the meetings, and I regularly monitored our progression. Helped planning the tasks and fixed problems related to the frameworks we are using (especially Django and its migration issues :( ).
 
 ## Özgür Savaşçıoğlu
 - **Responsibilities:** I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
