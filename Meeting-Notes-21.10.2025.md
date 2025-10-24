@@ -120,8 +120,8 @@ The following action items will be distributed among subgroups with a **November
 - [ ] Milestone report draft - **@bahadır & @talha**
 
 ### Documentation & Diagram Updates
-- [ ] Class diagram update - **@özgür & @muhammed**
-- [ ] Requirements update - **@özgür & @muhammed**
+- [x] Class diagram update - **@özgür & @muhammed**
+- [x] Requirements update - **@özgür & @muhammed**
 - [ ] Use case diagram update - **@celil & @ahmet**
 - [ ] Sequence diagram update - **@selçuk & @ali**
 - [ ] Add updated diagrams to sidebar
