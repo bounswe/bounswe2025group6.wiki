@@ -377,6 +377,23 @@ My main coding efforts focused on the admin dashboard system and code review act
 * **Meeting Participation:** Regularly attended weekly team meetings (10.10.2025) and frontend subgroup meetings (10.10.2025) to maintain project coordination and communication.
 
 ## Taha Ensar Kukul
+**Responsibilities:** I was a frontend team member, so my responsibilities to date have been mainly related to the technical and non-technical sides of frontend. I participated to weekly labs, weekly general meetings and frontend subgroup meetings. Other than frontend code, I helped some of my friends with general development issues.
+
+**Main Contributions:** For this milestone, my main responsibility was adding the multiple language support to the FitHub with the help of Bahadır. I also added the profile preferences such as currency, date format, and language preference. Since I was a newcomer to the group, I also spent more time familiarizing myself with the project and understanding it. I also created the initial general plan for the future of our project.
+
+
+**Code-related Significant Issues:**
+
+
+**Non-code-related Significant Issues:**
+
+
+**Pull requests that you have created, merged, and reviewed:**
+
+**Code Reviews:**
+
+**Other Contributions:**
+
 
 ## Talha Özdoğan
 - **Responsibilities:**  I was a member of the mobile development team along with Ali, Seyit and Muhammet. As a new member of the group, I dedicated my first week to understanding the overall project structure, development workflow, and Flutter codebase. After getting familiar with the system, I took responsibility for implementing the language and currency selection features in the mobile application, which were part of our milestone plan. My work primarily involved enhancing the app’s internationalization (i18n) and localization (l10n) capabilities to support multi-language and multi-currency use.
