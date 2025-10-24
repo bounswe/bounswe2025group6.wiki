@@ -233,6 +233,59 @@ Milestone 1 focused on implementing core platform and moderation features, local
 
 ## Muhammed Ekinci
 
+- **Responsibilities:**  
+  During Milestone 1, my primary responsibility was to support both the documentation and development processes of the project. Initially part of the frontend team, I later transitioned to the mobile team to meet project needs. My duties included implementing accessibility standards (WCAG 2.1 AA), verifying the consistency and reliability of mobile code, contributing to requirement documentation, and supporting milestone preparation and demo planning.
+
+---
+
+- **Main Contributions:**  
+  I contributed extensively to both the documentation and development phases. On the documentation side, I created and maintained several wiki pages such as the **Lab Agendas**, **Lab Reports**, and the **Milestone 1 Demo Plan**, and also helped integrate **W3C standards** and **Non-Functional Requirements** into the project documentation.  
+  On the development side, after transitioning to the **mobile team**, I reviewed mobile-related pull requests to ensure consistency, accessibility, and reliability, focusing particularly on the **reporting and recipe upload features**. I also collaborated with teammates to enhance UI accessibility in line with **WCAG 2.1 Level AA standards**.
+
+---
+
+- **Code-related Significant Issues:**  
+  - [#423: Implemented WCAG 2.1 Level AA Color Contrast Standards](https://github.com/bounswe/bounswe2025group6/issues/423)  
+    - **PR:** [#424: Mobile – Implement WCAG 2.1 Level AA Color Contrast Standards](https://github.com/bounswe/bounswe2025group6/pull/424)  
+    - Adjusted mobile UI elements to ensure minimum contrast ratios (4.5:1 for normal text, 3:1 for large text).  
+  - **Reviewed Mobile Features for Reliability and Consistency:**  
+    - [#451: Added Comment Report Feature + Updated User Messages](https://github.com/bounswe/bounswe2025group6/pull/451)  
+      Related Issue: [#445 - MOBILE: Implement report for post comments](https://github.com/bounswe/bounswe2025group6/issues/445)  
+    - [#450: MOBILE – Recipe Image Upload and Recipe Report](https://github.com/bounswe/bounswe2025group6/pull/450)  
+      Related Issue: [#447 - MOBILE: Implement Recipe Report and Recipe Image Upload Features](https://github.com/bounswe/bounswe2025group6/issues/447)  
+
+---
+
+- **Non-code-related Significant Issues:**  
+  - [#367: Integrate the W3C Standards & Smart Environments to the User Requirements](https://github.com/bounswe/bounswe2025group6/issues/367)  
+  - [#370: Contributed on the First Draft of New Non-Functional Requirements](https://github.com/bounswe/bounswe2025group6/issues/370)  
+  - [#407: Contributed to Project Plan / Roadmap](https://github.com/bounswe/bounswe2025group6/issues/407)  
+  - [#433: Documented Structure of 451 Milestone 1 Demo](https://github.com/bounswe/bounswe2025group6/issues/433)  
+  - [#406: Created Lab 3 Report](https://github.com/bounswe/bounswe2025group6/issues/406)  
+  - [#404: Created Lab 3 Agenda](https://github.com/bounswe/bounswe2025group6/issues/404)  
+  - [#409: Documented Mobile Subgroup Meeting Notes 1 (451)](https://github.com/bounswe/bounswe2025group6/issues/409)  
+  - [#396: Participated in Customer Meeting 1](https://github.com/bounswe/bounswe2025group6/issues/396)
+
+---
+
+- **Pull Requests Created, Merged, and Reviewed:**  
+  - **Created:**  
+    - [#424: Mobile – Implement WCAG 2.1 Level AA Color Contrast Standards](https://github.com/bounswe/bounswe2025group6/pull/424)  
+  - **Reviewed:**  
+    - [#451: Added Comment Report Feature + Updated User Messages](https://github.com/bounswe/bounswe2025group6/pull/451)  
+    - [#450: MOBILE – Recipe Image Upload and Recipe Report](https://github.com/bounswe/bounswe2025group6/pull/450)  
+  - **Conflicts:**  
+    - Faced minor **merge conflicts** during the review of mobile PRs due to concurrent updates on shared UI components. The conflicts were resolved through direct code comparison and team coordination during the milestone preparation phase.
+
+---
+
+- **Additional Information:**  
+  - Transitioned from **frontend** to **mobile team** to fulfill project needs.  
+  - Reviewed all mobile codes for **consistency, reliability, and accessibility compliance**.  
+  - Helped maintain team alignment by participating in milestone demos and roadmap planning meetings.  
+  - Contributed to overall **wiki organization** and **accessibility documentation** improvements.
+
+
 ## Ahmet Selçuk Ersoy
 
 
