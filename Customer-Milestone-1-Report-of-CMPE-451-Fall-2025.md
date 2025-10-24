@@ -548,4 +548,4 @@ My main coding efforts focused on the admin dashboard system and code review act
     As part of my backend role, I regularly communicated with the frontend and mobile team members regarding the usage of Backend endpoıints. I regularly answered their questions regarding the documentation and clarify any misunderstandings. I also contributed to **user requirements updates**, **requirements finalization before the milestone 1**, and **issue tracking**.
 
 # A pre-release version of your software
-[fithub-v0.0.2-beta](https://github.com/bounswe/bounswe2025group6/releases/tag/v0.0.2-beta)
+[fithub-v0.0.2-beta](https://github.com/bounswe/bounswe2025group6/releases/tag/customer-milestone-1_cmpe451-fall2025)
