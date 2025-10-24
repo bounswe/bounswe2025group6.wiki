@@ -121,10 +121,10 @@ During the demo and subsequent discussion with the customer (professor and TAs),
 
 
 ## List and Status of All Project Deliverables
-- [ ] **Revised SRS** – Updated software requirements specification incorporating initial feedback (addressed in this report)  
-- [ ] **Revised UML Design** – Updated system architecture and class diagrams (addressed in this report)  
-- [ ] **Team Development Policies** – Communication plan, Git branching, and commit policies (addressed in this report)  
-- [ ] **Project Plan** – Updated schedule, milestones, and tasks (addressed in this report)  
+- [x] **Revised SRS** – Updated software requirements specification incorporating initial feedback (addressed in this report)  
+- [x] **Revised UML Design** – Updated system architecture and class diagrams (addressed in this report)  
+- [x] **Team Development Policies** – Communication plan, Git branching, and commit policies (addressed in this report)  
+- [x] **Project Plan** – Updated schedule, milestones, and tasks (addressed in this report)  
 - [x] **Weekly Reports & Meeting Notes** – Documentation of weekly progress and internal meetings (addressed in this report)  
 - [x] **Pre-release Software (v0.x.0-beta)** – Containerized version of web and mobile apps deployed for demo (addressed in this report)  
 
