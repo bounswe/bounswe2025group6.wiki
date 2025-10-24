@@ -439,6 +439,9 @@ My main coding efforts focused on the admin dashboard system and code review act
     - [Issue #385](https://github.com/bounswe/bounswe2025group6/issues/385): Create personal wiki page
     - [Issue #363](https://github.com/bounswe/bounswe2025group6/issues/363): Update the names of the Wiki files
     - [Issue #396](https://github.com/bounswe/bounswe2025group6/issues/396): Attend the customer meeting
+    - Lab contribution related issues created by me: [Issue #342](https://github.com/bounswe/bounswe2025group6/issues/342) 
+    - Weekly effort related issues created by me: [Issue #480](https://github.com/bounswe/bounswe2025group6/issues/480), [Issue #410](https://github.com/bounswe/bounswe2025group6/issues/410), [Issue #386](https://github.com/bounswe/bounswe2025group6/issues/386), [Issue #356](https://github.com/bounswe/bounswe2025group6/issues/356)
+
 
 - **Pull requests that you have created, merged, and reviewed**
     - Created [PR #454](https://github.com/bounswe/bounswe2025group6/pull/454): Mobile user language selection functionality and currency selection.
