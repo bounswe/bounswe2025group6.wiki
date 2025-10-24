@@ -418,7 +418,7 @@ My main coding efforts focused on the admin dashboard system and code review act
     - Reviewed [PR #474](https://github.com/bounswe/bounswe2025group6/pull/474): Review of a PR of Seyit on fixing add recipe image layout.
     - Reviewed [PR #339](https://github.com/bounswe/bounswe2025group6/pull/339): Review of a PR of Celil on moving old code into archive folder.
 
-- **Additional information:**  I did not include my work on documenting lab reports and weekly effort issues here since they would take so much space, even though they are a big part of the project progress.
+- **Additional information:**  I attended all scheduled labs as well as all weekly team and subgroup meetings to stay aligned with project requirements, coordinate progress, and contribute to planning discussions. I did not include my work on documenting lab reports and weekly effort issues here since they would take so much space, even though they are a big part of the project progress.
 
 
 ## Celil Özkan
