@@ -379,20 +379,38 @@ My main coding efforts focused on the admin dashboard system and code review act
 * **Meeting Participation:** Regularly attended weekly team meetings (10.10.2025) and frontend subgroup meetings (10.10.2025) to maintain project coordination and communication.
 
 ## Taha Ensar Kukul
-**Responsibilities:** I was a frontend team member, so my responsibilities to date have been mainly related to the technical and non-technical sides of frontend. I participated to weekly labs, weekly general meetings and frontend subgroup meetings. Other than frontend code, I helped some of my friends with general development issues.
+**Responsibilities:** I was a frontend team member, so my responsibilities to date have been mainly related to the technical and non-technical sides of frontend. I participated in weekly labs, weekly general meetings, and frontend subgroup meetings. Other than frontend code, I helped some of my friends with general development issues.
 
 **Main Contributions:** For this milestone, my main responsibility was adding the multiple language support to the FitHub with the help of Bahadır. I also added the profile preferences such as currency, date format, and language preference. Since I was a newcomer to the group, I also spent more time familiarizing myself with the project and understanding it. I also created the initial general plan for the future of our project.
 
 
 **Code-related Significant Issues:**
+- Issue [#452](https://github.com/bounswe/bounswe2025group6/issues/452) : FRONTEND - Implement Multiple Language Support Setup #452
+- Issue [#453](https://github.com/bounswe/bounswe2025group6/issues/462) : DEVOPS - Docker Compose volume mappings bug
+- Issue [#472](https://github.com/bounswe/bounswe2025group6/issues/472) : FRONTEND - Add Currency Preference and Language preference
+- Issue [#476](https://github.com/bounswe/bounswe2025group6/issues/476) : FRONTEND - Add date format preference selection
+
 
 
 **Non-code-related Significant Issues:**
+- [Lab1 Contribution - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/340)
+- [Create the Initial Draft of the General Plan](https://github.com/bounswe/bounswe2025group6/issues/343)
+- [Write personal weekly report - 22.09.2025 - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/358)
+- [Integrate the W3C Standards & Smart Environments to the user requirements](https://github.com/bounswe/bounswe2025group6/issues/365)
+- [Personal Wiki Update - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/374)
+- [Add Week-2 Weekly Efforts - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/403)
+- [Lab 3 Meeting Notes](https://github.com/bounswe/bounswe2025group6/issues/408)
+- [Add Week 3 report - Taha Ensar Kukul](https://github.com/bounswe/bounswe2025group6/issues/428)
 
 
 **Pull requests that you have created, merged, and reviewed:**
+- [FRONTEND - Implement Multilanguage Support Setup](https://github.com/bounswe/bounswe2025group6/pull/453)
+- [DEVOPS - Docker Compose volume mapping bug fix](https://github.com/bounswe/bounswe2025group6/pull/463)
+- [FRONTEND - Add Currency Preference and Language preference](https://github.com/bounswe/bounswe2025group6/pull/473)
+- [FRONTEND - Add date format preference selection](https://github.com/bounswe/bounswe2025group6/pull/477)
 
 **Code Reviews:**
+- [FRONTEND - Add translations to JSON files for TR-EN](https://github.com/bounswe/bounswe2025group6/pull/461)
 
 **Other Contributions:**
 
