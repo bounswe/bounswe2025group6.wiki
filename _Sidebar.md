@@ -86,6 +86,8 @@
 - [10-13-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TalhaOzdogan)
 - [10-13-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetSelcukErsoy)
 - [10-13-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TahaEnsarKukul)
+- [10-13-AhmetErtugrulHacioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetErtugrulHacioglu)
+
 </details>
 
 <details>
