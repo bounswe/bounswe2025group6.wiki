@@ -78,6 +78,7 @@ Some references:
 - [10-13-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TalhaOzdogan)
 - [10-13-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetSelcukErsoy)
 - [10-13-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TahaEnsarKukul)
+- [10-13-AhmetErtugrulHacioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetErtugrulHacioglu)
 
 ## Additional Meeting Notes
 ### Meeting Notes
@@ -345,6 +346,35 @@ Revised the UML sequence diagrams with Ali.
 - Additional information: Since the names of the issues and the pr's are already explanatory, I did not write additional explanations. Also, other than these issues, I have reviewed several weekly reports and small issues like personal wiki updates.
 
 ## Ahmet Hacıoğlu
+**Responsibilities:** I was a member of the Frontend team, actively contributing to both technical implementation and project coordination. My key responsibilities included participating in frontend subgroup meetings to determine milestone distributions, documenting team decisions, and implementing critical admin functionality. I also took on coordination tasks such as organizing meeting documentation and facilitating milestone planning discussions.
+
+**Main Contributions:** For this milestone, I was primarily responsible for implementing the Admin Report Dashboard and Login System. My work focused on creating a comprehensive administrative interface that allows system administrators to manage and monitor reported content effectively. The dashboard includes authentication mechanisms and reporting visualization capabilities. Additionally, I contributed to requirements analysis by integrating W3C standards and smart environments into user requirements, and participated in drafting new non-functional requirements for the project.
+
+**Code-related Significant Issues:**
+My main coding efforts focused on the admin dashboard system and code review activities:
+- Issue [#458](https://github.com/bounswe/bounswe2025group6/issues/458): [Implement Admin Report Dashboard and Login System] - Main assignment for developing the administrative interface with authentication and reporting capabilities.
+
+**Non-code-related Significant Issues:**
+- Issue [#367](https://github.com/bounswe/bounswe2025group6/issues/367): [Integrate the W3C Standards & Smart Environments to the User Requirements] - Analyzed and integrated web standards and smart environment considerations into the project's user requirements documentation.
+- Issue [#370](https://github.com/bounswe/bounswe2025group6/issues/370): [Contributed on the First Draft of New Non-Functional Requirements] - Participated in defining and documenting new non-functional requirements to enhance the project's technical specifications.
+- Issue [#399](https://github.com/bounswe/bounswe2025group6/issues/399): [Update Personal Wiki Page - Ahmet Ertuğrul Hacıoğlu] - Maintained and updated personal project documentation and progress tracking.
+- Issue [#426](https://github.com/bounswe/bounswe2025group6/issues/426): [Document the meeting notes] - Created comprehensive documentation of team meetings to ensure knowledge sharing and decision tracking.
+- Issue [#407](https://github.com/bounswe/bounswe2025group6/issues/407): [Discussed the plan for each milestone with the team] - Facilitated milestone planning discussions and helped coordinate team efforts across different development phases.
+- Issue [#395](https://github.com/bounswe/bounswe2025group6/issues/395): [Attended frontend subgroup meeting, decided which requirement addition/update will belong to which milestone through semester] - Participated in strategic planning sessions to distribute requirements and tasks across project milestones.
+- Issue [#411](https://github.com/bounswe/bounswe2025group6/issues/411): [Attended frontend subgroup meeting 2, changed milestone implementations according to the discussion on the lab] - Contributed to milestone implementation adjustments based on laboratory feedback and team discussions.
+- Issue [#401](https://github.com/bounswe/bounswe2025group6/issues/401): [Documented frontend subgroup meeting 1] - Created detailed documentation of the first frontend subgroup meeting decisions and action items.
+- Issue [#410](https://github.com/bounswe/bounswe2025group6/issues/410): [Added weekly effort 3] - Maintained weekly progress tracking and effort documentation for project management purposes.
+
+**Pull requests that you have created, merged, and reviewed:**
+- PR [#459](https://github.com/bounswe/bounswe2025group6/pull/459): [Implement Admin Report Dashboard and Login System] - Created and implemented the complete admin dashboard functionality with authentication system.
+
+**Code Reviews:**
+- PR [#440](https://github.com/bounswe/bounswe2025group6/pull/440): [Report button for recipes, forum posts, Q&A] - Reviewed and provided feedback on the reporting functionality implementation to ensure proper integration and user experience.
+
+**Other Contributions:**
+* **Lab Attendance:** Consistently attended Lab 3 (07.10.2025) and Lab 4 (14.10.2025) to stay updated with project requirements and receive feedback.
+* **Team Collaboration:** Worked with Ensar to resolve Docker environment configuration issues, ensuring smooth development environment setup for the team.
+* **Meeting Participation:** Regularly attended weekly team meetings (10.10.2025) and frontend subgroup meetings (10.10.2025) to maintain project coordination and communication.
 
 ## Taha Ensar Kukul
 
