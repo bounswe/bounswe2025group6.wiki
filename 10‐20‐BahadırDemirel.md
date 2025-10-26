@@ -9,6 +9,8 @@
 
 
 ### Code Reviews
+- PR [#493](https://github.com/bounswe/bounswe2025group6/pull/493): [Reviewed interactive rating star system]
+- PR [#494](https://github.com/bounswe/bounswe2025group6/pull/494): [Reviewed updates in ingredients page]
 
 
 ### Other Contributions
