@@ -32,7 +32,7 @@
 ---
 
 ## Updated Requirements
-
+- 1.1.2.5 Registered users shall be able to see the actions of public users or of private users they follow.
 - 1.1.3.2.2 **First version:** Registered users shall be able to browse recipes, nutrition tips, and the local resource directory.  
   **Updated:** Registered users shall be able to browse recipes, forum posts, comments and nutrition tips.
 - 1.1.3.2.7 **First version:** Registered users shall be able to create, edit, and delete personal meal plans.  
