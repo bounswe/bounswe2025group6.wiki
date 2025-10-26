@@ -95,6 +95,7 @@
 
 - [10-20-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90CelilOzkan)
 - [10-20-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90Bahad%C4%B1rDemirel)
+- [10-20-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90TalhaOzdogan)
 
 
 </details>
