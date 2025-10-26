@@ -44,7 +44,7 @@
    - 1.1.2.2 Registered users shall be able to specify food allergies (e.g., nuts, dairy, gluten, shellfish), which the system shall use to filter out incompatible recipes and provide personalized recipe recommendations accordingly.
    - 1.1.2.3 Registered users shall be able to upload, update, and remove their profile photo.  
    - 1.1.2.4 Registered users should be able to change their username and password.  
-   - 1.1.2.5 Registered users shall be able to manage their notification preferences via on/off toggles for different types of email notifications, including when a followed user or dietitian posts new content such as a recipe or comment; when another user bookmarks one of their recipes; when a user rates their recipe; when someone replies to a forum discussion they created; when someone replies to a Q&A post they created; and when a new user follows them.
+   - 1.1.2.5 Registered users shall be able to see the actions of public users or of private users they follow.
    - 1.1.2.6 Registered users shall have the option to set their profile visibility to public or private.
    - 1.1.2.7 Registered users shall have a section in their profile displaying achievements, including the total number of recipes they have created; the average rating across all their recipes; and the total number of bookmarks received for their recipes.
    - 1.1.2.8 Registered users should have the option to display badges (Home Cook, Experienced Home Cook) on their profile.
