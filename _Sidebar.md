@@ -97,6 +97,7 @@
 - [10-20-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90Bahad%C4%B1rDemirel)
 - [10-20-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90TalhaOzdogan)
 - [10-20-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐20‐AliGokcek)
+- [10-20-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90OzgurSavascioglu)
 
 </details>
 
