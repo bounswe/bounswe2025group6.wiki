@@ -100,6 +100,7 @@
 - [10-20-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90OzgurSavascioglu)
 - [10-20-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90SeyitMustafaDemir)
 - [10-20-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90AhmetSelcukErsoy)
+- [10-20-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90MuhammedEkinci)
 </details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
