@@ -146,6 +146,8 @@
   - [Frontend Meeting 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-2-(451))
 # 📂 Mobile Subgroup Meeting Notes
   - [Mobile Meeting 1 (08.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1-(451))
+  - [Mobile Meeting 2 (27.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-2-(27.10.2025))
+
  
 <details>
   <summary><h2>📚 Archives</h2></summary
