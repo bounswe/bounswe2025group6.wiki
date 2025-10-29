@@ -32,7 +32,7 @@
 
 ---
 
-###  Ali (Ahmet - Meal Planner)
+###  Ali (Meal Planner)
 - **Filtered Recipes Page**: Implement advanced recipe filtering according to backend API specifications (1.2.1.3, 1.2.4.5)
 - **Theme Consistency**: Align meal planner page theme with recipes page theme; alternatively, harmonize the design across both pages
 - **Recipe Display Format**: Ensure recipe detail views and listed recipes follow the same format as the main recipes page for consistency
