@@ -1,4 +1,4 @@
-# Lab Meeting 1
+# Meeting Notes (30.10.2025)
 
 Date: 30.10.2025
 
