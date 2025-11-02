@@ -107,6 +107,7 @@
 
 - [10-27-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90OzgurSavascioglu)
 </details>
+- [10-27-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90Bahad%C4%B1rDemirel)</details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
