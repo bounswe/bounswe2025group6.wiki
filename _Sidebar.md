@@ -102,6 +102,9 @@
 - [10-20-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90AhmetSelcukErsoy)
 - [10-20-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90MuhammedEkinci)
 </details>
+<details>
+<summary><strong>10-27 Week 6</strong></summary>
+</details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
