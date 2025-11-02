@@ -106,7 +106,11 @@
 <summary><strong>10-27 Week 6</strong></summary>
 
 - [10-27-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90OzgurSavascioglu)
-- [10-27-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90Bahad%C4%B1rDemirel)</details>
+- [10-27-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90Bahad%C4%B1rDemirel)
+- [10-27-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90AhmetSelcukErsoy)
+
+
+</details>
 
 </details>
 
