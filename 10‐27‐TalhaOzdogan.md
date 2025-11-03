@@ -12,4 +12,4 @@ No Code Review this week
 ### Other Contributions
 - Reviewed Issue [#501](https://github.com/bounswe/bounswe2025group6/issues/501) by Seyit for documenting mobile subgroup meeting
 - Mainly worked on implementing mobile dashboard and finding analytics this week
-- There were no lab due to the national holiday, so couldn't attend
+- Documented my weekly effort [#506](https://github.com/bounswe/bounswe2025group6/issues/506)
