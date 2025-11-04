@@ -13,12 +13,15 @@
 ## Talha Özdoğan
 
 ## Muhammed Ekinci
-
+- Created Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513) 
+- Documented [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) 
 ## Cem Sarpkaya
 
 - Created the lab 5 report and added it to the wiki [#515](https://github.com/bounswe/bounswe2025group6/issues/515)
 
 ## Seyit Mustafa Demir
+
+- Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) - Contributed to  Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
 
 ## Taha Ensar Kukul
 
