@@ -36,6 +36,9 @@
 - Contributed to  Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
 
 ## Taha Ensar Kukul
+- Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
+
 
 ## Bahadir Demirel
 - Discussed and contributed to the MVP report: [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
