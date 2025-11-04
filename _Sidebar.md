@@ -17,6 +17,7 @@
 # 🚀 Project
   - [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
   - [Milestones Roadmap](https://github.com/bounswe/bounswe2025group6/wiki/Milestones-Roadmap)
+  - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
 # 🧱 Diagrams
   - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
   - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram)
