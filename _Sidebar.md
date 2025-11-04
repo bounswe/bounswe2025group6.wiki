@@ -112,6 +112,7 @@
 - [10-27-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐27‐AliGokcek)
 - [10-27-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90TalhaOzdogan)
 - [10-27-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90MuhammedEkinci)
+- [10-27-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90CelilOzkan)
 
 </details>
 
