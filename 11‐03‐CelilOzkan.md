@@ -15,6 +15,8 @@
 
 ### Code Reviews
 - PR [#518](https://github.com/bounswe/bounswe2025group6/pull/518): Özgür added unit tests for the parts he developed, making 100% unit test coverage together with my development, also added an endpoint to get number of recipes to calculate their badge status.
+- PR [#536](https://github.com/bounswe/bounswe2025group6/pull/536): Özgür's add unbookmark endpoint and fix login security
+
 
 ### Other Contributions
 - Reviewed many uncompleted issues and reminded those tasks to assignees and reviewers.
