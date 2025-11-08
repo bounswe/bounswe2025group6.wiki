@@ -120,6 +120,7 @@
 <summary><strong>11-03 Week 7</strong></summary>
 
 - [11-03-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90CelilOzkan)
+- [11-03-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90Bahad%C4%B1rDemirel)
 
 </details>
 </details>
