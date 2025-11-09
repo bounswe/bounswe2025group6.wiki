@@ -124,6 +124,8 @@
 - [11-03-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐03‐AliGokcek)
 - [11-03-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90AhmetSelcukErsoy)
 - [11-03-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90SeyitMustafaDemir)
+- [11‐03‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90OzgurSavascioglu)
+
 </details>
 </details>
 
