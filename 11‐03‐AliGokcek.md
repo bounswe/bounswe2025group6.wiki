@@ -7,6 +7,9 @@
 ### Pull Requests
 - PR #[539](https://github.com/bounswe/bounswe2025group6/pull/539): Meal planner feature of the mobile app is finalized(huge pr).
 
+### Code Reviews
+- Reviewed PR #[542](https://github.com/bounswe/bounswe2025group6/pull/542) by @talhaozdogan
+
 ---
 
 ## 🚧 Blockers/Challenges
