@@ -139,6 +139,7 @@
   - [Lab3 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Report)
   - [Lab4 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Report)
   - [Lab5 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5-Report)
+  - [Lab6 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-6-Report)
 
 
   - [Lab Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Lab-Report-Template)
