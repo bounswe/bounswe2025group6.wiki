@@ -71,4 +71,9 @@ We implemented some unit tests for different pages and also added selenium end-t
 - Issue: https://github.com/bounswe/bounswe2025group6/issues/548
 - Related PR: https://github.com/bounswe/bounswe2025group6/pull/552
 
+**Taha Ensar Kukul:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/545
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/564
+- Description: Selenium setup is completed. Frontend E2E test for authentication using selenium is added. 
+
 
