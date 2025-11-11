@@ -19,7 +19,10 @@
 - Added contribution to [unit test coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
 
 ## Celil Özkan
-- 
+- Explained Backend unit test coverage status to TAs. Discussed about possible tasks to complete. 
+- Contributed to [Lab 6 Report](https://github.com/bounswe/bounswe2025group6/issues/561)
+- Documented (Written Introduction Part) [Backend Unit Test Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
+
 
 ## Talha Özdoğan
 - 
