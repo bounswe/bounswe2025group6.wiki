@@ -32,8 +32,12 @@
 - 
 
 ## Muhammed Ekinci
+- Created Issue [#556](https://github.com/bounswe/bounswe2025group6/issues/556) : Enhance unittests in mobile
+- Created PR [#559](https://github.com/bounswe/bounswe2025group6/pull/559) : Fix and increase coverage of the verify_code_screen and register_screen tests
+- Reviewed PRs [#557](https://github.com/bounswe/bounswe2025group6/pull/557)
+- Reviewed PR: [#554](https://github.com/bounswe/bounswe2025group6/pull/554) 
+- Contributed to the [Unit Test Coverage Document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
 
-- 
 
 ## Cem Sarpkaya
 
