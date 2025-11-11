@@ -9,7 +9,11 @@
 
 ## Ahmet Ertuğrul Hacıoğlu
 
-- 
+- Issue: [#546](https://github.com/bounswe/bounswe2025group6/issues/546) - Implement unit tests for ForgotPasswordPage and ResetPasswordPage
+- Related PR: [#550](https://github.com/bounswe/bounswe2025group6/pull/550) - Unit tests implementation
+- Lab 6 Meeting Notes: [#562](https://github.com/bounswe/bounswe2025group6/issues/562)
+- Reviewed PR [#559](https://github.com/bounswe/bounswe2025group6/pull/559) 
+- Contributed to the [unit test coverage document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage).
 
 ## Özgür Savaşcıoğlu
 - 
