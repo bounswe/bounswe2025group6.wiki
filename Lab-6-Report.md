@@ -16,7 +16,9 @@
 - Contributed to the [unit test coverage document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage).
 
 ## Özgür Savaşcıoğlu
-- 
+- Explained Backend unit test coverage status to TAs. Discussed about possible tasks to complete. 
+- Created the [Lab 6 Report](https://github.com/bounswe/bounswe2025group6/issues/561)
+- Documented (Related PRs part) [Backend Unit Test Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
 
 ## Ahmet Selçuk Ersoy
 - [Added frontend unit tests for DashboardPage and HomePage with testHelpers utilities. Includes tests for component rendering, user interactions, authentication flows, and error handling.](https://github.com/bounswe/bounswe2025group6/pull/549)
