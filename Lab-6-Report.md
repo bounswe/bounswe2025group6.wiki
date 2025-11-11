@@ -49,7 +49,7 @@
 
 ## Cem Sarpkaya
 
-- 
+- Opened the issue, listed the lab tasks, reviewed the final state of the test progress report [#551](https://github.com/bounswe/bounswe2025group6/issues/551)
 
 ## Seyit Mustafa Demir
 - Issue:  Fixed and increased test coverage for profile_screen and recipe card [MOBILE- Enhance profile and recipe card tests ](https://github.com/bounswe/bounswe2025group6/issues/555)
