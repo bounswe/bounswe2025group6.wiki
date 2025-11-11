@@ -22,7 +22,9 @@
 
 ## Ahmet Selçuk Ersoy
 - [Added frontend unit tests for DashboardPage and HomePage with testHelpers utilities. Includes tests for component rendering, user interactions, authentication flows, and error handling.](https://github.com/bounswe/bounswe2025group6/pull/549)
-- Added contribution to [unit test coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
+- Contributed to the [unit test coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
+- Reviewed PR [#559](https://github.com/bounswe/bounswe2025group6/pull/550) 
+- Reviewed PR [#559](https://github.com/bounswe/bounswe2025group6/pull/552) 
 
 ## Celil Özkan
 - Explained Backend unit test coverage status to TAs. Discussed about possible tasks to complete. 
