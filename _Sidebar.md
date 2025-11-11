@@ -250,6 +250,8 @@
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions)
   - [Elicitation Q&A](https://github.com/bounswe/bounswe2025group6/wiki/Elicitation-Questions-&-Answers)
   - [Backend Endpoints (DRAFT)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Endpoints-(Draft))
+  - [Unit Tests Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
+
 
 
 # 👩‍💼 **User Scenarios**  
