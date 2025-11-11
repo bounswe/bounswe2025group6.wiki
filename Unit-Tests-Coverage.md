@@ -36,7 +36,7 @@
 
 Our tests were already adequate and have high coverage (~90 percent). Therefore, in the lab, we focused on old, broken tests after changes were made in CMPE451. We fixed 8 test files, increased their coverage, and added 4 scenario-specific tests. Now, all of our tests are running successfully. Here are the related issues and PRs made during the lab session:
 
-**Ali (@aligokcek1):**
+**Ali:**
 - Issue: https://github.com/bounswe/bounswe2025group6/issues/553
 - Related PR: https://github.com/bounswe/bounswe2025group6/pull/554
 
