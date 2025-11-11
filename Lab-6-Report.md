@@ -12,7 +12,7 @@
 
 ## Ahmet Selçuk Ersoy
 - [Added frontend unit tests for DashboardPage and HomePage with testHelpers utilities. Includes tests for component rendering, user interactions, authentication flows, and error handling.](https://github.com/bounswe/bounswe2025group6/pull/549)
-- Added contribution to tasks
+- Added contribution to [unit test coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
 
 ## Celil Özkan
 - 
