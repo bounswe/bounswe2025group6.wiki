@@ -1,7 +1,11 @@
 # Lab 6 report
 
 ## Ali Gökçek
-- 
+- Mobile: Fixed and increased coverage of login screen tests and forgot password tests. Issue: [#553](https://github.com/bounswe/bounswe2025group6/issues/553), PR: [#554](https://github.com/bounswe/bounswe2025group6/pull/554)
+- Mobile: Fixed meal planner test bug and mock auth service bug. Issue: [#553](https://github.com/bounswe/bounswe2025group6/issues/553), PR: [#554](https://github.com/bounswe/bounswe2025group6/pull/554)
+- Reviewed PR [#559](https://github.com/bounswe/bounswe2025group6/pull/559) 
+- Reviewed PR [#560](https://github.com/bounswe/bounswe2025group6/pull/560)
+- Contributed to the [unit test coverage document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage).
 
 ## Ahmet Ertuğrul Hacıoğlu
 
