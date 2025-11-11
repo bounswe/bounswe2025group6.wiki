@@ -8,3 +8,17 @@
  
 - We need to acknowledge the fact that although we had a strict policy that we write unit tests after updating any part of the code, we couldn’t follow this policy due to insufficient time. Hence we introduced some main PRs introducing main updates to unit tests, such as PR #519. Here you can find our PR template, including some boxes that the assignee also introduced unit tests regarding his updates:
     - https://github.com/bounswe/bounswe2025group6/blob/main/.github/pull_request_template.md
+
+### 451 Unit Test Related PRs
+
+#### Celil (451)
+* [PR 521](https://github.com/bounswe/bounswe2025group6/pull/521): PR related to incorrect assignment of cost per serving field due to user preferred currency. Also included tests regarding ingredients model and serializers, also unit tests for recipes.
+* [PR 519](https://github.com/bounswe/bounswe2025group6/pull/519): One of the most focused and detailed PRs regarding unit tests updates with all changes that are introduced in 451 after.
+
+#### Özgür (451)
+* [BACKEND: Add Unbookmark Endpoint and Fix Login Security](https://github.com/bounswe/bounswe2025group6/pull/536) (PR 536)
+* [BACKEND: Add User Recipe Count Endpoint with Badge System](https://github.com/bounswe/bounswe2025group6/pull/518) (PR 518)
+
+### 352
+* [Integrate Wikidata API and Fix Recipe Rating Systems Inconsistencies](https://github.com/bounswe/bounswe2025group6/pull/240) (PR 240)
+* [Recipe Ratings API Endpoints Implementation](https://github.com/bounswe/bounswe2025group6/pull/232) (PR 232)
