@@ -15,6 +15,9 @@
 * [PR 521](https://github.com/bounswe/bounswe2025group6/pull/521): PR related to incorrect assignment of cost per serving field due to user preferred currency. Also included tests regarding ingredients model and serializers, also unit tests for recipes.
 * [PR 519](https://github.com/bounswe/bounswe2025group6/pull/519): One of the most focused and detailed PRs regarding unit tests updates with all changes that are introduced in 451 after.
 
+### Celil (352)
+* [PR 221](https://github.com/bounswe/bounswe2025group6/pull/221) Adding community forum page posts and comments features and also their unit tests
+
 #### Özgür (451)
 * [BACKEND: Add Unbookmark Endpoint and Fix Login Security](https://github.com/bounswe/bounswe2025group6/pull/536) (PR 536)
 * [BACKEND: Add User Recipe Count Endpoint with Badge System](https://github.com/bounswe/bounswe2025group6/pull/518) (PR 518)
