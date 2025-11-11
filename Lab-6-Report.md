@@ -33,7 +33,11 @@
 
 
 ## Talha Özdoğan
-- 
+- Wrote tests for 4 user scenarios defined in [MVP-Implementation-&-Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning). [Issue #558](https://github.com/bounswe/bounswe2025group6/issues/558).  
+- Updated the mobile tests for new_password_screen to match recent UI and logic changes [Issue #558](https://github.com/bounswe/bounswe2025group6/issues/558).  
+- Contributed to the document [Unit Tests Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage).
+- Opened [PR #560](https://github.com/bounswe/bounswe2025group6/pull/560) to merge all new tests into the main branch.  
+
 
 ## Muhammed Ekinci
 - Created Issue [#556](https://github.com/bounswe/bounswe2025group6/issues/556) : Enhance unittests in mobile
