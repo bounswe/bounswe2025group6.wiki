@@ -45,7 +45,7 @@
 
 ## Seyit Mustafa Demir
 - Issue:  Fixed and increased test coverage for profile_screen and recipe card [MOBILE- Enhance profile and recipe card tests ](https://github.com/bounswe/bounswe2025group6/issues/555)
-- Related PR:https://github.com/bounswe/bounswe2025group6/pull/557
+- Related [PR](https://github.com/bounswe/bounswe2025group6/pull/557)
 - Contributed to the [unit test coverage document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage).
 
 
