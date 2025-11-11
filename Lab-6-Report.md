@@ -60,6 +60,11 @@
 
 ## Taha Ensar Kukul
 
+- Discussed unit tests and e2e tests and how can we use selenium to automate this process with front end team.
+- Issue: Handled the selenium implementation to the frontend. [#545](https://github.com/bounswe/bounswe2025group6/issues/545)
+- Related PR: [#564](https://github.com/bounswe/bounswe2025group6/pull/564)
+- Contributed to the [unit test coverage document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage).
+
 - 
 
 ## Bahadir Demirel
