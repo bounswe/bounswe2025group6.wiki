@@ -27,3 +27,44 @@
 #### Özgür (352)
 * [Integrate Wikidata API and Fix Recipe Rating Systems Inconsistencies](https://github.com/bounswe/bounswe2025group6/pull/240) (PR 240)
 * [Recipe Ratings API Endpoints Implementation](https://github.com/bounswe/bounswe2025group6/pull/232) (PR 232)
+
+# **MOBILE**
+
+Our tests were already adequate and have high coverage (~90 percent). Therefore, in the lab, we focused on old, broken tests after changes were made in CMPE451. We fixed 8 test files, increased their coverage, and added 4 scenario-specific tests. Now, all of our tests are running successfully. Here are the related issues and PRs made during the lab session:
+
+**Ali (@aligokcek1):**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/553
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/554
+
+**Seyit:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/555
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/557
+
+**Muhammed:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/556
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/559
+
+**Talha:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/558
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/560
+
+---
+
+# **FRONTEND**
+
+We implemented some unit tests for different pages and also added selenium end-to-end tests. Here are the related issues and PRs made during the lab session:
+
+**Ahmet Hacıoğlu:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/546
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/550
+
+**Ahmet Selçuk Ersoy:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/547
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/549
+- Description: Frontend unit tests for DashboardPage and HomePage with testHelpers utilities. Includes tests for component rendering, user interactions, authentication flows, and error handling.
+
+**Bahadır:**
+- Issue: https://github.com/bounswe/bounswe2025group6/issues/548
+- Related PR: https://github.com/bounswe/bounswe2025group6/pull/552
+
+
