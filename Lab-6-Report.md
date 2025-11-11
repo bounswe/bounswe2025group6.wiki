@@ -58,6 +58,8 @@
 - Discussed unit tests with front end team and implemented unit tests for these: Email, Login, Register
 - [Issue 548](https://github.com/bounswe/bounswe2025group6/issues/548)
 - [Related PR](https://github.com/bounswe/bounswe2025group6/pull/552)
+- Added contribution to [unit test coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
+
 
 
 ### Participants: 
