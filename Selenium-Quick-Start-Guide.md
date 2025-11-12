@@ -1,8 +1,6 @@
 # Selenium E2E Testing - Quick Start Guide
 
-## 📋 What You've Just Got
-
-I've created a complete Selenium E2E testing framework for your React frontend with:
+## 📋 File Layout
 
 ```
 e2e/
