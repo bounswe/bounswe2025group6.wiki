@@ -19,6 +19,8 @@
   - [Milestones Roadmap](https://github.com/bounswe/bounswe2025group6/wiki/Milestones-Roadmap)
   - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
   - [Unit Tests Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
+  - [Selenium Quick Start Guide](https://github.com/bounswe/bounswe2025group6/wiki/Selenium-Quick-Start-Guide)
+  - [Selenium Testing Guide](https://github.com/bounswe/bounswe2025group6/wiki/Selenium-Testing-Guideline)
 
 # 🧱 Diagrams
   - [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram)
