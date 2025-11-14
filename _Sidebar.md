@@ -133,13 +133,13 @@
 - [11-03-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90MuhammedEkinci)
 
 </details>
-
 <details>
 <summary><strong>11-10 Week 8</strong></summary>
+
 - [11-10-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90Bahad%C4%B1rDemirel)
 
-
 </details>
+
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
