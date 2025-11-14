@@ -1,0 +1,17 @@
+## 📝 Work Completed This Week
+
+### Issues Created
+- Issue [#548](https://github.com/bounswe/bounswe2025group6/issues/548): [Implemented Unit Tests for Email/Login/Register]
+
+### Pull Requests
+- PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552): [Email/Login/Register Unit Tests]
+
+### Code Reviews
+- PR [#564](https://github.com/bounswe/bounswe2025group6/pull/564): [Reviewed Selenium Setup and auth e2e test file ]
+
+### Other Contributions
+- Attended Lab section on 11.11.2025
+---
+
+## 🚧 Blockers/Challenges
+- React
