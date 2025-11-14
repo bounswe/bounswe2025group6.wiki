@@ -2,7 +2,7 @@
 
 ### Issues Created
 - Issue [#548](https://github.com/bounswe/bounswe2025group6/issues/548): [Implemented Unit Tests for Email/Login/Register]
-- Issue [#570](https://github.com/bounswe/bounswe2025group6/issues/570]
+- Issue [#570](https://github.com/bounswe/bounswe2025group6/issues/570): [Week 8 weekly effort track]
 
 
 ### Pull Requests
