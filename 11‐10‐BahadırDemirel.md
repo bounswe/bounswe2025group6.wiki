@@ -2,6 +2,8 @@
 
 ### Issues Created
 - Issue [#548](https://github.com/bounswe/bounswe2025group6/issues/548): [Implemented Unit Tests for Email/Login/Register]
+- Issue [#570](https://github.com/bounswe/bounswe2025group6/issues/570]
+
 
 ### Pull Requests
 - PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552): [Email/Login/Register Unit Tests]
