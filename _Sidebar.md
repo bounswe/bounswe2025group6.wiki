@@ -140,6 +140,7 @@
 - [11-10-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90AhmetSelcukErsoy)
 - [11-10-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐10‐AliGokcek)
 - [11‐10‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90OzgurSavascioglu)
+- [11-10-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90SeyitMustafaDemir)
 
 </details>
 
