@@ -11,9 +11,9 @@
 - [#568](https://github.com/bounswe/bounswe2025group6/pull/568): FRONTEND: Add mock data and fix ingredient pagination and allergens
 
 ### Code Reviews
-- Reviewed PR [#550](https://github.com/bounswe/bounswe2025group6/pull/550)
-- Reviewed PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552)
-- Reviewed PR [#572](https://github.com/bounswe/bounswe2025group6/pull/5272): FRONTEND - Implement Analytics Feature
+- Reviewed PR [#550](https://github.com/bounswe/bounswe2025group6/pull/550): implemented unit tests for ForgotPasswordPage and ResetPasswordPage
+- Reviewed PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552): FRONTEND:Email/Login/Register Unit Tests
+- Reviewed PR [#572](https://github.com/bounswe/bounswe2025group6/pull/572): FRONTEND - Implement Analytics Feature
 
 ### Other Contributions
 - Fixed the database connection issue on the deployed website.
