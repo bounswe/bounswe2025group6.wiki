@@ -143,6 +143,7 @@
 - [11-10-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90SeyitMustafaDemir)
 - [11-10-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90MuhammedEkinci)
 - [11-10-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90TalhaOzdogan)
+- [11-10-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90CelilOzkan)
 </details>
 
 
