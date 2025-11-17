@@ -10,6 +10,7 @@
 - Reviewed [PR #540](https://github.com/bounswe/bounswe2025group6/pull/540) and gave feedback about the things to be updated.
 
 ### Other Contributions
-- Attended lab 6
+- Attended lab 6.
+- Contributed to the [Unit Test Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage) document.
 
 ---
