@@ -14,3 +14,4 @@
 ### Other Contributions
 - Reviewed many uncompleted issues and reminded those tasks to assignees and reviewers.
 - Discussed the second milestone roadmap and tasks to do up to next week. We had ensured that almost every team (with some problems in frontend) has completed their task.
+- This week didn't contributed to many tasks, since we have already finished most of the backend tasks in the previous weeks not to block other teams.
