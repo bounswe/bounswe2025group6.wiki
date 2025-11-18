@@ -8,7 +8,6 @@
 * 1.2.2.2 - Restrict Q&A responses to dietitians (QA for Milestone 3)
 * 1.2.2.6 - I18n support for Q&A (QA for Milestone 3)
 * 1.2.2.7 - Moderation rules documentation (QA for Milestone 3)
-* 1.2.4.9 - Shopping list retailers (not implemented in mobile)
 * 1.2.4.10 - Allergen detection (not covered for mobile)
 * 2.2.10 - Rate limiting
 * 2.2.11 - Failed login attempt limiting
