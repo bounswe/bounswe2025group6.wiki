@@ -1,4 +1,4 @@
-# Lab 6 report
+# Lab 7 report
 
 ## Ali Gökçek
 
