@@ -7,7 +7,7 @@
 ## Ahmet Ertuğrul Hacıoğlu
 - Created Issue: [Lab 7 Report](https://github.com/bounswe/bounswe2025group6/issues/584) 
 - Discussed and contributed to the MVP milestone demo plan.
-- Created demo scenario cases and demo flow in the [Milestone2 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation). [Issue#588](https://github.com/bounswe/bounswe2025group6/issues/588)
+- Created demo scenario cases and demo flow in the [Milestone2 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation) based on [Issue#588](https://github.com/bounswe/bounswe2025group6/issues/588)
 ## Özgür Savaşcıoğlu
 - Reviewed and documented [software requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements) compliance for Milestone 2 deliverables. Analyzed user requirements status, updated requirements documentation, and cataloged pending items in non-covered requirements. [#587](https://github.com/bounswe/bounswe2025group6/issues/587)
   - Added the status of current user requirements to [Status of Current Requirements Document]. (https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
