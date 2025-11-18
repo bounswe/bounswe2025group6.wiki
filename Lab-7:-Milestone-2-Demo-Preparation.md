@@ -114,3 +114,7 @@ Zeynep receives her son's meal plan and wants to make sure he eats better, so sh
 ## Status of software requirements compliance
 
 The project is currently covering all requirements, excluding [the ones listed here](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
+
+Frontend has both dockerfile and .env.
+
+Mobile will create a dockerfile, expected work load (8 hours)
