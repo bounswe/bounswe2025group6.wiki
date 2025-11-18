@@ -41,25 +41,23 @@
 
 ### **1.1.2 Profile Management**
    - 1.1.2.1 Registered users shall be able to view their profile page.      
-   - 1.1.2.2 Registered users shall be able to specify food allergies (e.g., nuts, dairy, gluten, shellfish), which the system shall use to filter out incompatible recipes and provide personalized recipe recommendations accordingly.
-   - 1.1.2.3 Registered users shall be able to upload, update, and remove their profile photo.  
-   - 1.1.2.4 Registered users should be able to change their username and password.  
-   - 1.1.2.5 Registered users shall be able to see the actions of public users or of private users they follow.
-   - 1.1.2.6 Registered users shall have the option to set their profile visibility to public or private.
-   - 1.1.2.7 Registered users shall have a section in their profile displaying achievements, including the total number of recipes they have created; the average rating across all their recipes; and the total number of bookmarks received for their recipes.
-   - 1.1.2.8 Registered users should have the option to display badges (Home Cook, Experienced Home Cook) on their profile.
-   - 1.1.2.9 Registered users shall be able to permanently delete their account through account settings.
-   - 1.1.2.10 Users shall be able to reset their password via email.
-   - 1.1.2.11 Registered users shall have a "Bookmarked Recipes" section in their profile, where they can save and access selected recipes for future reference.
--   1.1.2.12 Registered users shall be able to specify accessibility-related needs/disabilities (e.g. color blindness, blindness, etc.).   
--   1.1.2.13 Registered users shall be able to select their preferred application language(s).    
--   1.1.2.14 Registered users shall be able to select their preferred date format (e.g. DD/MM/YYYY, MM/DD/YYYY).  
--   1.1.2.15 Registered users shall be able to select their preferred number format (e.g. decimal separator, thousands grouping).  
--   1.1.2.16 Registered users shall be able to select their preferred currency.  
--   1.1.2.17 Registered users shall be able to provide their date of birth.  
--   1.1.2.18 Registered users shall be able to provide their nationality, or choose not to disclose it by selecting the “Do not specify” option. 
--   1.1.2.19 Registered users shall be able to report harmful comments (e.g. spam, profanity, harassment). 
--   1.1.2.20 Registered users shall be able to upload images for their recipes.
+   - 1.1.2.2 Registered users shall be able to upload, update, and remove their profile photo.   
+   - 1.1.2.3 Registered users should be able to change their username and password.  
+   - 1.1.2.4 Registered users shall be able to see the actions of other users.
+   - 1.1.2.5 Registered users shall have the option to set their profile visibility to public or private.
+   - 1.1.2.6 Registered users shall have a section in their profile displaying achievements, including the total number of recipes they have created.
+   - 1.1.2.7 Registered users should have the option to display badges (Home Cook, Experienced Home Cook) on their profile.
+   - 1.1.2.8 Registered users shall be able to permanently delete their account through account settings. 
+   - 1.1.2.9 Users shall be able to reset their password via email. 
+   - 1.1.2.10 Registered users shall have a "Bookmarked Recipes" section in their profile, where they can save and access selected recipes for future reference.
+-   1.1.2.11 Registered users shall be able to specify accessibility-related needs/disabilities (e.g. color blindness, blindness, etc.).   
+-   1.1.2.12 Registered users shall be able to select their preferred application language(s).    
+-   1.1.2.13 Registered users shall be able to select their preferred date format (e.g. DD/MM/YYYY, MM/DD/YYYY).  
+-   1.1.2.14 Registered users shall be able to select their preferred currency.  
+-   1.1.2.15 Registered users shall be able to provide their date of birth.  
+-   1.1.2.16 Registered users shall be able to provide their nationality, or choose not to disclose it by selecting the "Do not specify" option. 
+-   1.1.2.17 Registered users shall be able to report harmful comments (e.g. spam, profanity, harassment). 
+-   1.1.2.18 Registered users shall be able to upload images for their recipes.
 
 ### **1.1.3 User Types**
 
@@ -69,19 +67,16 @@
    - 1.1.3.1.3 Non-registered users shall be able to initiate a password reset process by providing their email, which the system shall use to send a secure reset link.
  - #### **1.1.3.2 Registered User**
    - 1.1.3.2.1 Registered users shall inherit all non-registered user requirements.
-   - 1.1.3.2.2 Registered users shall be able to browse recipes , forum posts, comments and nutrition tips.
+   - 1.1.3.2.2 Registered users shall be able to browse recipes , forum posts, comments and nutrition tips. 
    - 1.1.3.2.3 Registered users shall be able to comment on recipes and discussions
-   - 1.1.3.2.4 Registered users shall be able to like recipes.
-   - 1.1.3.2.5 Registered users shall be able to follow/unfollow other registered users.
-   - 1.1.3.2.6 Registered users shall be able to view the meal plans of the users they follow, based on the visibility settings set by the followed user.
-   - 1.1.3.2.7 Registered users shall be able to browse personal meal plans.
-   - 1.1.3.2.8 Registered users shall be able to create, edit, and delete recipes.    
-   - 1.1.3.2.9 Registered users shall be able to bookmark recipes.  
-   - 1.1.3.2.10 Registered users shall be able to rate recipes based on taste and difficulty.  
-   - 1.1.3.2.11 Registered users shall gain the badge of home cook if they provide 5 recipes.
-   - 1.1.3.2.12 Home cooks shall gain the title of experienced home cook if they have uploaded more than 20 recipes. 
-   - 1.1.3.2.13 Registered users shall be able to ask questions on the Q&A page.
-
+   - 1.1.3.2.4 Registered users shall be able to follow/unfollow other registered users.
+   - 1.1.3.2.5 Registered users shall be able to browse personal meal plans.
+   - 1.1.3.2.6 Registered users shall be able to create, edit, and delete recipes.    
+   - 1.1.3.2.7 Registered users shall be able to bookmark recipes.  
+   - 1.1.3.2.8 Registered users shall be able to rate recipes based on taste and difficulty.  
+   - 1.1.3.2.9 Registered users shall gain the badge of home cook if they provide 5 recipes.
+   - 1.1.3.2.10 Home cooks shall gain the title of experienced home cook if they have uploaded more than 20 recipes. 
+   - 1.1.3.2.11 Registered users shall be able to ask questions on the Q&A page. 
   - #### **1.1.3.3 Dietitian**
        - 1.1.3.3.1 Dietitians shall inherit all registered user requirements.
        - 1.1.3.3.2 Dietitians shall upload a verification document for validation of their account. 
@@ -102,8 +97,7 @@
 ### 1.2.1 Budget Grocery Search & Comparison
 
 - **1.2.1.1**: The system shall allow users to compare the prices of grocery products among retailers in an accessible table or list with clear labels and screen-reader support. Comparison data shall use standard formats for sharing across platforms.  
-- **1.2.1.2**: The system shall update and display up-to-date pricing data for each product in the user’s local currency format with clear, accessible labels.  
-- **1.2.1.3**: The system shall allow users to filter search results based on dietary restrictions, preferences, and budget limits, with accessible controls and diverse dietary options.  
+- **1.2.1.2**: The system shall allow users to filter search results based on dietary restrictions, preferences, and budget limits, with accessible controls and diverse dietary options.
 
 ### 1.2.2 Nutrition Education
 - **1.2.2.1**: The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition, using accessible forms that support screen readers and keyboard navigation.  
@@ -112,31 +106,30 @@
 - **1.2.2.4**: The system shall allow registered users to access nutrition tips based on their food allergies, presented in accessible and multilingual formats.  
 - **1.2.2.5**: The system shall store and present nutrition-related content in compliance with WCAG 2.1 AA standards, including text alternatives for non-text content, sufficient contrast, and scalable text.  
 - **1.2.2.6**: The system shall support internationalization (i18n) by displaying nutrition tips and Q&A content in the user’s preferred language and locale-specific formats.  
-- **1.2.2.7**: The system shall provide transparent documentation of moderation rules for Q&A content to ensure fairness and non-discrimination.  
+- **1.2.2.7**: The system shall provide transparent documentation of moderation rules for Q&A content to ensure fairness and non-discrimination. 
 
 ### 1.2.3 Community Recipe Sharing
-- **1.2.3.1**: The system shall provide step-by-step guides for meal preparation for each recipe, formatted for accessibility and multilingual support.  
-- **1.2.3.2**: The system shall display detailed cost breakdowns per serving for each recipe, using the user’s local currency and accessible tables.  
-- **1.2.3.3**: The system shall display detailed ingredient lists for each recipe, including quantities, allergen information, and market-specific prices, with accessible allergen warnings.  
-- **1.2.3.4**: The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty.
-- **1.2.3.5**: The system shall ensure that media are correctly displayed with recipe details, using broadly supported formats.  
-- **1.2.3.6**: The system shall ensure that images and videos are displayed at a high enough quality and within common aspect ratios to appear sharp, undistorted, and smoothly playable on modern devices.  
-- **1.2.3.7**: The system shall ensure that all media assets include descriptive alternative text for accessibility and that a visually appropriate placeholder thumbnail is displayed if a media asset fails to load.  
-- **1.2.3.8**: The system shall provide accessible options for recipe presentation, including text, visual, and audio formats, to support diverse user needs.  
-- **1.2.3.9**: The system shall support activity feeds (based on Activity Streams 2.0) to represent recipe-sharing activities (e.g., uploads, ratings, comments) in a standardized and interoperable format.  
-- **1.2.3.10**: The system shall highlight positive contributions (e.g., recipe quality, constructive comments) through acknowledgments such as badges or reactions, while ensuring moderation against harmful content.  
-- **1.2.3.11**: The system shall provide transparent community guidelines and fair moderation processes to handle harmful behavior such as harassment, spam, or exclusionary practices.  
+- **1.2.3.1**: The system shall display detailed cost breakdowns per serving for each recipe, using the user's local currency and accessible tables.  
+- **1.2.3.2**: The system shall display detailed ingredient lists for each recipe, including quantities, allergen information, and market-specific prices, with accessible allergen warnings.
+- **1.2.3.3**: The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty.
+- **1.2.3.4**: The system shall ensure that media are correctly displayed with recipe details, using broadly supported formats.  
+- **1.2.3.5**: The system shall ensure that images and videos are displayed at a high enough quality and within common aspect ratios to appear sharp, undistorted, and smoothly playable on modern devices.  
+- **1.2.3.6**: The system shall ensure that all media assets include descriptive alternative text for accessibility and that a visually appropriate placeholder thumbnail is displayed if a media asset fails to load.  
+- **1.2.3.7**: The system shall provide accessible options for recipe presentation, including text, visual, and audio formats, to support diverse user needs.  
+- **1.2.3.8**: The system shall support activity feeds (based on Activity Streams 2.0) to represent recipe-sharing activities (e.g., uploads, ratings, comments) in a standardized and interoperable format.  
+- **1.2.3.9**: The system shall highlight positive contributions (e.g., recipe quality, constructive comments) through acknowledgments such as badges or reactions, while ensuring moderation against harmful content.  
+- **1.2.3.10**: The system shall provide transparent community guidelines and fair moderation processes to handle harmful behavior such as harassment, spam, or exclusionary practices.  
 
 ### 1.2.4 Meal Planning
 - **1.2.4.1**: The system shall display random recipes fitting the user’s budget for breakfast, lunch, and dinner, in accessible and local formats.  
-- **1.2.4.2**: The system shall generate meal plans based on user ingredients, using accessible interfaces and fair recipe selection.  
+- **1.2.4.2**: The system shall generate meal plans based on user filters, using accessible interfaces and fair recipe selection.  
 - **1.2.4.3**: The system shall classify recipes by meal tags, with accessible labels and diverse dietary options.  
-- **1.2.4.4**: The system shall display the user’s meal plan accessibly, with text, visual, or audio options.  
+- **1.2.4.4**: The system shall display the user’s meal plan accessibly, with text and visual options.  
 - **1.2.4.5**: The system shall filter meal plans by price and preferences, using accessible controls and fair algorithms.  
 - **1.2.4.6**: The system shall generate shopping lists from meal plans, in accessible and local formats.  
 - **1.2.4.7**: The system shall calculate shopping lists transparently, with accessible and local currency displays.  
 - **1.2.4.8**: The system shall display the total cost of shopping lists accessibly, in local currency.  
-- **1.2.4.9**: The system shall indicate retailers for shopping list items, with accessible links and standard sharing formats.  
+- **1.2.4.9**: The system shall indicate retailers for shopping list items, with accessible links and standard sharing formats. 
 - **1.2.4.10**: The system shall detect allergens and provide accessible warnings, inclusive of diverse needs.  
 - **1.2.4.11**: The system shall prioritize meal plans by cost, preferences, and availability, with fair and transparent criteria.  
 
@@ -167,7 +160,7 @@
 - 2.2.8 The system shall implement session timeout after 30 minutes of inactivity.  
 - 2.2.9 The system shall anonymize or pseudonymize user data when used for analytics or reporting purposes.  
 - 2.2.10 API endpoints shall implement rate limiting (100 requests per hour per user) to prevent abuse.  
-- 2.2.11 Failed login attempts shall be limited to 5 attempts per 15 minutes with temporary account lockout.
+- 2.2.11 Failed login attempts shall be limited to 5 attempts per 15 minutes with temporary account lockout. 
 
 ### **2.3 Usability and Accessibility**  
 - 2.3.1 The system shall be usable by individuals with varying levels of technical expertise, from novice to advanced users.  
