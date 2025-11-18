@@ -2,6 +2,7 @@
 Date: 18.11.2025   
 Location: BM B4   
 Note taker: Talha Özdoğan
+
 Participants:   
 - [x] Ali Gökçek   
 - [x] Ahmet Hacıoğlu   
