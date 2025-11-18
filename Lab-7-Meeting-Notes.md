@@ -17,9 +17,15 @@ Participants:
 - [x] Talha Özdoğan   
 
 ## Agenda   
-
+- Create test/demo data for the MVP.  
+- Build demo scenarios that demonstrates the core functionality.
+- Create demo flow that works on a single shared machine.  
+- Cross-check every item in **“The Software”** requirements and flag gaps with workload estimates for mobile and web.
    
 ## Discussion   
-
+- Test/demo data strategy finalized and documented for all scenarios.  
+- Demo cases developed with realistic, well-populated content across platforms.  
+- Presentation flow adjusted for single-computer demo, highlighting key scenarios.  
+- Status of software requirements compliance reviewed with workload estimates for mobile and web.
    
 ## Action Items   
