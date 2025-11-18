@@ -13,6 +13,9 @@
 ## Talha Özdoğan
 
 ## Muhammed Ekinci
+- Reviewed [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements) in [This Issue](https://github.com/bounswe/bounswe2025group6/issues/587)
+- Documented [Status of Current Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
+- Added draft of  [Milestone-2-Report](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) to the sidebar.
 
 ## Cem Sarpkaya
 
