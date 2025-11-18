@@ -5,6 +5,8 @@
 ## Ahmet Ertuğrul Hacıoğlu
 
 ## Özgür Savaşcıoğlu
+- Reviewed and documented [software requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements) compliance for Milestone 2 deliverables. Analyzed user requirements status, updated requirements documentation, and cataloged pending items in non-covered requirements. [#587](https://github.com/bounswe/bounswe2025group6/issues/587)
+- Added the status of current user requirements to [Status of Current Requirements Document](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
 
 ## Ahmet Selçuk Ersoy
 
