@@ -3,6 +3,7 @@
 ## Ali Gökçek
 - Discussed and contributed to the MVP milestone demo plan.
 - Created demo scenario cases and demo flow in the [Milestone2 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- Created Issue: [Finalize scenarios for the MVP milestone presentation](https://github.com/bounswe/bounswe2025group6/issues/588)
 ## Ahmet Ertuğrul Hacıoğlu
 - Created Issue: [Lab 7 Report](https://github.com/bounswe/bounswe2025group6/issues/584) 
 - Discussed and contributed to the MVP milestone demo plan.
