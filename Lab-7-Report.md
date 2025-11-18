@@ -17,6 +17,9 @@
 - Added the status of current system requirements to [Status of Current Requirements Document](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
 
 ## Celil Özkan
+- Contributed to Lab 7 report by adding these bullet points. [Lab 7 Report](https://github.com/bounswe/bounswe2025group6/issues/584)
+- Added Demo data strategy part and reviewed the document. [Milestone 2 Demo](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation).
+- Populated many recipes, forum posts, and forum comments together with Seyit.
 
 ## Talha Özdoğan
 - Took lab meeting notes. [Issue #585](https://github.com/bounswe/bounswe2025group6/issues/585)
