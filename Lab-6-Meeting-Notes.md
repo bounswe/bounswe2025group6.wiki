@@ -28,12 +28,9 @@ Participants:
 - Standards compliance work prioritized for W3C and WCAG 2.1 AA requirements.
    
 ## Action Items   
-|   | Details | Assignee(s) | Reviewer(s) |                Due | Issue |
-|:--|:--------|:------------|:------------|:-------------------|:------|
-| 1 | Write Unit Tests for Password Reset Pages | Ahmet Hacıoğlu | @e-taha | 11.11.2025 | [[#546](https://github.com/bounswe/bounswe2025group6/issues/546)](https://github.com/bounswe/bounswe2025group6/issues/546) |
-| 2 | Frontend Unit Tests for Dashboard and Home Pages | Selçuk Ersoy | @e-taha | 11.11.2025 | [[#547](https://github.com/bounswe/bounswe2025group6/issues/547)](https://github.com/bounswe/bounswe2025group6/issues/547) |
-| 3 | Implement Selenium E2E Tests | Bahadır Demirel | @e-taha | 11.11.2025 | [[#548](https://github.com/bounswe/bounswe2025group6/issues/548)](https://github.com/bounswe/bounswe2025group6/issues/548) |
-| 4 | Fix Mobile Unit Tests After CMPE451 Changes | Ali Gökçek | Mobile Team | 11.11.2025 | [[#553](https://github.com/bounswe/bounswe2025group6/issues/553)](https://github.com/bounswe/bounswe2025group6/issues/553) |
-| 5 | Update Mobile Test Coverage | Seyit Mustafa Demir | Mobile Team | 11.11.2025 | [[#555](https://github.com/bounswe/bounswe2025group6/issues/555)](https://github.com/bounswe/bounswe2025group6/issues/555) |
-| 6 | Mobile Scenario-Specific Tests | Muhammed Ekinci | Mobile Team | 11.11.2025 | [[#556](https://github.com/bounswe/bounswe2025group6/issues/556)](https://github.com/bounswe/bounswe2025group6/issues/556) |
-| 7 | Complete Mobile Test Suite | Talha Özdoğan | Mobile Team | 11.11.2025 | [[#558](https://github.com/bounswe/bounswe2025group6/issues/558)](https://github.com/bounswe/bounswe2025group6/issues/558) |
+|   | Details | Assignee(s) | Reviewer(s) | Due | Issue |
+|:--|:--------|:------------|:------------|:---|:------|
+| 1 | Finalize scenarios for the MVP milestone presentation | @aligokcek1 @ahmeterthacioglu @talhaozdogan @bahadirdemirel | @talhaozdogan | [18.11.2025] | [[#588](https://github.com/bounswe/bounswe2025group6/issues/588)] |
+| 2 | Data generation for Milestone 2 | @celilozkan @seyitm | @ahmetselcukersoy | [18.11.2025] | [[#586](https://github.com/bounswe/bounswe2025group6/issues/586)] |
+| 3 | Lab 7 Meeting Notes | @talhaozdogan | @seyitm | [18.11.2025] | [[#585](https://github.com/bounswe/bounswe2025group6/issues/585)] |
+| 4 | Write Lab 7 Report | @ahmeterthacioglu | @bahadirdemirel | [18.11.2025] | [[#584](https://github.com/bounswe/bounswe2025group6/issues/584)] |
