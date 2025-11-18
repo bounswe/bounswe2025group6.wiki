@@ -20,7 +20,7 @@ Participants:
 - Create test/demo data for the MVP.  
 - Build demo scenarios that demonstrates the core functionality.
 - Create demo flow that works on a single shared machine.  
-- Cross-check every item in **“The Software”** requirements and flag gaps with workload estimates for mobile and web.
+- Cross-check every item in “The Software” requirements and flag gaps with workload estimates for mobile and web.
    
 ## Discussion   
 - Test/demo data strategy finalized and documented for all scenarios.  
