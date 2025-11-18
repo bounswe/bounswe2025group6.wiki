@@ -1,5 +1,6 @@
 # ⚡ Milestone Reports
  - [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
+ - [Customer Milestone 2 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
 
 # 👥 Team Members
   - [Celil Özkan (Backend)](https://github.com/bounswe/bounswe2025group6/wiki/Celil-%C3%96zkan)
