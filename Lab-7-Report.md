@@ -26,7 +26,6 @@
 ## Muhammed Ekinci
 - Opened [#587](https://github.com/bounswe/bounswe2025group6/issues/587)Reviewed [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
 - Documented [Status of Current Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
-- Added draft of  [Milestone-2-Report](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) to the sidebar.
 - [#586](https://github.com/bounswe/bounswe2025group6/issues/586) Contributed on [Lab-7:-Milestone-2-Demo-Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation) in the area of Status of software requirements compliance 
 ## Cem Sarpkaya
 
