@@ -180,6 +180,7 @@
   - [Lab 4 Meeting Notes (14.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Meeting-Notes)
   - [Lab 5 Meeting Notes (04.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5-Meeting-Notes-(04.11.2025))
   - [Lab 6 Meeting Notes (11.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-6-Meeting-Notes)
+  - [Lab 7 Meeting Notes (18.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7-Meeting-Notes)
 
 
 
