@@ -19,6 +19,9 @@
 
 ## Cem Sarpkaya
 
+- Reviewed the non functional requirements and marked uncovered ones [#587](https://github.com/bounswe/bounswe2025group6/issues/587)
+- Initialized a fresh database for demo presentation [#586](https://github.com/bounswe/bounswe2025group6/issues/586)
+
 ## Seyit Mustafa Demir
 
 ## Bahadir Demirel
