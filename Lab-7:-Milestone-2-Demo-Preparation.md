@@ -36,4 +36,4 @@ All demo cases rely solely on data created through the real user interfaces, ens
 
 ## Status of software requirements compliance
 
-    ...
+    All requirements are covered except [these requirements.](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
