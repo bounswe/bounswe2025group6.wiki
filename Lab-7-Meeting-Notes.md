@@ -27,5 +27,12 @@ Participants:
 - Demo cases developed with realistic, well-populated content across platforms.  
 - Presentation flow adjusted for single-computer demo, highlighting key scenarios.  
 - Status of software requirements compliance reviewed with workload estimates for mobile and web.
-   
+  
+  
 ## Action Items   
+|   | Details | Assignee(s) | Reviewer(s) | Due | Issue |
+|:--|:--------|:------------|:------------|:---|:------|
+| 1 | Finalize scenarios for the MVP milestone presentation | @aligokcek1 @ahmeterthacioglu @talhaozdogan @bahadirdemirel | @talhaozdogan | [18.11.2025] | [[#588](https://github.com/bounswe/bounswe2025group6/issues/588)] |
+| 2 | Data generation for Milestone 2 | @celilozkan @seyitm | @ahmetselcukersoy | [18.11.2025] | [[#586](https://github.com/bounswe/bounswe2025group6/issues/586)] |
+| 3 | Lab 7 Meeting Notes | @talhaozdogan | @seyitm | [18.11.2025] | [[#585](https://github.com/bounswe/bounswe2025group6/issues/585)] |
+| 4 | Write Lab 7 Report | @ahmeterthacioglu | @bahadirdemirel | [18.11.2025] | [[#584](https://github.com/bounswe/bounswe2025group6/issues/584)] |
