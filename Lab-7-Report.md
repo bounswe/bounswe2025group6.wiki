@@ -16,6 +16,9 @@
 ## Celil Özkan
 
 ## Talha Özdoğan
+- Took lab meeting notes. [Issue #585](https://github.com/bounswe/bounswe2025group6/issues/585)
+- Discussed and contributed to the MVP milestone demo plan.
+- Created demo scenario cases and demo flow in the [Milestone2 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 
 ## Muhammed Ekinci
 - Opened [#587](https://github.com/bounswe/bounswe2025group6/issues/587)Reviewed [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
@@ -30,7 +33,8 @@
 ## Seyit Mustafa Demir
 
 ## Bahadir Demirel
-
+- Discussed and contributed to the MVP milestone demo plan.
+- Created demo scenario cases and demo flow in the [Milestone2 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 
 ### Participants: 
 - Celil Özkan 
