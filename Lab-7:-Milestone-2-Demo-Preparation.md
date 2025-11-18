@@ -113,4 +113,4 @@ Zeynep receives her son's meal plan and wants to make sure he eats better, so sh
 
 ## Status of software requirements compliance
 
-All requirements are covered except [these requirements.](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
+The project addresses all requirements, excluding [the ones listed here](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
