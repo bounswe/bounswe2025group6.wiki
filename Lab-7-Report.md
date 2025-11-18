@@ -36,6 +36,10 @@
 - Initialized a fresh database for demo presentation [#586](https://github.com/bounswe/bounswe2025group6/issues/586)
 
 ## Seyit Mustafa Demir
+- Reviewed [Lab meeting](https://github.com/bounswe/bounswe2025group6/issues/585)
+- Generate Data for Milestone 2 with Celil [Data Generation](https://github.com/bounswe/bounswe2025group6/issues/586)
+- Discuss and contribute to the Milestone 2 Demo Plan
+
 
 ## Bahadir Demirel
 - Discussed and contributed to the MVP milestone demo plan.
