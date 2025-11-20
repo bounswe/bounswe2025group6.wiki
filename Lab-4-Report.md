@@ -25,9 +25,8 @@
 - Discussed with frontend team for implementations according to Milestone 1 Demo
 
 ## Celil Özkan
-- Contributed to milestone demo planning and execution. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
-- Contributed to lab 4 report. [issue #434](https://github.com/bounswe/bounswe2025group6/issues/434)
-- Discussed newly implemented backend enpoints and checked the status of frontend and mobile teams related to these endpoints.
+- Contributed to milestone demo planning and execution. Briefly explained what endpoints are completed in terms of backend subgroup and what we can show in the demo. Made suggestions for demo flow such as making user put an image on newly created recipe and reporting a comment that is irrelevant. [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
+- Discussed newly implemented backend endpoints and potential problems regarding if the recipe upload time can take serious time. Checked the status of frontend and mobile teams related to these endpoints. Although mobile team has completed most of their tasks, frontend had some communication problems and distributed the leftover tasks.
 
 ## Talha Özdoğan
 - Contributed to demo planning for the first milestone [issue #433](https://github.com/bounswe/bounswe2025group6/issues/433)
