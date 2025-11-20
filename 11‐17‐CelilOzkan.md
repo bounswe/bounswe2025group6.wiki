@@ -21,6 +21,7 @@
 - PR [#583](https://github.com/bounswe/bounswe2025group6/pull/583): Another broad frontend update introducing bookmarking, following, roles/badges, ingredient translations, service refactors, and major UI restyling. Reviewed with a focus on verifying workflow consistency and page responsiveness; due to its scope, performed practical checks rather than deep modular analysis and approved after confirming stable behavior.
 - PR [#593](https://github.com/bounswe/bounswe2025group6/pull/593): A very large frontend bug-fix and UI improvement package covering profile fields, formatting, component sizing, filters, ingredient dropdown issues, role badges, translation features, and multiple UI modernizations. Since it touched many areas and we were under time pressure, the review focused on checking core functionality, confirming that major regressions were avoided, and ensuring the changes behaved as intended before approving.
 - PR [#602](https://github.com/bounswe/bounswe2025group6/pull/602): Changes regarding the create and delete buttons positions on meal planner page and their colors. Also changed from frontend dynamic fetching to static sending requests to backend
+- PR [#604](https://github.com/bounswe/bounswe2025group6/pull/604): Selcuks UI updates for prettier formats.
 
 ### Other Contributions
 - Final preps for the milestone 2. Fixing bugs. Ensuring task completions. Communication btw teams.
