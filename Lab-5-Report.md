@@ -19,6 +19,7 @@
 ## Celil Özkan
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
 - Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
+Added Part3: Lessons Learned & Mitigation, and Incorporation of Instructor Feedback part. Although instructor feedback part was not a must we wanted share our ideas to respond to given feedbacks using this document.
 
 ## Talha Özdoğan
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
