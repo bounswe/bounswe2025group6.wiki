@@ -8,8 +8,8 @@
 - No new pull request is created this week.
 
 ### Code Reviews
-- PR [#556](https://github.com/bounswe/bounswe2025group6/pull/556): Selçuk's fix regarding base unit.
-- PR [#558](https://github.com/bounswe/bounswe2025group6/pull/558): Selçuk's fix regarding ingredient paginations and allergens.
+- PR [#566](https://github.com/bounswe/bounswe2025group6/pull/566): Selçuk's fix regarding base unit.
+- PR [#568](https://github.com/bounswe/bounswe2025group6/pull/568): Selçuk's fix regarding ingredient paginations and allergens.
 
 ### Other Contributions
 - Reviewed many uncompleted issues and reminded those tasks to assignees and reviewers.
