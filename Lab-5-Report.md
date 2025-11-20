@@ -17,9 +17,9 @@
 - Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 ## Celil Özkan
-- Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- Contributed to MVP Milestone discussion and added some of the parts. Added Part3: Lessons Learned & Mitigation, and Incorporation of Instructor Feedback part. Although instructor feedback part was not a must we wanted to share our ideas to respond to given feedbacks using this document. I also helped to some other parts such as writing average unit test coverage of each subgroup by reporting backend unit tests status. [#513](https://github.com/bounswe/bounswe2025group6/issues/513) & [Document](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
 - Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
-Added Part3: Lessons Learned & Mitigation, and Incorporation of Instructor Feedback part. Although instructor feedback part was not a must we wanted share our ideas to respond to given feedbacks using this document.
+
 
 ## Talha Özdoğan
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
