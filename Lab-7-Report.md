@@ -19,7 +19,7 @@
 ## Celil Özkan
 - Contributed to Lab 7 report by adding these bullet points. [Lab 7 Report](https://github.com/bounswe/bounswe2025group6/issues/584)
 - Added Demo data strategy part and reviewed the document. [Milestone 2 Demo](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation).
-- Populated many recipes, forum posts, and forum comments together with Seyit.
+- Populated many recipes, forum posts, and forum comments together with Seyit. [Data Generation](https://github.com/bounswe/bounswe2025group6/issues/586)
 
 ## Talha Özdoğan
 - Took lab meeting notes. [Issue #585](https://github.com/bounswe/bounswe2025group6/issues/585)
@@ -38,7 +38,7 @@
 ## Seyit Mustafa Demir
 - Reviewed [Lab meeting](https://github.com/bounswe/bounswe2025group6/issues/585)
 - Generate Data for Milestone 2 with Celil [Data Generation](https://github.com/bounswe/bounswe2025group6/issues/586)
-- Discuss and contribute to the Milestone 2 Demo Plan
+- Discuss and contribute to the Milestone 2 Demo Plan 
 
 
 ## Bahadir Demirel
