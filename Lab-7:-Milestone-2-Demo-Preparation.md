@@ -1,120 +1,78 @@
-## Demo data strategy
+## Demo Data Strategy
 
 This section is prepared by **Celil** and **Seyit**. Both are responsible for creating the demo database from a clean, zero-state environment and ensuring all demo accounts, recipes, and community interactions are populated in a consistent and realistic way.
 
-We will begin by fully resetting the database, since previous manual insertions caused inconsistencies (for example, Ali appearing to have two uploaded recipes even though he has none). After resetting, **all demo data will be created through the actual application interfaces**, not through direct database manipulation. This guarantees realistic behavior and consistency across both platforms.
+We will begin by fully resetting the database, since previous manual insertions caused inconsistencies. After resetting, **all demo data will be created through the actual application interfaces**, not through direct database manipulation. This guarantees realistic behavior and consistency across platforms.
 
-Recipe content will be generated manually where appropriate, and expanded using **LLM-assisted generation** to obtain more variety and depth when needed. Every recipe will include complete metadata: ingredients, preparation steps, timing, tags, and difficulty levels. For recipe images, we will either fetch suitable real images or generate missing ones via our LLM image tools, ensuring every recipe has a high-quality visual.
+Recipe content will be generated manually where appropriate, and expanded using **LLM-assisted generation** to obtain variety and depth. Every recipe will include complete metadata: ingredients, preparation steps, timing, tags, difficulty, and ratings. For recipe images, we will use real images or generate missing ones with LLM tools.
 
-All users that appear in the demo will be created through the standard registration flow. These will be real accounts created by team members. During the demo, we will **log into these actual accounts**, rather than switching personas artificially. Their activity (uploaded recipes, comments, upvotes, reports, etc.) will naturally appear under their profiles because it was created through the platform itself.
+All demo users will be created through the standard registration flow, using real accounts created by team members. During the demo, we will **log into the actual accounts**, so all activity (recipes, comments, upvotes, reports, etc.) naturally belongs to the correct profiles.
 
-Community content will be populated realistically: users will comment on posts, upvote and downvote content, report problematic items, and create a small amount of low-quality or spam-like posts to demonstrate moderation behavior. All of this will be done via the UI to ensure clean data consistency and system reliability.
+Community content will be populated realistically: comments, upvotes/downvotes, reports, and a small amount of low-quality content to demonstrate moderation. All of this will be done via the UI to ensure clean data consistency.
 
-By generating all demo data through the application and supplementing missing assets with LLM tools, we will provide a coherent, realistic dataset that accurately represents the system's capabilities and avoids inconsistencies during the final presentation.
+By generating all demo data directly through the application and supplementing missing assets with LLM tools, we will provide a coherent, realistic dataset that accurately represents the system and prevents inconsistencies during the final presentation.
 
 
 # Demo Cases
 
-## Demo Case 1 – Mobile User (Kevin, 20, Erasmus Student in Turkey)
+---
+
+## **Demo Case 1 – Mobile User (Kevin, 20, Erasmus Student in Turkey)**
 
 **Scenario Overview:**  
-Kevin is an Erasmus student living in Turkey. He needs quick meal decisions before a midterm. He uses the mobile app to browse recipes, bookmark one, and generate a meal plan.
+Kevin is an Erasmus student in Turkey. He uses the mobile app to quickly decide on meals before his midterm exam. He interacts with the community, finds a recipe, adds it to his meal plan, and sends the shopping list to his mother.
 
-**Steps:**
-1. Kevin logs into the mobile app.  
+### **Steps**
+1. Kevin logs into the **mobile app**.  
 2. He converts all prices from **TL → USD**.  
-3. He selects the **American date format (MM/DD/YYYY)**.  
+3. He switches to the **American date format (MM/DD/YYYY)**.  
 4. He opens the **Community** page.  
-5. He sees a post saying: *“I shared a recipe!”*  
+5. He sees a post that says: *“I shared a recipe!”*  
 6. He opens the author’s **profile**.  
-7. He likes their recipes, so he **follows** the user.  
-8. He finds the recipe mentioned in the community post.  
-9. He checks the **nutrition score** and **price**.  
+7. He likes their recipes and **follows** them.  
+8. He opens the mentioned recipe: **Grilled Salmon with Asparagus**.  
+9. He checks its **nutrition score** and **price**.  
 10. He **bookmarks** the recipe.  
-11. Because he has a **midterm tomorrow**, he opens the **Meal Planner** to quickly plan his meals.  
+11. Since he has a **midterm tomorrow**, he opens the **Meal Planner**.  
 12. He generates a **random meal plan** for tomorrow.  
-13. He replaces the **dinner** with the bookmarked recipe (an unhealthy fried chicken dish).  
+13. He replaces **dinner** with the **Grilled Salmon with Asparagus** recipe.  
 14. He opens the **Shopping List** generated by the app.  
-15. He **sends the shopping list to his mother**.
+15. He **sends the shopping list to his mother** (Zeynep).
 
 ---
 
-## Demo Case 2 – Web User (Zeynep, 48, Mother)
+## **Demo Case 2 – Web User (Zeynep, 48, Mother)**
 
 **Scenario Overview:**  
-Zeynep receives her son's meal plan and wants to make sure he eats better, so she logs into the web app, evaluates the plan, and builds a healthier version.
+Zeynep receives Kevin’s shopping list. She logs into the web app to review ingredients, translate them as part of her English practice, and then constructs a healthier meal plan for her son. She also explores the recipe creator’s profile to find better options.
 
-**Steps:**
-1. Zeynep receives the plan Kevin shared.  
-2. She logs into the **web app**.  
-3. She opens the shopping list and reviews the **ingredients**.  
-4. She searches the ingredient names in **English**, then translates them into **Turkish**.  
-5. She checks the **nutrition scores** and notices the ingredients are too high in **fat and calories**.  
-6. She opens the **Meal Planner** page.  
-7. Using **nutrition** and **price** filters, she creates a healthier, balanced meal plan.  
-8. She **sends the updated plan back** to Kevin.
-
----
-
-# Demo Plan (Presentation Flow & Key Scenarios)
-
-## 1. Introduction (Presenter)
-- Introduce personas:  
-  - **Kevin** – 20-year-old Erasmus student using the mobile app  
-  - **Zeynep** – 48-year-old mother using the web app  
-- State the goal: demonstrate cross-platform meal planning, recipe discovery, and nutrition-based adjustments.
-
----
-
-## 2. Mobile App Demo (Kevin’s Flow)
-
-### Key Points to Show
-- Login experience  
-- Currency and date format preferences  
-- Community interaction  
-- User profile + follow  
-- Recipe details (nutrition score, price)  
-- Bookmarking  
-- Random meal plan generation  
-- Swapping meals in meal planner 
-- Shopping list generation  
-- Sending the list to a family member
-
-### Demo Flow
-1. Log in as Kevin.  
-2. Show **TL → USD** conversion and American date format.  
-3. Navigate to **Community** → open *“I shared a recipe”* post.  
-4. Open the author’s profile → follow the user.  
-5. Open the recipe → show nutrition + price → bookmark it.  
-6. Open **Meal Planner** → generate a random plan.  
-7. Replace **dinner** with the bookmarked fried chicken recipe.  
-8. Open the **Shopping List** → send to mother.
+### **Steps**
+1. Zeynep receives the shopping list Kevin shared.  
+2. She logs into the **web app**, which she prefers to use in **English** for language practice.  
+3. She opens the **Meal Planner** and adds the recipe **Grilled Salmon with Asparagus** to her plan to examine it more closely.  
+4. She navigates to the **recipe detail page**.  
+5. On the recipe page, she taps the ingredient **“Asparagus”** to view its detailed ingredient page.  
+6. On the ingredient page, she uses the **manual language switch** in the top-right corner to change the ingredient description to **Turkish**.  
+7. After reading the Turkish version, she switches the language back to **English**.  
+8. She uses the **back navigation** to return to the recipe detail page.  
+9. She likes the recipe but wants something different for Kevin, so she **bookmarks** it for later.  
+10. She opens the uploader’s **profile** to browse their other recipes.  
+11. She explores the available recipes.  
+12. She finds a healthier option: **Beef & Vegetable Stir Fry**, which has **more protein** and **less fat**.  
+13. She adds this recipe to the **Meal Planner**.  
+14. She generates the **shopping list** for the new plan.  
+15. She cooks the recipe.  
+16. After cooking, she returns to the recipe detail page.  
+17. She rates the recipe by giving both **Difficulty** and **Taste** ratings.  
+18. She also **follows** the recipe creator.
 
 ---
 
-## 3. Web App Demo (Zeynep’s Flow)
+## Status of Software Requirements Compliance
 
-### Key Points to Show
-- Viewing received meal plans  
-- Ingredient understanding (English → Turkish)  
-- Nutrition evaluation  
-- Adjusting meals with filters  
-- Sending the revised plan
+The project currently covers all requirements, except the ones listed here:  
+https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements
 
-### Demo Flow
-1. Open Kevin’s shopping list.  
-2. Log in as Zeynep.
-3. Review ingredients → translate when needed.  
-4. Check nutrition scores → identify high fat/calories.  
-5. Open **Meal Planner** → use nutrition + price filters.  
-6. Build a healthier plan.  
-7. Send updated plan back to Kevin.
+Frontend includes both a Dockerfile and `.env` file.
 
-
-## Status of software requirements compliance
-
-The project is currently covering all requirements, excluding [the ones listed here](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements)
-
-Frontend has both dockerfile and .env.
-
-Mobile will create a dockerfile, expected work load (8 hours)
+Mobile will create a Dockerfile (estimated workload: **8 hours**).
