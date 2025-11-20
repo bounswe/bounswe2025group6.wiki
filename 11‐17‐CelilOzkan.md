@@ -6,11 +6,13 @@
 - Issue [#589](https://github.com/bounswe/bounswe2025group6/issues/589): Meal planner lacked the ability to exclude allergens. Added the missing allergens filter so recipes containing selected allergens are removed from the results.
 - Issue [#591](https://github.com/bounswe/bounswe2025group6/issues/591): Nutrition filters failed because recipe nutrition fields weren’t populated directly. Implemented logic to fill nutrition fields during recipe creation, enabling correct filtering in the meal planner.
 - Issue [#598](https://github.com/bounswe/bounswe2025group6/issues/598): Added the issue to create weekly effort documentation for each team member.
+- Issue [#599](https://github.com/bounswe/bounswe2025group6/issues/599): Although previosuly I solved a bug regarding that topic, I had only fixed the logic that was not saving anything into db and reading prices from each recipes' ingredients. However even after that fix, we discovered that we saved TRY prices and USD prices as just numbers into db column named cost_per_serving, hence later filtering logic was buggy, since it assumes all in USD. This issue fixed that, and saves anything into DB in USD, gives any information from backend to frontend in prefered currency.
 
 ### Pull Requests
 - PR [#580](https://github.com/bounswe/bounswe2025group6/pull/580): Meal planner always returned USD prices due to missing user context. Updated the endpoint to access the user's preferred currency, enabling correct USD/TRY cost retrieval.
 - PR [#590](https://github.com/bounswe/bounswe2025group6/pull/590): Meal planner was missing an allergen exclusion option. Added the allergens filter so recipes containing specified allergens are removed.
 - PR [#595](https://github.com/bounswe/bounswe2025group6/pull/595): Nutrition filtering on the meal planner didn’t work because recipe nutrition fields weren’t populated. Implemented logic to fill these fields during recipe creation so meal planner filters operate correctly.
+- PR [#600](https://github.com/bounswe/bounswe2025group6/pull/600): As details explained above, we save into DB anything in USD, and show anything in prefered currency.
 
 ### Code Reviews
 - PR [#566](https://github.com/bounswe/bounswe2025group6/pull/566): Ingredient base unit, price, and nutrition display fixes on the frontend. Verified calculations, currency handling, and display logic; changes were straightforward and functioned properly during review.
