@@ -27,10 +27,9 @@
 - Reviewed PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552) 
 
 ## Celil Özkan
-- Explained Backend unit test coverage status to TAs. Discussed about possible tasks to complete. 
-- Contributed to [Lab 6 Report](https://github.com/bounswe/bounswe2025group6/issues/561)
-- Documented (Written Introduction Part) [Backend Unit Test Coverage](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
-
+- Explained the backend unit test coverage status to the TAs and clarified that we cannot write additional unit tests since we already opened an issue about this after the professor’s lecture and have completed the required tests. Discussed possible tasks for this lab and concluded that we can prepare documentation regarding this situation. Document given in the 3rd bullet point.
+- Discussed grading approaches and suggestions for future grading during the lecture by talking with the TAs. Proposed possible new methods such as peer grading; although it can be exploited, a normalization factor could be applied.
+- Written the brief introduction part and Celil’s PRs related to unit tests on our test coverage document. [Unit Test Coverage Document](https://github.com/bounswe/bounswe2025group6/wiki/Unit-Tests-Coverage)
 
 ## Talha Özdoğan
 - Wrote tests for 4 user scenarios defined in [MVP-Implementation-&-Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning). [Issue #558](https://github.com/bounswe/bounswe2025group6/issues/558).  
