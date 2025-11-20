@@ -7,6 +7,8 @@
 - Documented [Lab 5 meeting notes](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5-Meeting-Notes-(04.11.2025))
 
 ## Ahmet Ertuğrul Hacıoğlu
+- Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 ## Özgür Savaşcıoğlu
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
