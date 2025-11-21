@@ -29,9 +29,6 @@
 - Updated the Meal Planner feature (undertook this task beyond original responsibilities).
 - Implemented Bookmark and Following functionality (undertook this task beyond original responsibilities).
 - Collaborated with the Backend team to identify and fix bugs related to meal planner costs and nutrition filtering.
-
----
-
-## 🚧 Blockers/Challenges
 - Detected a bug regarding incorrect Meal Planner cost responses from the backend (Resolved quickly with Celil).
 - Detected a bug where Meal Planner filtering was not working correctly for nutritions (Resolved quickly with Celil).
+
