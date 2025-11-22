@@ -156,6 +156,7 @@
 - [11-17-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90Bahad%C4%B1rDemirel)
 - [11-17-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90AhmetSelcukErsoy)
 - [11‐17‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90OzgurSavascioglu)
+- [11‐17‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐17‐AliGokcek)
 
 </details>
 
