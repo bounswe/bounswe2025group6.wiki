@@ -22,6 +22,8 @@
 - PR [#593](https://github.com/bounswe/bounswe2025group6/pull/593): A very large frontend bug-fix and UI improvement package covering profile fields, formatting, component sizing, filters, ingredient dropdown issues, role badges, translation features, and multiple UI modernizations. Since it touched many areas and we were under time pressure, the review focused on checking core functionality, confirming that major regressions were avoided, and ensuring the changes behaved as intended before approving.
 - PR [#602](https://github.com/bounswe/bounswe2025group6/pull/602): Changes regarding the create and delete buttons positions on meal planner page and their colors. Also changed from frontend dynamic fetching to static sending requests to backend
 - PR [#604](https://github.com/bounswe/bounswe2025group6/pull/604): Selcuks UI updates for prettier formats.
+- PR [#606](https://github.com/bounswe/bounswe2025group6/pull/606): Enhancing already developed unit tests, and also introduing integration test by Özgür.
+- PR [#612](https://github.com/bounswe/bounswe2025group6/pull/612): Fix regarding the issue of showing user and its id, and not showing username, due to misfetching of frontend. Handled by Selçuk.
 
 ### Other Contributions
 - Final preps for the milestone 2. Fixing bugs. Ensuring task completions. Communication btw teams.
