@@ -1,7 +1,7 @@
 ## 📝 Work Completed This Week
 
 ### Issues Created
-
+- Issue [#609](https://github.com/bounswe/bounswe2025group6/issues/609): [Entered mock data for Milestone 2 and tracked teammates.]
 
 ### Pull Requests
 
