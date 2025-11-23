@@ -20,5 +20,6 @@
 ### Other Contributions
 - Participated in Lab 7
 - Participated in Meeting 5
+- Contributed to the demo data preparation [Issue #609](https://github.com/bounswe/bounswe2025group6/issues/609)
 
 ---
