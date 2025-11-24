@@ -15,4 +15,5 @@
 
 ### Other Contributions
 - Attended weekly lab hours  
+- Participated meeting 5
 - Contributed to documentation of [Lab-7: Milestone-2 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7:-Milestone-2-Demo-Preparation), specifically the Software Requirements section  
