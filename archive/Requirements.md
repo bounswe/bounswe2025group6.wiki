@@ -75,7 +75,7 @@
    - 1.1.3.2.7 Registered users shall be able to bookmark recipes.  
    - 1.1.3.2.8 Registered users shall be able to rate recipes based on taste and difficulty.  
    - 1.1.3.2.9 Registered users shall gain the badge of home cook if they provide 5 recipes.
-   - 1.1.3.2.10 Home cooks shall gain the title of experienced home cook if they have uploaded more than 20 recipes. 
+   - 1.1.3.2.10 Home cooks shall gain the title of experienced home cook if they have uploaded more than 10 recipes. 
    - 1.1.3.2.11 Registered users shall be able to ask questions on the Q&A page. 
   - #### **1.1.3.3 Dietitian**
        - 1.1.3.3.1 Dietitians shall inherit all registered user requirements.
