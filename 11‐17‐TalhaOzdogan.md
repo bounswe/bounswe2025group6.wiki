@@ -15,7 +15,7 @@
 - [PR #597](https://github.com/bounswe/bounswe2025group6/pull/597): PR for localizing ingredient units in the Upload Recipe, Recipe Detail, and Meal Planner screens according to user language preferences.
 
 ### Code Reviews
-- Reviewed [PR #619](https://github.com/bounswe/bounswe2025group6/pull/597) by @seyitm for fixing the pagination issue and filters in the discover recipes page in the mobile app.
+- Reviewed [PR #619](https://github.com/bounswe/bounswe2025group6/pull/619) by @seyitm for fixing the pagination issue and filters in the discover recipes page in the mobile app.
 
 ### Other Contributions
 - Participated in Lab 7
