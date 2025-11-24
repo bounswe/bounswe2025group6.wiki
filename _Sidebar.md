@@ -159,7 +159,7 @@
 - [11‐17‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐17‐AliGokcek)
 - [11‐17‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90TalhaOzdogan)
 - [11-17-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90SeyitMustafaDemir)
-
+- [11-17-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90MuhammedEkinci)
 </details>
 
 
