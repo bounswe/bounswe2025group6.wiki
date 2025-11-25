@@ -187,6 +187,8 @@
 
 # 👨‍🏫 Customer Meeting Notes
   - [Customer Meeting Notes 1 (10.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-1)
+  - [Customer Meeting Notes 2 (MVP) (25.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-2-(MVP-presentation))
+
 
 # 🧪 Lab Meeting Notes
   - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
