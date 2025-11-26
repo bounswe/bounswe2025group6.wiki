@@ -35,5 +35,7 @@ Participants:
 9.  **Fitness should be the priority, but "yummy" shouldn't be hindered.** (Feedback for final milestone).
 10. **It should be focused on finding truly healthy and beautiful meals easily.**
 11. **Golden info under the recipe, about recipes.** (e.g., "Blueberries contain plenty of antioxidants" comment under a recipe which contains blueberries.)
-
+12. **Liked theatrical presentation much** it should be in the final presentation as well
+13. **Maybe meals should be realistic with the scenario** "awokado toast" for zeynep teyze..
+14. **Ingredients prices per portion is cool feature** it can be improved by maybe let user to choose the number of portion.
 ...and more
