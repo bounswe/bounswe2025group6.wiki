@@ -38,4 +38,5 @@ Participants:
 12. **Liked theatrical presentation much** it should be in the final presentation as well
 13. **Maybe meals should be realistic with the scenario** "awokado toast" for zeynep teyze..
 14. **Ingredients prices per portion is cool feature** it can be improved by maybe let user to choose the number of portion.
-...and more
+15. **Schema org recipe standard** can be implemented so that the system becomes more standardized and also quality mock recipes can be found easily in this way.
+16. In addition to allergens, **info tags in the recipe detail screen such as Omega 3 rich and High Protein can also be added as filters** in the meal planner.
