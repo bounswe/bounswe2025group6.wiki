@@ -696,6 +696,162 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 
 **Conflicts and Resolutions:**
 Aligning the "Discover Recipes" page filtering logic with the backend API was the most challenging part of this milestone. The pagination flow initially conflicted with how the filters were applied, causing data inconsistencies. To resolve this, I had to refactor the frontend logic and communicate frequently with the backend team to ensure our query parameters matched their expectations perfectly.
+
+---
+
+
+### Celil Özkan
+#### **Responsibilities**
+I continued working as a core member of the backend team together with Özgür. Throughout this milestone interval, I was responsible for **implementing and maintaining backend functionalities**, **fixing logic-level bugs**, **improving endpoint correctness**, and **ensuring unit test completeness across recipes and ingredients**. Beyond backend development, I took an active role in **planning the second milestone roadmap**, **monitoring team progress**, and **ensuring alignment across subgroups**. I also consistently **reviewed pending issues**, **guided teammates on missing tasks**, and **supported documentation efforts** such as milestone deliverables, weekly efforts, and unit test coverage summaries.
+
+#### **Main contributions**
+During this interval, I focused **heavily on strengthening backend functionality and stability**. I **implemented and also made many improvements to the meal planner endpoint**, including **allergen exclusion filter** so that the user can select non-allergenic recipes, **correct currency and pricing for recipes** handling using the preferred currency of the user so that all the recipe and ingredient prices are returned correctly, and **nutrition-based filtering** such as carb, fat, protein and calories, all of which were required for Milestone 2 correctness. I fixed several critical backend bugs involving **preferred currency** of the user, **cost-per-serving logic** for recipes, where we had problems regarding the correct fetching of the preferred currency and also some problems regarding both USD and TRY based saving into DB which caused many problems and then returned to only USD based saving of prices into DB, **analytics endpoint soft-delete** behavior which was caused since we use soft delete although a recipe or comment deletion occured we couldn't track it correctly, now checks deleted on column of them. Also, **recipe nutrition population** (carbs, protein, fat, calories) via LLM generated content, ensured their correctness and coherency across many ingredients, we didn't use any API or data scraping since we are directed in LLM mock data generation approach. I also introduced **comprehensive unit tests** for recipes and ingredients, including **all possible endpoints** from backend for apps recipes and ingredients, which together with contributions from Özgür, brought backend test coverage close to **100%**.
+
+In addition, I created and maintained multiple non-code deliverables such as **meeting notes**, **weekly efforts**, **Lab reports**, **milestone planning documentation**, **MVP reports**, and **demo preparation documents**. I also **prepared mock data and cleaned the database** for Milestone 2, populated recipes and forum content in the production environment, and coordinated issue follow-ups and milestone readiness checks.
+
+#### **Significant Issues**  
+##### **Code-related**
+
+1. **[BACKEND - Implement market based pricing for recipes]**[[Issue #419]](https://github.com/bounswe/bounswe2025group6/issues/419):
+
+Implemented market-based pricing by extending the Ingredient model with price fields for A101, Migros, BIM, and Şok. The main challenge was handling ingredients used with inconsistent units (e.g., g, kg, tbsp, pieces, ml, cups). I solved this by grouping units into solids and liquids, defining a base unit and base quantity for each ingredient, and building a conversion system that normalizes any recipe unit to the ingredient’s base unit.
+
+Recipe price is now calculated dynamically as:
+(recipe_amount / ingredient_base_quantity) × base_price,
+then aggregated for all four markets, also returning the cheapest market price.
+
+
+2. **[BACKEND - Implement Meal Planner endpoints]** [[Issue #420]](https://github.com/bounswe/bounswe2025group6/issues/420)
+
+Implemented the Meal Planner GET endpoint, enabling the Meal Planner page to return one recipe per meal (breakfast, lunch, dinner — at least one required).
+The endpoint supports multiple filters such as allergens, nutrient limits (carbs, protein, fat, calories), cost, and preparation time.
+
+After selecting the recipes, the endpoint generates a shopping list, summarizing ingredient quantities, total costs for all four markets, and identifying the best (cheapest) market.
+
+The Meal Planner now serves as a single place for users to get optimized meal suggestions with full nutritional and pricing breakdown.
+
+3. **[BACKEND - Implement ingredients nutrion info]** [[Issue #483]](https://github.com/bounswe/bounswe2025group6/issues/483)
+
+Added carbohydrate, protein, and fat fields to the Ingredient model and implemented automatic nutrition calculation for recipes. Nutrition logic uses the same unit-normalization approach as pricing: every amount is converted to the ingredient’s base unit, and nutrition scales proportionally.
+
+This allows recipe nutritional values to be computed accurately even when ingredients appear in different units (g, tbsp, ml, pieces). All totals now update automatically and appear in recipe responses.
+
+
+##### **Non-code-related**
+
+1. **[Prepare clean dataset and demo data]**[[Issue #586]](https://github.com/bounswe/bounswe2025group6/issues/586)
+
+Created consistent and diverse example datasets, including recipes and forum objects, and coordinated mock data preparation for the milestone.
+
+2. **[Backend tests coverage documentation]**[[Issue #551]](https://github.com/bounswe/bounswe2025group6/issues/551)
+
+Contributed to documentation describing the completed unit tests and explaining why no additional tests were necessary. Discussed with TAs potential grading strategies based on normalized peer points, issue resolution times, and code contribution amounts. Provided a detailed explanation of the feedback we received from the Lecturer regarding unit tests during the lecture. We also highlighted that we already had nearly 100% coverage for the endpoints developed in 352; however, due to many recent changes, we only updated the existing tests.
+
+3. **[Weekly efforts work]**[[Issue #598]](https://github.com/bounswe/bounswe2025group6/issues/598)
+
+Contributed to writing weekly efforts week 9, ensuring all teammates submitted updates and maintaining consistency.
+
+#### **Pull requests that I have created, merged, or reviewed**
+##### **Created / Merged PRs**
+
+- **Created:**[[PR #471]](https://github.com/bounswe/bounswe2025group6/pull/471)
+Removed the default DRF throttle rate for production because it was blocking normal user activity and causing request failures.
+
+- **Created:**[[PR #488]](https://github.com/bounswe/bounswe2025group6/pull/488)
+Added the initial Meal Planner GET endpoint, supporting core filtering (nutrients, cost, time, allergens) and returning one recipe per meal type.
+
+- **Created:**[[PR #504]](https://github.com/bounswe/bounswe2025group6/pull/504)
+Resolved a merge mistake that caused inconsistencies in main, restoring the correct backend state.
+
+- **Created:**[[PR #519]](https://github.com/bounswe/bounswe2025group6/pull/519)
+Added full unit test coverage for recipes and ingredients, verifying price calculations, nutrition aggregation, and dietary/measurement logic.
+
+- **Created:**[[PR #521]](https://github.com/bounswe/bounswe2025group6/pull/521)
+Corrected the calculation so cost-per-serving respects the user’s preferred currency and does not mix USD/TRY at storage time.
+
+- **Created:**[[PR #533]](https://github.com/bounswe/bounswe2025group6/pull/533)
+Updated the analytics endpoint to correctly include soft-deleted objects, fixing inaccurate usage statistics.
+
+- **Created:**[[PR #580]](https://github.com/bounswe/bounswe2025group6/pull/580)
+Added dynamic currency conversion for the Meal Planner so prices return in USD or TRY based on user preference.
+
+- **Created:**[[PR #590]](https://github.com/bounswe/bounswe2025group6/pull/590)
+Implemented allergen filtering so users can exclude recipes containing specific allergens.
+
+- **Created:**[[PR #595]](https://github.com/bounswe/bounswe2025group6/pull/595)
+Added automatic nutrition aggregation for recipes, enabling filtering by carbs, protein, fat, and calories.
+
+- **Created:**[[PR #600]](https://github.com/bounswe/bounswe2025group6/pull/600)
+Standardized all ingredient and recipe cost storage to USD and ensured consistent conversion when returning values to the user.
+
+##### **Reviewed PRs**
+
+- **Reviewed:**[[PR #496]](https://github.com/bounswe/bounswe2025group6/pull/496)
+Reviewed updates to RecipeRatingSerializer and new dietitian health ratings logic. Checked correctness of serializer changes and data handling.
+
+- **Reviewed:**[[PR #500]](https://github.com/bounswe/bounswe2025group6/pull/500)
+Reviewed backend fix for dietitian health rating calculation. Verified accuracy and documentation updates.
+
+- **Reviewed:**[[PR #518]](https://github.com/bounswe/bounswe2025group6/pull/518)
+Reviewed user recipe count endpoint and badge logic. Confirmed badge assignments were calculated correctly.
+
+- **Reviewed:**[[PR #536]](https://github.com/bounswe/bounswe2025group6/pull/536)
+Reviewed backend endpoint for unbookmarking and login security fixes. Verified security improvements and correct functionality.
+
+- **Reviewed:**[[PR #566]](https://github.com/bounswe/bounswe2025group6/pull/566)
+Reviewed fixes to ingredient base unit and price display. Checked calculations and unit consistency.
+
+- **Reviewed:**[[PR #568]](https://github.com/bounswe/bounswe2025group6/pull/568)
+Reviewed mock data additions and frontend fixes for ingredient pagination and allergen display. Ensured functionality worked as intended.
+
+- **Reviewed:**[[PR #579]](https://github.com/bounswe/bounswe2025group6/pull/579)
+Reviewed fixes for allergen display and filter buttons. Confirmed correct behavior and visual consistency.
+
+- **Reviewed:**[[PR #583]](https://github.com/bounswe/bounswe2025group6/pull/583)
+Reviewed profile and community page refresh. Verified layout, component styling, and interactivity improvements.
+
+- **Reviewed:**[[PR #593]](https://github.com/bounswe/bounswe2025group6/pull/593)
+Reviewed multiple high-priority frontend bug fixes, ensuring all critical issues were resolved and UI remained stable.
+
+- **Reviewed:**[[PR #602]](https://github.com/bounswe/bounswe2025group6/pull/602)
+Reviewed changes switching meal planner filtering to static mode. Confirmed filters work correctly with backend integration.
+
+- **Reviewed:**[[PR #604]](https://github.com/bounswe/bounswe2025group6/pull/604)
+Reviewed dashboard and analytics frontend improvements. Checked for correct visualization, responsive layout, and functionality.
+
+- **Reviewed:**[[PR #606]](https://github.com/bounswe/bounswe2025group6/pull/606)
+Reviewed backend testing and documentation improvements. Verified tests were complete and coverage updates were accurate.
+
+- **Reviewed:**[[PR #612]](https://github.com/bounswe/bounswe2025group6/pull/612)
+Reviewed medium-priority frontend bug fixes for UI/UX consistency. Ensured changes align with design and do not break other features.
+
+- **Reviewed:**[[PR #634]](https://github.com/bounswe/bounswe2025group6/pull/634)
+Reviewed frontend test and UI hotfixes. Verified that urgent issues were fixed and all changes passed tests.
+
+##### **Conflicts**
+
+Since we were only 2 people with Özgür and developed in our own times, no major merge conflicts occurred. Minor inconsistencies such as outdated branches or dependency mismatches were resolved through communication via WP and merging with updated main before final merge. Since we had clear task division and communicated frequently, no significant conflicts arose and handled everything with basically merging the latest version of main before starting to develop a new feature and also before creating a PR (which was almost never needed since we communicated frequently and divided tasks into non-overlapping time slots).
+
+#### **Additional Information**
+
+- I contributed extensively to non-development tasks during this milestone interval. These included:
+
+    - Writing portions of Lab 5: MVP Implementation & Planning, including the Lessons Learned, mitigation strategies, and instructor feedback sections.
+
+    - Preparing backend summaries for the unit test coverage documentation and communicating test status to TAs. Also, possible grading actions for the lecture, such as peer grading based on normalized points from team members, also looking at the average issue closing times and code contribution amounts besides deatiled issue and PR descriptions. Also suggested we can check the comments on some of the issues to track if another person besides the assignee and reviewer contributed to the solution.
+
+    - Drafting and reviewing Milestone 2 Demo Preparation content and documenting the demo data strategy.
+
+    - Populating production and demo databases with recipes, comments, ratings, and forum posts; coordinating automated recipe population using internal scripts.
+
+- Continuously monitoring team progress, reminding assignees about pending tasks, organizing milestone work, and ensuring all backend development was completed early enough to unblock other teams.
+
+- Supporting cross-team communication and making sure the backend remained stable and ready for Milestone 2.
+
+- Additionally, I served as one of the presenters for Milestone 2 together with Talha. I prepared and played the role of Zeynep Türker (Kevin Türker’s mother) in the demo scenario. I wrote the character script, acted as a real end-user receiving a recipe list and shopping list from Kevin, explored and commented on recipes, and demonstrated the newly added features through natural user interactions instead of announcing them as scripted items. This helped showcase the system in a fluent, realistic, and story-driven way during the presentation.
+
+---
+
 ### Özgür Savaşcıoğlu
 **Responsibilities:** I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
 
