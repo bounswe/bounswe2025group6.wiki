@@ -415,18 +415,61 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 #### Backend Unit Tests  
 **Coverage:** ~80% coverage (Django test framework)
 
-**Key Test Categories:**
-- **Model Validation**: User models, recipe models, ingredient relationships
-- **API Endpoints**: Request/response validation, authentication, filtering
-- **Business Logic**: Pricing calculations, nutritional data generation, multi-market integration
-- **Security Features**: JWT token handling, permissions, rate limiting
+**Test Statistics:**
+- **Total Test Files**: 15+
+- **Total Test Cases**: 400+ 
+- **Total Integration Tests**: 50+ (across 3 dedicated integration test files)
 
-**Recent Enhancements:**
-- [[PR #519](https://github.com/bounswe/bounswe2025group6/pull/519)](https://github.com/bounswe/bounswe2025group6/pull/519): Comprehensive unit test updates covering all 451 milestone changes
-- [[PR #521](https://github.com/bounswe/bounswe2025group6/pull/521)](https://github.com/bounswe/bounswe2025group6/pull/521): Tests for cost per serving calculations and currency preferences
-- [[PR #536](https://github.com/bounswe/bounswe2025group6/pull/536)](https://github.com/bounswe/bounswe2025group6/pull/536): Bookmark endpoints and login security tests
+**Comprehensive Test Coverage by App:**
 
-**Rationale:** Backend tests ensure API reliability, data integrity, and business rule enforcement across all endpoints.
+**API App (150+ test cases):**
+- **Models (40+ tests)**: PasswordResetCode, PasswordResetToken, LoginAttempt, HealthRating, Dietitian, RecipeRating, RegisteredUser
+- **Serializers (30+ tests)**: UserRegistration, Login, Password Reset, HealthRating, RegisteredUser validation
+- **Views (50+ tests)**: Authentication endpoints, user profile management, health rating permissions, email verification
+- **Additional (30+ tests)**: API endpoint integration, rating workflows, unbookmark functionality
+
+**Recipes App (100+ test cases):**
+- **Recipe Model (30+ tests)**: Creation, validation, cost calculation, nutrition calculation, allergen aggregation, soft deletion
+- **Recipe ViewSet (20+ tests)**: CRUD operations, meal planner filtering, pagination, authentication
+- **Recipe Serializers (15+ tests)**: List, detail, create, and update serialization with proper field inclusion
+- **Recipe Ingredients (15+ tests)**: Ingredient relationships, unit conversions, cost/nutrition calculations
+- **Supporting Models**: Recipe allergens, dietary info, likes, recipe count with badge system
+
+**Ingredients App (40+ test cases):**
+- **Ingredient Model (25+ tests)**: Unit conversions (kg↔g, l↔ml), nutrition calculations, multi-market pricing, currency conversion (USD↔TRY)
+- **Ingredient Serializers (10+ tests)**: Field serialization, nutrition info, price calculations, Wikidata integration
+- **Ingredient ViewSet (10+ tests)**: Listing, retrieval, name-based lookup with whitespace normalization
+- **Wikidata Integration (6+ tests)**: External API connection, data storage, relationship management
+
+**Forum App (10+ test cases):**
+- **Forum Post Models**: Creation with tags, default values, string representation
+- **Comment System**: Comment creation, upvoting/downvoting, nested replies, non-commentable post validation
+
+**Reports App (40+ test cases):**
+- **Report Models**: Report creation, type validation, status transitions, chronological ordering
+- **Report Serializers**: Content type validation (recipe/post/comment), reporter information inclusion
+- **Admin Resolution**: Admin-only resolution actions, content deletion/preservation, permission enforcement
+
+**Integration Tests (50+ test cases across 3 files):**
+- **Core Integration Tests**: Complete user workflows from registration through content creation and interaction
+- **Edge Case Integration**: Authentication failures, invalid data handling, permission enforcement
+- **Complex Workflow Integration**: Multi-user scenarios, concurrent operations, performance testing
+
+**Key Business Logic Validation:**
+- **Security**: Authentication, authorization, rate limiting, token management, password hashing
+- **Data Integrity**: Model constraints, foreign key relationships, unique constraints, validation rules
+- **Business Rules**: Recipe cost calculations, nutrition aggregation, unit conversions, currency conversions
+- **User Experience**: Clear error messages, graceful edge case handling, idempotent operations
+
+**Critical Test Scenarios:**
+- **Authentication Workflows**: Registration → email verification → login → password reset (both code and link methods)
+- **Recipe Management**: Create → update ingredients → calculate costs/nutrition → aggregate allergens → soft delete
+- **User Interactions**: Follow/unfollow workflows, recipe bookmarking, rating submissions with stat updates
+- **Admin Operations**: Report creation → admin review → content resolution (keep/delete)
+- **Data Calculations**: Multi-market pricing with currency conversion, nutrition info with unit conversion
+
+**Rationale:** Backend tests ensure API reliability, data integrity, and business rule enforcement. The comprehensive coverage validates that all endpoints work correctly, data relationships are maintained, security measures are enforced, and complex calculations (costs, nutrition, unit conversions) are accurate across different markets and currencies.
+
 
 #### Mobile Unit Tests
 **Coverage:** ~90% coverage (Flutter test framework - 10 test files)
@@ -445,6 +488,46 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 **Rationale:** Mobile tests validate cross-platform compatibility and ensure consistent functionality between web and mobile experiences.
 
 ### Integration Tests
+
+#### Backend Integration Tests
+**Coverage:** 50+ integration test cases across 3 comprehensive test files
+
+**Test Categories:**
+
+**Core Integration Tests (`api/tests/test_integration.py`):**
+- **Complete Authentication Workflows** (3 tests): Registration → email verification → login, password reset via 6-digit code, password reset via email link
+- **Recipe Lifecycle Management** (3 tests): Complete CRUD operations with ingredients, search and filtering across all attributes, ingredient-recipe relationship validation
+- **User Social Interactions** (3 tests): Follow/unfollow workflows with bidirectional relationships, recipe bookmarking with user isolation, recipe liking with toggle functionality
+- **Forum Operations** (1 test): Post creation → commenting → voting → discussion thread management
+- **Report Resolution Workflow** (1 test): Report creation → admin review → content resolution (keep/delete)
+- **Rating Systems** (2 tests): Recipe rating (taste/difficulty) with stat updates, health rating by dietitians with permission enforcement
+- **Cross-Module Integration** (2 tests): User profile aggregation with recipe counts and badges, complete user journey validation
+
+**Edge Case Integration Tests (`api/tests/test_integration_edge_cases.py`):**
+- **Authentication Edge Cases** (7 tests): Duplicate registration prevention, inactive user handling, password reset code expiration, invalid token rejection
+- **Recipe Edge Cases** (9 tests): Invalid meal type rejection, negative time validation, non-existent ingredient handling, permission enforcement for updates/deletions
+- **User Interaction Edge Cases** (5 tests): Self-follow prevention, invalid user/recipe handling, duplicate action prevention
+- **Forum Edge Cases** (5 tests): Invalid tag validation, empty title rejection, non-existent post handling, invalid vote type rejection
+- **Report Edge Cases** (4 tests): Invalid content validation, report type validation, admin permission enforcement
+- **Rating Edge Cases** (5 tests): Invalid rating values, permission checks for health ratings, non-existent recipe handling
+
+**Complex Workflow Integration Tests (`api/tests/test_integration_complex.py`):**
+- **Multi-User Recipe Sharing**: Recipe creation → discovery → bookmarking → rating by multiple users
+- **Forum Discussion Workflows**: Post creation → multi-user commenting → voting → thread maintenance
+- **Performance Testing**: Recipe creation with 20+ ingredients, concurrent like operations, bulk recipe operations (50+ recipes)
+- **Network Relationship Testing**: Complex follow networks with bidirectional relationships
+- **Content Modification Impact**: Recipe updates preserving existing bookmarks and relationships
+- **Bulk Operations**: Mass content creation → filtering → search performance validation
+
+**Integration Test Validation Approach:**
+- **End-to-End Workflow Testing**: Complete user journeys from registration through content interaction
+- **Multi-Component Validation**: Tests verify models, serializers, views, and external services work together
+- **Real User Flow Simulation**: Tests mirror actual user behavior patterns
+- **Data Flow Verification**: Ensures data moves correctly through the entire system
+- **Performance Under Load**: Concurrent operations and bulk data handling
+- **Business Rule Enforcement**: Complex business logic validation across modules
+
+**Rationale:** Integration tests ensure that while individual components work correctly (validated by unit tests), the complete system functions seamlessly when all components work together. They validate realistic user scenarios, data consistency across modules, performance under realistic conditions, and proper error handling in complex workflows.
 
 #### API Integration Tests
 **Description:** End-to-end testing of frontend-backend communication
