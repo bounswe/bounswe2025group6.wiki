@@ -25,3 +25,7 @@ Hi, I'm Bahadır Demirel. I'm a 4th year student in Boğaziçi University Comput
 - [Week 3](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90Bahad%C4%B1rDemirel)
 - [Week 4](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90Bahad%C4%B1rDemirel)
 - [Week 5](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90Bahad%C4%B1rDemirel)
+- [Week 6](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90Bahad%C4%B1rDemirel)
+- [Week 7](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90Bahad%C4%B1rDemirel)
+- [Week 8](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90Bahad%C4%B1rDemirel)
+- [Week 9](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90Bahad%C4%B1rDemirel)
