@@ -696,30 +696,30 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 
 **Conflicts and Resolutions:**
 Aligning the "Discover Recipes" page filtering logic with the backend API was the most challenging part of this milestone. The pagination flow initially conflicted with how the filters were applied, causing data inconsistencies. To resolve this, I had to refactor the frontend logic and communicate frequently with the backend team to ensure our query parameters matched their expectations perfectly.
-
 ### Özgür Savaşcıoğlu
-Responsibilities: I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
+**Responsibilities:** I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
 
-Main Contributions: My main contributions were centered around backend development. These included implementing comprehensive unit tests and the required documentation, developing the badge system and user recipe count functionality, implementing the unbookmark feature, and adding the health rating calculation. I also fixed several bugs such as the deleted-user login issue and the health rating calculation error.
+**Main Contributions:** My main contributions were centered around backend development. These included implementing comprehensive unit tests and the required documentation, developing the badge system and user recipe count functionality, implementing the unbookmark feature, and adding the health rating calculation. I also fixed several bugs such as the deleted-user login issue and the health rating calculation error.
 
 In addition to coding tasks, I contributed to maintaining and updating documentation such as lab reports, weekly effort logs, and wiki pages. I also actively participated in milestone planning and reviewed backend-related pull requests.
 
-Significant Issues:
 
-Code-related Issues:
-[Issue Title] [[Issue #605](https://github.com/bounswe/bounswe2025group6/issues/605)] - [BACKEND: Enhance Testing Coverage and Documentation]
-[Issue Title] [[Issue #517](https://github.com/bounswe/bounswe2025group6/issues/517)] - [BACKEND: Add User Recipe Count Endpoint with Badge System]
-[Issue Title] [[Issue #495](https://github.com/bounswe/bounswe2025group6/issues/495)] - [[BACKEND] Update RecipeRatingSerializer and Implement Dietitian Health Ratings]
-Non-code-related Issues:
-[Issue Title] [[Issue #561](https://github.com/bounswe/bounswe2025group6/issues/561)] - [Write Lab 6 Report]
-Pull Requests:
+**Significant Issues:**
+#### Code-related Issues:
+- [BACKEND: Enhance Testing Coverage and Documentation] [[Issue #605](https://github.com/bounswe/bounswe2025group6/issues/605)] - I added integration tests for backend including edge cases. Also added edge case tests for the endpoints I created before. In addition, I created a detailed documentation for the backend test coverage.
+- [BACKEND: Add User Recipe Count Endpoint with Badge System] [[Issue #517](https://github.com/bounswe/bounswe2025group6/issues/517)] - Added a user recipe count endpoint to implement the user badge system
+- [BACKEND] Update RecipeRatingSerializer and Implement Dietitian Health Ratings] [[Issue #495](https://github.com/bounswe/bounswe2025group6/issues/495)] - I updated the recipe rating serializer and implemented dietitian health ratings
+#### Non-code-related Issues:
+- [Write Lab 6 Report] [[Issue #561](https://github.com/bounswe/bounswe2025group6/issues/561)] - I have written the report of lab session 6 for our team
 
-Created: [[PR #641](https://github.com/bounswe/bounswe2025group6/pull/641)] - [BACKEND: Missing Testing Documentation Added ]
-Created: [[PR #606](https://github.com/bounswe/bounswe2025group6/pull/606)] - [BACKEND: Enhance Testing Coverage and Documentation]
-Created: [[PR #536](https://github.com/bounswe/bounswe2025group6/pull/536)] - [BACKEND: Add Unbookmark Endpoint and Fix Login Security]
-Created: [[PR #518](https://github.com/bounswe/bounswe2025group6/pull/518)] - [BACKEND: Add User Recipe Count Endpoint with Badge System]
-Created: [[PR #500](https://github.com/bounswe/bounswe2025group6/pull/500)] - [BACKEND: Fix Health Rating Calculation]
-Created: [[PR #496](https://github.com/bounswe/bounswe2025group6/pull/496)] - [[BACKEND] Update RecipeRatingSerializer and Add Dietitian Health Ratings ]
+**Pull Requests:**
+- Created: [[PR #641](https://github.com/bounswe/bounswe2025group6/pull/641)] - [BACKEND: Missing Testing Documentation Added ]
+- Created: [[PR #606](https://github.com/bounswe/bounswe2025group6/pull/606)] - [BACKEND: Enhance Testing Coverage and Documentation]
+- Created: [[PR #536](https://github.com/bounswe/bounswe2025group6/pull/536)] - [BACKEND: Add Unbookmark Endpoint and Fix Login Security]
+- Created: [[PR #518](https://github.com/bounswe/bounswe2025group6/pull/518)] - [BACKEND: Add User Recipe Count Endpoint with Badge System]
+- Created: [[PR #500](https://github.com/bounswe/bounswe2025group6/pull/500)] - [BACKEND: Fix Health Rating Calculation]
+- Created: [[PR #496](https://github.com/bounswe/bounswe2025group6/pull/496)] - [[BACKEND] Update RecipeRatingSerializer and Add Dietitian Health Ratings ]
+
 
 - Reviewed [PR #595 – BACKEND - Fix nutrient info filters on meal planner by Celil](https://github.com/bounswe/bounswe2025group6/pull/595)
 - Reviewed [PR #533 – BACKEND - Fix analytics endpoint counting soft deletes by Celil](https://github.com/bounswe/bounswe2025group6/pull/533)
@@ -728,8 +728,8 @@ Created: [[PR #496](https://github.com/bounswe/bounswe2025group6/pull/496)] - [[
 - Reviewed [PR #504 – Meal Planner Endpoint by Celil](https://github.com/bounswe/bounswe2025group6/pull/504)
 - Reviewed [PR #485 – Ingredient nutrion info by Celil](https://github.com/bounswe/bounswe2025group6/pull/485)
 - Reviewed [PR #482 – Ingredient Prices by Celil](https://github.com/bounswe/bounswe2025group6/pull/482)
-- *No major conflicts occurred during merges. Minor merge issues related to dependency synchronization were resolved through communication with the backend teammate.*
-
+**Conflicts and Resolutions:**
+No major conflicts occurred during merges. Minor merge issues related to dependency synchronization were resolved through communication with the backend teammate.
 ---
 
 ## Pre-release Software
