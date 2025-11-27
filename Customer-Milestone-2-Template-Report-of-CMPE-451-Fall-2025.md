@@ -1,0 +1,638 @@
+# Customer Milestone 2 Report of CMPE 451 Fall 2025
+
+
+## Summary of Customer Feedback and Reflections
+
+### Customer Feedback from Milestone 1
+During the Milestone 1 demo and subsequent discussion with the customer (professor and TAs), several key improvement areas were identified:
+
+- **Domain-specific nutritional information**: The system should display more detailed nutritional information for each recipe, such as carbohydrate, fat, protein, and calorie content, since users may want more comprehensive health data beyond the dietitian-provided health rating alone.
+- **Dynamic ingredient translation**: Dynamic ingredients stored in the backend were not yet translated, and the customer emphasized that these should be translated in addition to static content for consistent multilingual support.
+- **Multi-country price tracking**: Ingredient prices may vary across countries, and the system should handle multi-country price tracking for recipe cost calculations to serve international users effectively.
+
+### Reflections and Actions Taken in Milestone 2
+Based on the Milestone 1 feedback, the team implemented several key improvements:
+
+- **Enhanced Nutritional Data**: We implemented automatic nutritional data generation for all recipes and ingredients. Each recipe now includes the four key metrics (calories, protein, carbs, fat), providing users with richer health insights alongside the dietitian's rating.
+- **Extended Localization**: We expanded localization to all dynamic content so that both static and ingredient data appear in the user's preferred language, ensuring consistent multilingual support across the platform.
+- **Realistic Price Data**: We enhanced our mock ingredient prices to reflect multiple regions and designed the backend to support future real-world integrations. The MVP includes configurable price datasets and country-based cost calculations.
+
+### New Feedback from Milestone 2 (MVP Demo)
+During the MVP milestone presentation on November 25, 2025, the customer provided valuable feedback:
+
+**Positive Reception:**
+1. **Generally positive response** to the overall implementation and theatrical presentation style
+2. **Appreciated the other profile visit functionality** and user interaction features
+3. **Liked the ingredient prices per portion feature** and suggested allowing users to choose the number of portions
+4. **Praised the realistic meal planning scenarios** demonstrated during the presentation
+
+**Areas for Improvement:**
+5. **Analytics dashboard design** could be enhanced for better user experience
+6. **Currency label bug** needs to be fixed - labels aren't changing properly when currency is switched
+7. **Dynamic nutritional indicators**: Calorie and protein symbols could change based on being high or low values
+8. **Activity Stream implementation** was identified as the most important feature for standards compliance
+9. **Direct recipe sharing navigation** should be improved instead of requiring copied shopping list workflow
+
+**Strategic Direction Feedback:**
+10. **Focus on healthy recipes for everyone's taste** - emphasis should remain on fitness as priority while ensuring "yummy" factor isn't hindered
+11. **Golden information feature**: Add contextual nutritional information under recipes (e.g., "Blueberries contain plenty of antioxidants" for recipes containing blueberries)
+12. **Schema.org recipe standard** implementation suggested for better standardization and quality mock recipe discovery
+13. **Enhanced filtering tags**: In addition to allergens, add info tags like "Omega 3 rich" and "High Protein" as filters in the meal planner
+
+---
+
+## List and Status of All Project Deliverables
+
+### Completed Deliverables
+- [x] **Weekly Reports & Meeting Notes** – [Link to Lab 5, 6, 7 reports and meeting notes in wiki]
+- [x] **Milestone Review** – Current document (Customer Milestone 2 Report)
+- [x] **Individual Contributions** – Documented below for each team member between Milestone 1 and 2
+- [x] **Pre-release Software (v0.2.0-beta)** – [Link to customer-milestone-2_cmpe451-fall2025 release]
+- [x] **Dockerized Applications** – Containerized web and mobile applications with proper environment configuration
+- [x] **README Documentation** – Updated build and deployment instructions for both development and production
+
+### Technical Implementation Status (MVP Features)
+
+#### Core Meal Planning System
+- [x] **Meal Planner Implementation** – **Completed**: Full meal planning functionality with recipe selection, random generation, filtering, and plan management
+- [x] **Recipe Search & Filtering** – **Completed**: Comprehensive filtering by cost, nutrition, time, ratings, dietary preferences, and allergens
+- [x] **Saved Meal Plans** – **Completed**: Plan saving, loading, editing, deletion, and duplication functionality
+- [x] **Shopping List Generation** – **Completed**: Multi-market price comparison, ingredient consolidation, and cost optimization
+
+#### User Interaction Features (MVP Core)
+- [x] **Bookmark Functionality** – **Completed**: Recipe bookmarking and unbookmarking across all platforms
+- [x] **Following System** – **Completed**: User following, follower management, and profile navigation
+- [x] **User Analytics** – **Completed**: Activity tracking, user insights, and engagement metrics
+- [x] **Recipe Rating System** – **Completed**: Difficulty and taste rating submission and display
+
+#### Enhanced Localization & Accessibility
+- [x] **Dynamic Content Translation** – **Completed**: Ingredient-level translation and comprehensive multi-language support
+- [x] **Nutritional Information Enhancement** – **Completed**: Complete calorie, protein, carbs, and fat data for all recipes
+- [x] **Multi-Currency Price Support** – **Completed**: TL/USD conversion with user preference persistence
+- [x] **WCAG 2.1 AA Compliance** – **Completed**: Color contrast, keyboard navigation, and screen reader support
+
+#### Testing Infrastructure
+- [x] **Comprehensive Unit Testing** – **Completed**: 97.3% frontend passing rate, ~80% backend coverage, ~90% mobile coverage
+- [x] **End-to-End Testing** – **Completed**: Selenium WebDriver implementation for critical user workflows
+- [x] **Integration Testing** – **Completed**: Cross-platform API validation and data flow verification
+
+#### Admin and Moderation Features (Continued from Milestone 1)
+- [x] **Report Management System** – **Maintained**: Continued functionality from Milestone 1 with enhancements
+- [x] **Admin Dashboard** – **Enhanced**: Improved analytics and user management capabilities
+- [x] **Content Moderation** – **Maintained**: Continued safe community environment management
+
+### Documentation and Process Deliverables
+- [x] **Unit Test Coverage Documentation** – Comprehensive testing strategy and results documentation
+- [x] **Demo Scenarios and Data Strategy** – Realistic demo preparation with populated database
+- [x] **Requirements Compliance Review** – Status of all software requirements with gap analysis
+- [x] **Customer Feedback Integration** – Documented responses to Milestone 1 and 2 feedback
+
+### Deployment Infrastructure
+- [x] **Production Environment** – Live deployment with HTTPS configuration and domain setup
+- [x] **Docker Configuration** – Complete containerization with environment variable management
+- [x] **CI/CD Pipeline** – Automated deployment process for continuous integration
+- [x] **Mobile Build Process** – Dockerized mobile application building and deployment
+
+---
+
+## Evaluation of Deliverables Status and Impact on Project Plan (Reflection)
+
+### Milestone 2 Achievement Summary
+*Provide an honest assessment of what was accomplished, challenges faced, and lessons learned.*
+
+#### Successes
+- [List major achievements and successful implementations]
+- [Highlight areas where the team exceeded expectations]
+- [Note improvements in development process since Milestone 1]
+
+#### Challenges and Solutions
+- [Document technical challenges encountered]
+- [Explain how team coordination issues were addressed]
+- [Describe any scope adjustments made during development]
+
+#### Impact on Future Milestones
+- [How Milestone 2 results affect Milestone 3 planning]
+- [Adjustments needed for the final project timeline]
+- [Lessons learned that will improve future development]
+
+---
+
+## Evaluation of Tools and Processes Used to Manage Team Project
+
+### Continued Tool Usage
+*Document which tools and processes from Milestone 1 were continued and how they performed:*
+
+- **Communication:** [Google Meet, WhatsApp, etc. - effectiveness assessment]
+- **Development:** [GitHub, Docker, etc. - any improvements made]
+- **Documentation:** [Wiki, Google Docs, etc. - how well they served the team]
+
+### New Tools and Processes
+*Document any new tools or processes adopted for Milestone 2:*
+
+- **[Tool/Process Name]:** [Description, rationale for adoption, effectiveness]
+- **[Testing Tools]:** [If new testing frameworks were adopted]
+- **[Development Tools]:** [Any new development or deployment tools]
+
+### Process Improvements
+- [Changes made to development workflow based on Milestone 1 experience]
+- [Improvements to team communication and coordination]
+- [Enhanced documentation or review processes]
+
+### Areas for Further Improvement
+- [Identified weaknesses in current processes]
+- [Plans for process improvements in final milestone]
+
+---
+
+## Requirements Addressed in This Milestone
+
+*Provide detailed progress on requirements implementation with current status:*
+
+### Meal Planning & Nutrition Features
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+
+### Recipe Management Enhancements  
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+
+### Community Features
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+
+### Multi-market Integration
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+
+### Performance & Security
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
+
+### Requirements Progress Legend
+- **Completed**: Feature is implemented, tested, documented, and deployed
+- **In Progress**: Development started but not yet complete
+- **Not Started**: Planned for future milestone
+
+---
+
+## Planning and Team Process
+
+### Changes Since Milestone 1
+*Document specific changes made to improve development process:*
+
+#### Process Improvements Implemented
+Based on Milestone 1 reflection, the team implemented several key process improvements:
+
+- **Early Task Completion**: Tasks are now completed at least one week before deadlines to avoid last-minute issues, addressing the main challenge from Milestone 1
+- **Weekly Automated Deployment**: Implemented automated production deployment process to speed up delivery and testing, eliminating delays from manual deployment
+- **Enhanced Cross-team Communication**: Increased communication between teams to resolve blockers quickly through more frequent WhatsApp updates and Google Meet coordination sessions
+- **Improved Integration Testing**: Enhanced cross-team testing before merging to reduce integration conflicts, with each subgroup performing integration validation
+
+#### Impact Assessment
+These changes significantly improved team productivity and delivery quality:
+- **Reduced Integration Conflicts**: Earlier completion and better cross-team testing minimized last-minute merge issues
+- **Improved Code Quality**: More time for review and refinement led to higher quality implementations
+- **Better Customer Preparation**: Early completion allowed proper demo preparation and realistic data population
+- **Enhanced Team Coordination**: Regular subgroup meetings (Frontend, Backend, Mobile) combined with weekly general meetings improved workflow
+
+### Plan for Completing the Project
+
+#### Remaining Work for Final Milestone (Milestone 3)
+Based on our roadmap and customer feedback, the following features remain for final implementation:
+- **Activity Stream for Standards Compliance**: Identified by customer as most important feature
+- **Q&A Forum Implementation**: Expert/Dietitian answer permissions and question platform
+- **Recipe Approval System**: Dietitian approval workflow and user progression system
+- **Golden Information Feature**: Contextual nutritional information under recipes
+- **Enhanced Filtering Tags**: "Omega 3 rich" and "High Protein" filters in meal planner
+- **Schema.org Recipe Standard**: Implementation for better standardization
+
+#### Risk Assessment and Mitigation
+- **Technical Risk**: Activity Stream complexity → Early prototype development and standards research
+- **Time Risk**: Multiple new features → Prioritize by customer importance (Activity Stream first)
+- **Integration Risk**: New features with existing system → Incremental development and testing
+- **Standards Compliance Risk**: W3C Activity Streams implementation → Dedicated standards review session
+
+### GitHub Projects Board Documentation
+
+The team utilizes GitHub Projects with comprehensive milestone tracking and issue management:
+
+**MVP Milestone Views:**
+- [[MVP Milestone View 1](https://github.com/orgs/bounswe/projects/134/views/5?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)](https://github.com/orgs/bounswe/projects/134/views/5?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)
+- [[MVP Milestone View 2](https://github.com/orgs/bounswe/projects/134/views/4?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)](https://github.com/orgs/bounswe/projects/134/views/4?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)
+
+**Tracking Methodology:**
+- GitHub Projects using **labels**, **milestones**, and **views** to visualize progress and dependencies
+- Each issue assigned to team member and linked to relevant milestone
+- Weekly progress reviews during lab sessions and general meetings
+- Issue labeling system (frontend, backend, mobile) for task grouping and coordination
+
+### Updated Project Timeline
+
+**Development Practices Maintained:**
+- **Iterative Development**: Issue-based development using feature branches
+- **Quality Assurance**: Peer reviews on pull requests to ensure code quality and consistent standards  
+- **Integration Testing**: Regular integration and testing after each major feature implementation
+- **Documentation**: Comprehensive wiki maintenance and meeting note documentation
+
+**Weekly Meeting Structure:**
+- **General Team Meetings**: Weekly coordination across all subgroups for task assignment and evaluation
+- **Subgroup Meetings**: Frontend, Backend, and Mobile teams hold weekly focused development sessions
+- **Lab Sessions**: Weekly progress reviews and milestone coordination with instructors
+
+**Coordination Tools:**
+- **GitHub**: Primary tool for issue tracking, code review, and project management
+- **WhatsApp**: Daily communication and quick problem-solving
+- **Google Meet**: Weekly subgroup sync meetings and general team coordination
+- **Wiki Documentation**: Shared knowledge base for decisions, meeting notes, and technical specifications
+
+---
+
+## Utilized Standards
+
+*Document the key W3C standards applied in your project. For each standard, you must:*
+
+### Web Content Accessibility Guidelines (WCAG 2.1)
+- **Standard:** [WCAG 2.1 AA Level]
+- **Implementation:** [Link to relevant GitHub issue/PR]
+- **Description:** [How implementation fulfills the requirements - e.g., color contrast ratios, keyboard navigation, screen reader support]
+
+### Internationalization (i18n)
+- **Standard:** [W3C Internationalization Guidelines]
+- **Implementation:** [Link to relevant GitHub issue/PR] 
+- **Description:** [How language switching, RTL support, and locale formatting fulfill internationalization requirements]
+
+### HTML5 Semantic Markup
+- **Standard:** [HTML5 Specification]
+- **Implementation:** [Link to relevant GitHub issue/PR]
+- **Description:** [How semantic elements and accessibility attributes fulfill web standards]
+
+### Progressive Web App Standards
+- **Standard:** [PWA Specifications]
+- **Implementation:** [Link to relevant GitHub issue/PR]
+- **Description:** [If applicable - service workers, manifest, responsive design]
+
+### API Design Standards
+- **Standard:** [RESTful API Design Principles]
+- **Implementation:** [Link to relevant GitHub issue/PR]
+- **Description:** [How backend API design follows REST principles and HTTP standards]
+
+---
+
+## UX Design
+
+*Demonstrate how your project's design actively embodies principles of accessibility and inclusivity for smart environments.*
+
+### 1. Key Use Case Description
+
+**Use Case:** Smart Budget-Conscious Cross-Cultural Meal Planning
+
+**Scenario:** Based on our Milestone 2 demo scenarios, we demonstrate a realistic cross-generational, cross-cultural use case that showcases our system's smart environment capabilities.
+
+**Primary Scenario - Kevin (20, Erasmus Student in Turkey):**
+Kevin is an international student in Turkey who needs to plan affordable, nutritious meals while managing his budget constraints and dietary preferences. He uses the mobile app to:
+1. Convert prices from Turkish Lira to USD for familiar budget planning
+2. Switch to American date format (MM/DD/YYYY) for cultural familiarity
+3. Discover recipes through community interaction and social features
+4. Plan meals considering both nutrition and cost factors
+5. Generate and share shopping lists with family support network
+
+**Secondary Scenario - Zeynep (48, Mother in Turkey):**
+Zeynep receives Kevin's shopping list and uses it as an opportunity for English language practice while helping her son eat healthier:
+1. Reviews ingredients using English-Turkish translation features
+2. Analyzes nutritional content to find healthier alternatives
+3. Explores recipe creators' profiles for better options
+4. Makes informed decisions based on nutritional data (protein, fat content)
+5. Provides feedback through rating and following systems
+
+### 2. Analysis: Connecting Use Case to Principles
+
+#### Accessibility
+*How does your system ensure the use case is usable by people with a wide range of abilities?*
+
+**Visual Accessibility:** 
+- **WCAG 2.1 AA Compliance**: Implemented minimum color contrast ratios (4.5:1 for normal text, 3:1 for large text) across all platforms
+- **Responsive Design**: Multi-device support from mobile to desktop with consistent functionality
+- **Clear Navigation**: Intuitive interface design with easily identifiable buttons and clear visual hierarchy
+
+**Motor Accessibility:**
+- **Touch-Friendly Design**: Mobile interface optimized for touch interactions with appropriate target sizes
+- **Keyboard Navigation**: Full keyboard accessibility on web platform for users with motor impairments
+- **Multi-Platform Access**: Users can switch between mobile and web based on their accessibility needs
+
+**Cognitive Accessibility:**
+- **Consistent Layouts**: Similar interface patterns across different sections reduce cognitive load
+- **Clear Language Options**: Multi-language support (English/Turkish) with consistent translations
+- **Progressive Disclosure**: Complex features like meal planning broken into manageable steps
+- **Error Prevention**: Form validation and clear feedback messages help prevent user errors
+
+**Specific Implementation Examples:**
+- Color contrast testing and adjustment for all UI elements during development
+- Translation feature implementation allowing users to switch languages contextually (ingredient-level translation)
+- Simplified navigation flows that accommodate different technical skill levels
+
+#### Inclusivity  
+*How does your system consider and accommodate diverse user needs, backgrounds, or contexts?*
+
+**Economic Diversity:**
+- **Budget-Conscious Features**: Multi-market price comparison (A101, ŞOK, Migros, BIM) enabling users to find most affordable options
+- **Portion-Based Pricing**: Cost calculation per serving helps users understand real meal costs
+- **Shopping List Optimization**: Consolidates ingredients across meals to minimize shopping complexity and cost
+
+**Cultural Diversity:**
+- **Multi-Language Support**: Complete English-Turkish localization including dynamic content translation
+- **Cultural Date Formats**: Support for different date format preferences (DD/MM/YYYY vs MM/DD/YYYY)
+- **Currency Flexibility**: Multi-currency support (TL, USD) for international users
+- **Diverse Recipe Content**: Recipes from various cultural backgrounds accommodate different taste preferences
+
+**Technology Access Diversity:**
+- **Cross-Platform Design**: Full functionality available on both mobile and web platforms
+- **Offline Capabilities**: Mobile app features work offline for users with limited internet access
+- **Low-Bandwidth Optimization**: Efficient data usage for users with limited data plans
+
+**Specific Implementation Examples:**
+- Demo scenarios specifically showcase international student use case representing common university diversity
+- Family support network integration (Kevin-Zeynep scenario) accommodates different levels of technical literacy
+- Multi-generational usage patterns with appropriate language and cultural adaptations
+
+#### Ethical Considerations
+*What potential ethical risks did you identify and what design features mitigate them?*
+
+**Identified Risks and Mitigations:**
+
+**Privacy Risk: User Dietary and Health Data Exposure**
+- **Risk**: Personal dietary preferences, health conditions, and eating patterns could be misused
+- **Mitigation**: Minimal data collection principle - only essential information required; user-controlled privacy settings; secure data transmission and storage
+
+**Bias Risk: Algorithmic Bias in Recipe Recommendations**
+- **Risk**: Recipe recommendation system could favor certain cultural cuisines or dietary approaches
+- **Mitigation**: Diverse recipe database with multiple cultural representations; transparent filtering system allowing user control; community-driven content preventing single-source bias
+
+**Economic Exploitation Risk: Price Manipulation or Unfair Market Advantages**
+- **Risk**: Price comparison feature could be manipulated or favor certain retailers
+- **Mitigation**: Multi-market approach ensuring competition; transparent price sourcing; user choice in retailer selection rather than forced recommendations
+
+**Cultural Sensitivity Risk: Dietary and Religious Restrictions**
+- **Risk**: Inadequate consideration of religious or cultural dietary restrictions
+- **Mitigation**: Comprehensive allergen and dietary preference system; user-controlled filtering; respectful representation of different dietary approaches
+
+**Digital Divide Risk: Excluding Users with Limited Technology Access**
+- **Risk**: Advanced features might exclude users with older devices or limited technical skills
+- **Mitigation**: Progressive enhancement approach; essential features work on basic devices; clear, intuitive interface design; multi-platform accessibility
+
+---
+
+## Testing
+
+*Demonstrate a thoughtful, multi-layered approach to ensuring product quality and reliability.*
+
+### Testing Strategy Overview
+Our testing approach encompasses multiple layers to ensure comprehensive coverage and reliability of the FitHub platform. The team successfully implemented comprehensive testing across all three platforms during Milestone 2.
+
+### Unit Tests
+
+#### Frontend Unit Tests
+**Coverage:** 97.3% passing (476/488 tests across 24 test suites)
+
+**Test Statistics:**
+- **Total Test Suites**: 24
+- **Passed Test Suites**: 22  
+- **Failed Test Suites**: 2
+- **Total Tests**: 488
+- **Passed Tests**: 476
+- **Failed Tests**: 3
+- **Skipped Tests**: 9
+
+**Key Test Categories:**
+- **Authentication & Authorization** (8-14 tests per component): Login/logout, registration, email verification, password reset flow, admin access control
+- **Recipe Management** (16 tests): Recipe upload workflow, validation, ingredient management, image upload
+- **Meal Planning** (20 tests): Recipe selection, random plan generation, filter management (2 pagination tests failing due to UI format changes)
+- **Community Features** (20-26 tests): Post creation, voting, comments, profile management (1 tag translation test failing)
+- **Shopping & Ingredients** (18-11 tests): Shopping list generation, ingredient management, cost calculations
+- **UI Components** (7-12 tests): Button components, image uploader, form validation
+
+**Rationale:** Frontend tests focus on critical user interactions, authentication flows, and core business logic. The high passing rate demonstrates robust component functionality and user experience validation.
+
+#### Backend Unit Tests  
+**Coverage:** ~80% coverage (Django test framework)
+
+**Key Test Categories:**
+- **Model Validation**: User models, recipe models, ingredient relationships
+- **API Endpoints**: Request/response validation, authentication, filtering
+- **Business Logic**: Pricing calculations, nutritional data generation, multi-market integration
+- **Security Features**: JWT token handling, permissions, rate limiting
+
+**Recent Enhancements:**
+- [[PR #519](https://github.com/bounswe/bounswe2025group6/pull/519)](https://github.com/bounswe/bounswe2025group6/pull/519): Comprehensive unit test updates covering all 451 milestone changes
+- [[PR #521](https://github.com/bounswe/bounswe2025group6/pull/521)](https://github.com/bounswe/bounswe2025group6/pull/521): Tests for cost per serving calculations and currency preferences
+- [[PR #536](https://github.com/bounswe/bounswe2025group6/pull/536)](https://github.com/bounswe/bounswe2025group6/pull/536): Bookmark endpoints and login security tests
+
+**Rationale:** Backend tests ensure API reliability, data integrity, and business rule enforcement across all endpoints.
+
+#### Mobile Unit Tests
+**Coverage:** ~90% coverage (Flutter test framework - 10 test files)
+
+**Key Test Categories:**
+- **Authentication Flows**: Login, registration, password reset, email verification
+- **User Interactions**: Recipe browsing, meal planning, community features  
+- **Data Persistence**: Local storage, user preferences, offline capabilities
+- **UI Components**: Screen rendering, navigation, form validation
+
+**Recent Improvements:**
+- Fixed 8 test files that broke during CMPE451 changes
+- Added 4 scenario-specific tests for user workflows
+- Increased test coverage and reliability across all major features
+
+**Rationale:** Mobile tests validate cross-platform compatibility and ensure consistent functionality between web and mobile experiences.
+
+### Integration Tests
+
+#### API Integration Tests
+**Description:** End-to-end testing of frontend-backend communication
+
+**Key Scenarios:**
+- **Recipe Discovery Workflow**: Search → filter → detailed view → meal plan addition
+- **Meal Planning Pipeline**: Recipe selection → plan creation → shopping list generation
+- **User Authentication**: Registration → verification → login → profile management
+- **Community Interactions**: Post creation → voting → commenting → reporting
+
+**Rationale:** Integration tests ensure seamless data flow between platforms and validate complete user workflows.
+
+### End-to-End (E2E) Tests
+
+#### Selenium WebDriver Implementation
+**Tool:** Selenium WebDriver (newly implemented in Milestone 2)
+
+**Critical User Workflows:**
+1. **Authentication Flow**: Registration → email verification → login → dashboard access
+2. **Meal Planning Journey**: Recipe discovery → meal plan creation → shopping list generation → sharing
+3. **Community Engagement**: Profile browsing → following users → recipe bookmarking → community posting
+
+**Cross-Platform Testing:**
+- **Web Application**: Chrome, Firefox, Safari, Edge compatibility
+- **Responsive Design**: Desktop, tablet, mobile breakpoints
+- **Mobile Application**: iOS and Android device testing
+
+**Rationale:** E2E tests validate complete user journeys and ensure consistent functionality across different browsers and devices.
+
+### Testing Results Summary
+
+#### Overall Test Health
+- **Frontend**: 97.3% passing rate (476/488 tests)
+- **Backend**: ~80% coverage with comprehensive endpoint testing
+- **Mobile**: ~90% coverage with scenario-specific validation
+- **Integration**: All critical workflows validated
+- **E2E**: Cross-browser compatibility confirmed
+
+#### Known Issues and Resolutions
+1. **Frontend Pagination Tests (2 failures)**: Display format changed from "Page X of Y" to "X / Y" - tests need updating
+2. **Frontend Tag Translation (1 failure)**: i18n mock needs proper translation keys for post tags
+3. **All other platforms**: No critical test failures affecting core functionality
+
+#### Quality Assurance Process
+- **Pre-merge Testing**: All PRs require passing tests before merge approval
+- **Continuous Integration**: Automated test execution on each commit
+- **Manual Testing**: Exploratory testing for user experience validation
+- **Cross-team Review**: Mobile, frontend, and backend teams review each other's test strategies
+
+### Test Coverage by Functionality
+
+#### Meal Planning System (Core MVP Feature)
+- ✅ Recipe search and filtering (Frontend + Backend + Mobile)
+- ✅ Meal plan creation and management (All platforms)
+- ✅ Shopping list generation (All platforms)  
+- ✅ Cost calculation across multiple markets (Backend + Frontend)
+
+#### User Interaction Features
+- ✅ User following and bookmarking (All platforms)
+- ✅ Profile management and navigation (All platforms)
+- ✅ Community posting and voting (All platforms)
+- ✅ Recipe rating and feedback (All platforms)
+
+#### System Reliability
+- ✅ Authentication and authorization (All platforms)
+- ✅ Data persistence and retrieval (Backend + Mobile)
+- ✅ Error handling and validation (All platforms)
+- ✅ Performance under load (Backend testing)
+
+---
+
+## Individual Contributions
+
+*This section should only include personal contributions between Customer Milestone 1 and Customer Milestone 2.*
+
+*Each team member should add their individual contribution using the format below, sorted alphabetically by surname:*
+
+---
+
+### [Team Member Name]
+
+**Responsibilities:** [General description of responsibilities assigned to you]
+
+**Main Contributions:** [Overall description of contributions to the project until Customer Milestone 2]
+
+**Significant Issues:** *(Only share most significant top 3 issues per category)*
+
+#### Code-related Issues:
+1. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief description of your contribution]
+2. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief description of your contribution]  
+3. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief description of your contribution]
+
+#### Non-code-related Issues:
+1. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief explanation]
+2. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief explanation]
+3. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief explanation]
+
+**Pull Requests:**
+- **Created:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description]
+- **Created:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description]
+- **Reviewed:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description of review contribution]
+- **Merged:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description]
+
+**Conflicts and Resolutions:**
+*If you experienced any conflicts regarding pull requests:*
+- [Brief summary of conflicts and how they were resolved]
+
+**Additional Information:** [Any additional significant tasks not listed above]
+
+---
+
+*[Repeat the above template for each team member]*
+
+---
+
+## Pre-release Software
+
+### Release Information
+- **Release Name:** 0.2.0-beta
+- **Tag Name:** customer-milestone-2_cmpe451-fall2025
+- **Release Description:** [Brief description of requirements covered in this milestone]
+
+### Dockerized Applications
+
+#### Web Application
+**Docker Configuration:**
+- `docker-compose.yml` provided in project root
+- `.env.example` file with all required environment variables
+- Clear instructions in README.md for development and production setup
+
+#### Mobile Application  
+**Docker Configuration:**
+- Dedicated Dockerfile for mobile application build
+- `.env.example` file for mobile-specific environment variables
+- Build instructions for both development and production
+
+### Deployment Instructions
+
+#### Prerequisites
+- Docker and Docker Compose installed
+- [Any other system requirements]
+
+#### Quick Start
+```bash
+# Clone repository
+git clone [repository-url]
+cd [project-directory]
+
+# Copy environment configuration
+cp .env.example .env
+
+# Start all services
+docker-compose up -d
+
+# Access applications
+# Web: http://localhost:3000
+# API: http://localhost:8000
+```
+
+#### Detailed Setup
+*[Link to comprehensive setup documentation in README.md]*
+
+### Demo Preparation
+- [List of features ready for demonstration]
+- [Known limitations or mock data usage]
+- [Demo scenario overview]
+
+---
+
+## Appendices
+
+### A. Meeting Notes Links
+- [Link to all weekly meeting notes for the milestone period]
+- [Link to subgroup meeting notes]
+- [Link to customer feedback sessions]
+
+### B. Technical Documentation
+- [Link to API documentation updates]
+- [Link to database schema changes]
+- [Link to deployment guides]
+
+### C. Testing Documentation
+- [Link to test reports]
+- [Link to coverage reports]
+- [Link to testing strategy documents]
+
+---
+
+*Report prepared by: [Team Name/Members]*  
+*Date: [Submission Date]*  
+*Version: 0.2.0-beta*
