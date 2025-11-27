@@ -664,6 +664,42 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 
 ---
 
+### Seyit Mustafa Demir
+
+**Responsibilities:** I was responsible for implementing core interactive features within the mobile application, specifically focusing on recipe details, user engagement, and search functionality. My primary duties included developing the recipe rating system, displaying nutritional and cost information with currency conversion, and ensuring the "Discover Recipes" page offered a seamless user experience through advanced filtering and pagination. I also took charge of generating mock data for milestones 
+
+**Main Contributions:** For this milestone, I focused heavily on enriching the recipe detail view. I successfully implemented the display of nutritional values and ingredient costs, including complex currency conversion logic to suit user preferences. I built the backend-integrated rating system allowing users to CRUD (Create, Read, Update, Delete) ratings. A significant portion of my effort went into the "Discover Recipes" page, where I fixed the pagination flow and revamped the filtering UI/UX to align with backend logic. Additionally, I contributed to quality assurance by writing unit tests for recipe cards and profile sections, and I generated real-life mock data to ensure our MVP Demo Day presentation was realistic.
+
+**Significant Issues:**
+
+**Code-related Issues:**
+* [MOBILE - Implement Recipe Rating Functionality] [[Issue #514](https://github.com/bounswe/bounswe2025group6/issues/514)] - [Implemented the rating system allowing users to rate recipes]
+* [MOBILE - Implement Ingredient & Nutrition Display Features] [[Issue #524](https://github.com/bounswe/bounswe2025group6/issues/524)] - [Added nutritional info and ingredient details to recipe cards]
+* [MOBILE - Implement Cost & Currency Features] [[Issue #525](https://github.com/bounswe/bounswe2025group6/issues/525)] - [Implemented cost calculation and currency display logic]
+* [MOBILE - Improve Discover Recipes Page] [[Issue #610](https://github.com/bounswe/bounswe2025group6/issues/610)] - [Fixed pagination flow and aligned filters with backend logic]
+* [MOBILE - Recipe and Profile Test] [[Issue #555](https://github.com/bounswe/bounswe2025group6/issues/555)] - [Wrote tests for profile settings and recipe card components]
+
+**Non-code-related Issues:**
+* [Generate Example Data] [[Issue #586](https://github.com/bounswe/bounswe2025group6/issues/586)] - [Generated real-life mock data for Milestone 2 demo]
+* [Add Meeting Notes 4] [[Issue #505](https://github.com/bounswe/bounswe2025group6/issues/505)] - [Documented meeting notes and lab outcomes]
+
+**Pull Requests:**
+
+**Created:**
+* [[PR #530](https://github.com/bounswe/bounswe2025group6/pull/530)] - [Implement rating system with CRUD operations for recipes]
+* [[PR #540](https://github.com/bounswe/bounswe2025group6/pull/540)] - [Enhance recipe details with nutrition and cost information]
+* [[PR #619](https://github.com/bounswe/bounswe2025group6/pull/619)] - [Improved Discover Recipes page: pagination fixes, filter UI/UX enhancements and tests]
+* [[PR #557](https://github.com/bounswe/bounswe2025group6/pull/557)] - [Enhance profile and recipe card tests]
+
+**Reviewed:**
+* [[PR #539](https://github.com/bounswe/bounswe2025group6/pull/539)] - [MOBILE - Meal planner implementation review]
+* [[PR #538](https://github.com/bounswe/bounswe2025group6/pull/538)] - [MOBILE - Add Translation for Ingredients review]
+* [[PR #537](https://github.com/bounswe/bounswe2025group6/pull/537)] - [MOBILE - Implement Follow/Unfollow Functionality review]
+* [[PR #618](https://github.com/bounswe/bounswe2025group6/pull/618)] - [Reviewed backend integration changes]
+* [[Issue #513](https://github.com/bounswe/bounswe2025group6/issues/513)] - [Document Lab 5: MVP Implementation & Planning review]
+
+**Conflicts and Resolutions:**
+Aligning the "Discover Recipes" page filtering logic with the backend API was the most challenging part of this milestone. The pagination flow initially conflicted with how the filters were applied, causing data inconsistencies. To resolve this, I had to refactor the frontend logic and communicate frequently with the backend team to ensure our query parameters matched their expectations perfectly.
 *[Repeat the above template for each team member]*
 
 ---
