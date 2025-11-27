@@ -637,6 +637,31 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 
 **Additional Information:** [Any additional significant tasks not listed above]
 
+### Bahadır Demirel
+**Responsibilities:** I was responsible for the frontend translation of the web application to ensure it supports multiple languages. Additionally, I was assigned the task of creating an analytics display to show important data about the system's usage to the administrators.
+
+**Main Contributions:** For Customer Milestone 2, I successfully implemented the i18n library to handle all translations. Since the project is dynamic, I constantly updated the translation files whenever new pages were created or content was changed. This required me to commit a high number of Pull Requests (PRs) to the GitHub repository to keep the translations synchronized. I also completed the analytics dashboard, which now fetches and displays the total number of users, comments, and recipes.
+
+**Significant Issues:**
+#### Code-related Issues:
+1. **[FRONTEND - Implement Translation Sections]** [[Issue #624](https://github.com/bounswe/bounswe2025group6/issues/624)] - [Translating sections are added]
+2. **[FRONTEND - Implement Analytics Feature]** [[Issue #571](https://github.com/bounswe/bounswe2025group6/issues/571)] - [Analytics data is fetched and displayed on dashboard]
+3. **[FRONTEND - Implement Unit Tests and Missing Translation Sections]** [[Issue #632](https://github.com/bounswe/bounswe2025group6/issues/632)] - [Implemented unit tests and translated missing parts]
+
+#### Non-code-related Issues:
+1. **[Add Demo Data]** [[Issue #609](https://github.com/bounswe/bounswe2025group6/issues/609)] - [Entered mock data for MVP Demo Day]
+2. **[Add Week 8 Weekly Efforts]** [[Issue #570](https://github.com/bounswe/bounswe2025group6/issues/570)] - [Tracked team members' contributions for weekly report.]
+
+**Pull Requests:**
+- **Created:** [[PR #523](https://github.com/bounswe/bounswe2025group6/pull/523)] - [Compe352 texts converted to Cmpe451 in web pages]
+- **Created:** [[PR #552](https://github.com/bounswe/bounswe2025group6/pull/552)] - [Unit tests for EmailVerification/LoginVerification/RegisterVerification]
+- **Created:** [[PR #572](https://github.com/bounswe/bounswe2025group6/pull/572] - [Implemented analytics to dashboard]
+- **Created:** [[PR #625](https://github.com/bounswe/bounswe2025group6/pull/625] - [Implemented translation for changed/created pages]
+- **Created:** [[PR #633](https://github.com/bounswe/bounswe2025group6/pull/633] - [Implemented translation for missed parts and implemented unit tests]
+- **Reviewed:** [[PR #564](https://github.com/bounswe/bounswe2025group6/pull/564)] - [Selenium setup and implemented e2e test files]
+
+**Conflicts and Resolutions:** Translating was really hard because it takes too many times to translate and I had to translate every time when a new page is created or an existant page is changed. That's why it took so many times. Also, I tried to implement unit tests in PR#633, but I couldn't be able to do it. Thanks to Ahmet Selçuk, he helped me to fix it. He is the star of the team in this semester.
+
 ---
 
 *[Repeat the above template for each team member]*
