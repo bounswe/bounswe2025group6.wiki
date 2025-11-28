@@ -915,6 +915,39 @@ Because I handled a large portion of the **direct implementation workload**, thi
 
 ## Taha Ensar Kukul
 
+**Responsibilities:** I was responsible for implementing Selenium end-to-end (e2e) tests for the frontend application, ensuring comprehensive test coverage for critical authentication flows. Additionally, I was assigned to implement user following functionality and recipe bookmarking features, though these were ultimately implemented by another team member.
+
+**Main Contributions:** For this milestone, I focused primarily on establishing a robust Selenium testing infrastructure for the frontend application's authentication system. I developed comprehensive e2e test suites covering authentication flows, including login, registration, password recovery, logout, and session persistence. I implemented the Page Object Model (POM) pattern to create reusable page objects, such as the `ForgotPasswordPage`, which improved test maintainability and reduced code duplication.
+
+I significantly expanded the authentication test suite (`auth.test.js`) to cover multiple scenarios including valid and invalid credential handling, form validation errors, navigation between auth pages, dashboard access after login, and session management. The test suite includes proper error handling for async operations, toast notifications, and dynamic content loading. Additionally, I updated the project's `package.json` with dedicated npm scripts for running e2e tests, enabling organized test execution phases that support both development workflows and CI/CD pipelines.
+
+I also worked on implementing user following functionality and recipe bookmarking features, but these were completed by Selçuk before my implementation could be merged.
+
+
+
+**Significant Issues:**
+
+#### Code-related Issues:
+
+1. **[FRONTEND - Implement Selenium E2E Testing Framework]** [#545](https://github.com/bounswe/bounswe2025group6/issues/545) - [Established the Selenium e2e testing infrastructure with Page Object Model pattern, created initial test configuration, and set up npm scripts for test execution. Implemented helper utilities for element waiting and test data management.]
+
+2. **[FRONTEND - Auth logic e2e selenium test fixes]** [#622](https://github.com/bounswe/bounswe2025group6/issues/622) - [Fixed authentication test reliability by implementing proper async handling for toast notifications, error message detection, and form submission timing. Resolved issues with dynamic content loading and improved test stability for login, registration, and password recovery flows.]  
+
+3. **[FRONTEND - All remaining e2e tests with selenium]** [#638](https://github.com/bounswe/bounswe2025group6/issues/638) - [Completed comprehensive authentication test coverage including logout functionality, session persistence, navigation between auth pages, and validation error scenarios. Expanded test suite to cover edge cases and improved overall test reliability.]
+
+**Pull Requests:**
+
+- **Created:** [[PR #564](https://github.com/bounswe/bounswe2025group6/pull/564)] - Selenium Setup and auth e2e test
+- **Created:** [[PR #623](https://github.com/bounswe/bounswe2025group6/pull/623)] - Auth e2e test fix
+- **Created:** [[PR #639](https://github.com/bounswe/bounswe2025group6/pull/639)] - All remaining seleinum tests
+- **Created:** [[PR #569](https://github.com/bounswe/bounswe2025group6/pull/569)] - Recipe Bookmark is implemented
+
+- **Merged:** [[PR #564](https://github.com/bounswe/bounswe2025group6/pull/564)]
+- **Merged:** [[PR #623](https://github.com/bounswe/bounswe2025group6/pull/623)]
+- **Merged:** [[PR #639](https://github.com/bounswe/bounswe2025group6/pull/639)]
+
+**Additional Information:** The Selenium test suite I developed follows the Page Object Model pattern for better maintainability and includes comprehensive error handling for async operations, toast notifications, and dynamic content loading. The tests are structured to be run individually or as part of organized test phases, supporting both development workflows and CI/CD pipelines.
+
 ---
 
 ## Talha Ozdogan
