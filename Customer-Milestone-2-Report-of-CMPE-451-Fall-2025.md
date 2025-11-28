@@ -137,7 +137,7 @@ During the MVP milestone presentation on November 25, 2025, the customer provide
 
 ### Evaluation of tools and processes used
 
-- Our team continued to have constant regular communication about the status of the project, and needs of improvements. We mostly communicated through Google Meet and Whatsapp. Most team members worked together to solve problems occuring during development, and helped each other whenever necessary. We used Github to track out progress (via issues and the [project roadmap](https://github.com/orgs/bounswe/projects/134/views/4)). For the automated and manual deployment, Jenkins [web interface](http://fithubmp.xyz:8080/) was set up. All of these tools satisfied our use cases and we had no problem. [Selenium for the frontend]
+- Our team continued to have constant regular communication about the status of the project, and needs of improvements. We mostly communicated through Google Meet and Whatsapp. Most team members worked together to solve problems occuring during development, and helped each other whenever necessary. We used Github to track out progress (via issues and the [project roadmap](https://github.com/orgs/bounswe/projects/134/views/4)). For the automated and manual deployment, Jenkins [web interface](http://fithubmp.xyz:8080/) was set up. All of these tools satisfied our use cases and we had no problem.
 
 ### Requirements addressed in this milestone
 
