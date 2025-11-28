@@ -1,6 +1,88 @@
 # Customer Milestone 2 Report of CMPE 451 Fall 2025
 
 
+## Weekly Reports and Meeting Notes
+
+### Weekly Reports
+
+### Week 5
+
+- [10-20-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90CelilOzkan)
+- [10‐20‐BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90Bahad%C4%B1rDemirel)
+- [10‐20‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90TalhaOzdogan)
+- [10‐20‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90AliGokcek)
+- [10‐20‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90OzgurSavascioglu)
+- [10‐20‐SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90SeyitMustafaDemir)
+- [10‐20‐AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90AhmetSelcukErsoy)
+- [10‐20‐MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90MuhammedEkinci)
+
+### Week 6
+
+- [10‐27‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90OzgurSavascioglu)
+- [10‐27‐BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90Bahad%C4%B1rDemirel)
+- [10‐27‐AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90AhmetSelcukErsoy)
+- [10‐27‐SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90SeyitMustafaDemir)
+- [10‐27‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90AliGokcek)
+- [10‐27‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90TalhaOzdogan)
+- [10‐27‐MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90MuhammedEkinci)
+- [10‐27‐CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90CelilOzkan)
+
+
+### Week 7
+
+- [11-03-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90CelilOzkan)
+- [11-03-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90Bahad%C4%B1rDemirel)
+- [11-03-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐03‐AliGokcek)
+- [11-03-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90AhmetSelcukErsoy)
+- [11-03-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90SeyitMustafaDemir)
+- [11‐03‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90OzgurSavascioglu)
+- [11‐03‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90TalhaOzdogan)
+- [11-03-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90MuhammedEkinci)
+
+### Week 8
+
+- [11-10-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90Bahad%C4%B1rDemirel)
+- [11-10-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90AhmetSelcukErsoy)
+- [11-10-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐10‐AliGokcek)
+- [11‐10‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90OzgurSavascioglu)
+- [11-10-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90SeyitMustafaDemir)
+- [11-10-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90MuhammedEkinci)
+- [11-10-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90TalhaOzdogan)
+- [11-10-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90CelilOzkan)
+
+### Week 9
+
+- [11-17-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90CelilOzkan)
+- [11-17-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90Bahad%C4%B1rDemirel)
+- [11-17-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90AhmetSelcukErsoy)
+- [11‐17‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90OzgurSavascioglu)
+- [11‐17‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐17‐AliGokcek)
+- [11‐17‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90TalhaOzdogan)
+- [11-17-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90SeyitMustafaDemir)
+- [11-17-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90MuhammedEkinci)
+
+
+### Additional Meeting Notes
+
+### Meeting Notes
+
+- [Meeting Notes 4 (30.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-30.10.2025)
+- [Meeting Notes 5 (20.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-20.11.2025)
+
+### Customer Meeting Notes
+
+- [Customer Meeting Notes 2 (MVP) (25.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-2-(MVP-presentation))
+
+### Mobile Subgroup Meeting Notes
+
+- [Mobile Meeting 2 (27.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-2-(27.10.2025))
+
+### Lab Meeting Notes
+
+- [Lab 5 Meeting Notes (04.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5-Meeting-Notes-(04.11.2025))
+- [Lab 6 Meeting Notes (11.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-6-Meeting-Notes)
+- [Lab 7 Meeting Notes (18.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7-Meeting-Notes)
+
 ## Summary of Customer Feedback and Reflections
 
 ### Customer Feedback from Milestone 1
@@ -48,208 +130,60 @@ During the MVP milestone presentation on November 25, 2025, the customer provide
 - [x] **Milestone Review** – Current document (Customer Milestone 2 Report)
 - [x] **Individual Contributions** – Documented below for each team member between Milestone 1 and 2
 - [x] **Pre-release Software (v0.2.0-beta)** – [Link to customer-milestone-2_cmpe451-fall2025 release]
-- [x] **Dockerized Applications** – Containerized web and mobile applications with proper environment configuration
-- [x] **README Documentation** – Updated build and deployment instructions for both development and production
 
-### Technical Implementation Status (MVP Features)
+### Evaluation and reflection on the status of deliverables
 
-#### Core Meal Planning System
-- [x] **Meal Planner Implementation** – **Completed**: Full meal planning functionality with recipe selection, random generation, filtering, and plan management
-- [x] **Recipe Search & Filtering** – **Completed**: Comprehensive filtering by cost, nutrition, time, ratings, dietary preferences, and allergens
-- [x] **Saved Meal Plans** – **Completed**: Plan saving, loading, editing, deletion, and duplication functionality
-- [x] **Shopping List Generation** – **Completed**: Multi-market price comparison, ingredient consolidation, and cost optimization
+- All deliverables are completed before milestone due dates. Precautions decided to be taken after milestone 1 seems to have resulted in better time management, and planned tasks were completed on time. Customer feedback was also considered in detail and new unplanned features are integrated into the software without problems. Test are improved both in terms of quality and quantity. No major changes in planning deemed necessary for the next milestone.
 
-#### User Interaction Features (MVP Core)
-- [x] **Bookmark Functionality** – **Completed**: Recipe bookmarking and unbookmarking across all platforms
-- [x] **Following System** – **Completed**: User following, follower management, and profile navigation
-- [x] **User Analytics** – **Completed**: Activity tracking, user insights, and engagement metrics
-- [x] **Recipe Rating System** – **Completed**: Difficulty and taste rating submission and display
+### Evaluation of tools and processes used
 
-#### Enhanced Localization & Accessibility
-- [x] **Dynamic Content Translation** – **Completed**: Ingredient-level translation and comprehensive multi-language support
-- [x] **Nutritional Information Enhancement** – **Completed**: Complete calorie, protein, carbs, and fat data for all recipes
-- [x] **Multi-Currency Price Support** – **Completed**: TL/USD conversion with user preference persistence
-- [x] **WCAG 2.1 AA Compliance** – **Completed**: Color contrast, keyboard navigation, and screen reader support
+- Our team continued to have constant regular communication about the status of the project, and needs of improvements. We mostly communicated through Google Meet and Whatsapp. Most team members worked together to solve problems occuring during development, and helped each other whenever necessary. We used Github to track out progress (via issues and the [project roadmap](https://github.com/orgs/bounswe/projects/134/views/4)). For the automated and manual deployment, Jenkins [web interface](http://fithubmp.xyz:8080/) was set up. All of these tools satisfied our use cases and we had no problem. [Selenium for the frontend]
 
-#### Testing Infrastructure
-- [x] **Comprehensive Unit Testing** – **Completed**: 97.3% frontend passing rate, ~80% backend coverage, ~90% mobile coverage
-- [x] **End-to-End Testing** – **Completed**: Selenium WebDriver implementation for critical user workflows
-- [x] **Integration Testing** – **Completed**: Cross-platform API validation and data flow verification
+### Requirements addressed in this milestone
 
-#### Admin and Moderation Features (Continued from Milestone 1)
-- [x] **Report Management System** – **Maintained**: Continued functionality from Milestone 1 with enhancements
-- [x] **Admin Dashboard** – **Enhanced**: Improved analytics and user management capabilities
-- [x] **Content Moderation** – **Maintained**: Continued safe community environment management
+- **Completed**:
 
-### Documentation and Process Deliverables
-- [x] **Unit Test Coverage Documentation** – Comprehensive testing strategy and results documentation
-- [x] **Demo Scenarios and Data Strategy** – Realistic demo preparation with populated database
-- [x] **Requirements Compliance Review** – Status of all software requirements with gap analysis
-- [x] **Customer Feedback Integration** – Documented responses to Milestone 1 and 2 feedback
-
-### Deployment Infrastructure
-- [x] **Production Environment** – Live deployment with HTTPS configuration and domain setup
-- [x] **Docker Configuration** – Complete containerization with environment variable management
-- [x] **CI/CD Pipeline** – Automated deployment process for continuous integration
-- [x] **Mobile Build Process** – Dockerized mobile application building and deployment
-
----
-
-## Evaluation of Deliverables Status and Impact on Project Plan (Reflection)
-
-### Milestone 2 Achievement Summary
-*Provide an honest assessment of what was accomplished, challenges faced, and lessons learned.*
-
-#### Successes
-- [List major achievements and successful implementations]
-- [Highlight areas where the team exceeded expectations]
-- [Note improvements in development process since Milestone 1]
-
-#### Challenges and Solutions
-- [Document technical challenges encountered]
-- [Explain how team coordination issues were addressed]
-- [Describe any scope adjustments made during development]
-
-#### Impact on Future Milestones
-- [How Milestone 2 results affect Milestone 3 planning]
-- [Adjustments needed for the final project timeline]
-- [Lessons learned that will improve future development]
+  - 1.1.2.7 Registered users should have the option to display badges (Home Cook, Experienced Home Cook) on their profile.
+  - 1.1.2.10 Registered users shall have a "Bookmarked Recipes" section in their profile, where they can save and access selected recipes for future reference.
+  - 1.1.2.12 Registered users shall be able to select their preferred application language(s).
+  - 1.1.2.13 Registered users shall be able to select their preferred date format (e.g. DD/MM/YYYY, MM/DD/YYYY).
+  - 1.1.2.14 Registered users shall be able to select their preferred currency.
+  - 1.1.2.15 Registered users shall be able to provide their date of birth.
+  - 1.1.2.16 Registered users shall be able to provide their nationality, or choose not to disclose it by selecting the "Do not specify" option.
+  - 1.1.3.2.4 Registered users shall be able to follow/unfollow other registered users.
+  - 1.1.3.2.5 Registered users shall be able to browse personal meal plans.
+  - 1.1.3.2.7 Registered users shall be able to bookmark recipes.
+  - 1.1.3.2.9 Registered users shall gain the badge of home cook if they provide 5 recipes.
+  - 1.1.3.2.10 Home cooks shall gain the title of experienced home cook if they have uploaded more than 10 recipes.
+  - 1.2.1.1: The system shall allow users to compare the prices of grocery products among retailers in an accessible table or list with clear labels and screen-reader support. Comparison data shall use standard formats for sharing across platforms.
+  - 1.2.1.2: The system shall allow users to filter search results based on dietary restrictions, preferences, and budget limits, with accessible controls and diverse dietary options.
+  - 1.2.3.1: The system shall display detailed cost breakdowns per serving for each recipe, using the user's local currency and accessible tables.
+  - 1.2.3.2: The system shall display detailed ingredient lists for each recipe, including quantities, allergen information, and market-specific prices, with accessible allergen warnings.
+  - 1.2.3.3: The system shall provide a ranking system that enables users to comment on and rate recipes based on taste and difficulty.
+  - 1.2.3.4: The system shall ensure that media are correctly displayed with recipe details, using broadly supported formats.
+  - 1.2.3.9: The system shall highlight positive contributions (e.g., recipe quality, constructive comments) through acknowledgments such as badges or reactions, while ensuring moderation against harmful content.
+  - 1.2.4.1: The system shall display random recipes fitting the user’s budget for breakfast, lunch, and dinner, in accessible and local formats.
+  - 1.2.4.2: The system shall generate meal plans based on user filters, using accessible interfaces and fair recipe selection.
+  - 1.2.4.3: The system shall classify recipes by meal tags, with accessible labels and diverse dietary options.
+  - 1.2.4.4: The system shall display the user’s meal plan accessibly, with text and visual options.
+  - 1.2.4.5: The system shall filter meal plans by price and preferences, using accessible controls and fair algorithms.
+  - 1.2.4.6: The system shall generate shopping lists from meal plans, in accessible and local formats.
+  - 1.2.4.7: The system shall calculate shopping lists transparently, with accessible and local currency displays.
+  - 1.2.4.8: The system shall display the total cost of shopping lists accessibly, in local currency.
+  - 1.2.4.9: The system shall indicate retailers for shopping list items, with accessible links and standard sharing formats.
+  - 1.2.4.10: The system shall detect allergens and provide accessible warnings, inclusive of diverse needs.
+  - 1.2.4.11: The system shall prioritize meal plans by cost, preferences, and availability, with fair and transparent criteria.
 
 ---
 
-## Evaluation of Tools and Processes Used to Manage Team Project
+### Planning and Team Process
 
-### Continued Tool Usage
-*Document which tools and processes from Milestone 1 were continued and how they performed:*
-
-- **Communication:** [Google Meet, WhatsApp, etc. - effectiveness assessment]
-- **Development:** [GitHub, Docker, etc. - any improvements made]
-- **Documentation:** [Wiki, Google Docs, etc. - how well they served the team]
-
-### New Tools and Processes
-*Document any new tools or processes adopted for Milestone 2:*
-
-- **[Tool/Process Name]:** [Description, rationale for adoption, effectiveness]
-- **[Testing Tools]:** [If new testing frameworks were adopted]
-- **[Development Tools]:** [Any new development or deployment tools]
-
-### Process Improvements
-- [Changes made to development workflow based on Milestone 1 experience]
-- [Improvements to team communication and coordination]
-- [Enhanced documentation or review processes]
-
-### Areas for Further Improvement
-- [Identified weaknesses in current processes]
-- [Plans for process improvements in final milestone]
+- After the milestone 1, as a team we decided to shift the ultimate deadline for main tasks to about 1 week before the presentation date of milestone 2. We reserved the remaining time for testing, fixing bugs and improvement. Another change was to set up an automated deployment pipeline, which greatly reduced the time spent on testing. Team formations were not altered, and no feature changes were made for later milestones. These altogether greatly imporved our pacing and time management. With the current pace, we aim to be able to finish up the remaining parts by the final milestone. Here is our [roadmap](https://github.com/orgs/bounswe/projects/134/views/4). [screenshots of the roadmap]
 
 ---
 
-## Requirements Addressed in This Milestone
-
-*Provide detailed progress on requirements implementation with current status:*
-
-### Meal Planning & Nutrition Features
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-
-### Recipe Management Enhancements  
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-
-### Community Features
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-
-### Multi-market Integration
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-
-### Performance & Security
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-- **[Requirement ID]:** [Description] - Status: **[Completed/In Progress/Not Started]**
-
-### Requirements Progress Legend
-- **Completed**: Feature is implemented, tested, documented, and deployed
-- **In Progress**: Development started but not yet complete
-- **Not Started**: Planned for future milestone
-
----
-
-## Planning and Team Process
-
-### Changes Since Milestone 1
-*Document specific changes made to improve development process:*
-
-#### Process Improvements Implemented
-Based on Milestone 1 reflection, the team implemented several key process improvements:
-
-- **Early Task Completion**: Tasks are now completed at least one week before deadlines to avoid last-minute issues, addressing the main challenge from Milestone 1
-- **Weekly Automated Deployment**: Implemented automated production deployment process to speed up delivery and testing, eliminating delays from manual deployment
-- **Enhanced Cross-team Communication**: Increased communication between teams to resolve blockers quickly through more frequent WhatsApp updates and Google Meet coordination sessions
-- **Improved Integration Testing**: Enhanced cross-team testing before merging to reduce integration conflicts, with each subgroup performing integration validation
-
-#### Impact Assessment
-These changes significantly improved team productivity and delivery quality:
-- **Reduced Integration Conflicts**: Earlier completion and better cross-team testing minimized last-minute merge issues
-- **Improved Code Quality**: More time for review and refinement led to higher quality implementations
-- **Better Customer Preparation**: Early completion allowed proper demo preparation and realistic data population
-- **Enhanced Team Coordination**: Regular subgroup meetings (Frontend, Backend, Mobile) combined with weekly general meetings improved workflow
-
-### Plan for Completing the Project
-
-#### Remaining Work for Final Milestone (Milestone 3)
-Based on our roadmap and customer feedback, the following features remain for final implementation:
-- **Activity Stream for Standards Compliance**: Identified by customer as most important feature
-- **Q&A Forum Implementation**: Expert/Dietitian answer permissions and question platform
-- **Recipe Approval System**: Dietitian approval workflow and user progression system
-- **Golden Information Feature**: Contextual nutritional information under recipes
-- **Enhanced Filtering Tags**: "Omega 3 rich" and "High Protein" filters in meal planner
-- **Schema.org Recipe Standard**: Implementation for better standardization
-
-#### Risk Assessment and Mitigation
-- **Technical Risk**: Activity Stream complexity → Early prototype development and standards research
-- **Time Risk**: Multiple new features → Prioritize by customer importance (Activity Stream first)
-- **Integration Risk**: New features with existing system → Incremental development and testing
-- **Standards Compliance Risk**: W3C Activity Streams implementation → Dedicated standards review session
-
-### GitHub Projects Board Documentation
-
-The team utilizes GitHub Projects with comprehensive milestone tracking and issue management:
-
-**MVP Milestone Views:**
-- [[MVP Milestone View 1](https://github.com/orgs/bounswe/projects/134/views/5?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)](https://github.com/orgs/bounswe/projects/134/views/5?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)
-- [[MVP Milestone View 2](https://github.com/orgs/bounswe/projects/134/views/4?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)](https://github.com/orgs/bounswe/projects/134/views/4?filterQuery=milestone%3A%22CMPE451+MVP+Milestone%22)
-
-**Tracking Methodology:**
-- GitHub Projects using **labels**, **milestones**, and **views** to visualize progress and dependencies
-- Each issue assigned to team member and linked to relevant milestone
-- Weekly progress reviews during lab sessions and general meetings
-- Issue labeling system (frontend, backend, mobile) for task grouping and coordination
-
-### Updated Project Timeline
-
-**Development Practices Maintained:**
-- **Iterative Development**: Issue-based development using feature branches
-- **Quality Assurance**: Peer reviews on pull requests to ensure code quality and consistent standards  
-- **Integration Testing**: Regular integration and testing after each major feature implementation
-- **Documentation**: Comprehensive wiki maintenance and meeting note documentation
-
-**Weekly Meeting Structure:**
-- **General Team Meetings**: Weekly coordination across all subgroups for task assignment and evaluation
-- **Subgroup Meetings**: Frontend, Backend, and Mobile teams hold weekly focused development sessions
-- **Lab Sessions**: Weekly progress reviews and milestone coordination with instructors
-
-**Coordination Tools:**
-- **GitHub**: Primary tool for issue tracking, code review, and project management
-- **WhatsApp**: Daily communication and quick problem-solving
-- **Google Meet**: Weekly subgroup sync meetings and general team coordination
-- **Wiki Documentation**: Shared knowledge base for decisions, meeting notes, and technical specifications
-
----
 
 ## Utilized Standards
-
-*Document the key W3C standards applied in your project. For each standard, you must:*
 
 ### Web Content Accessibility Guidelines (WCAG 2.1)
 - **Standard:** [WCAG 2.1 AA Level]
@@ -279,8 +213,6 @@ The team utilizes GitHub Projects with comprehensive milestone tracking and issu
 ---
 
 ## UX Design
-
-*Demonstrate how your project's design actively embodies principles of accessibility and inclusivity for smart environments.*
 
 ### 1. Key Use Case Description
 
@@ -330,8 +262,7 @@ Zeynep receives Kevin's shopping list and uses it as an opportunity for English 
 - Translation feature implementation allowing users to switch languages contextually (ingredient-level translation)
 - Simplified navigation flows that accommodate different technical skill levels
 
-#### Inclusivity  
-*How does your system consider and accommodate diverse user needs, backgrounds, or contexts?*
+#### Inclusivity
 
 **Economic Diversity:**
 - **Budget-Conscious Features**: Multi-market price comparison (A101, ŞOK, Migros, BIM) enabling users to find most affordable options
@@ -355,7 +286,6 @@ Zeynep receives Kevin's shopping list and uses it as an opportunity for English 
 - Multi-generational usage patterns with appropriate language and cultural adaptations
 
 #### Ethical Considerations
-*What potential ethical risks did you identify and what design features mitigate them?*
 
 **Identified Risks and Mitigations:**
 
@@ -382,8 +312,6 @@ Zeynep receives Kevin's shopping list and uses it as an opportunity for English 
 ---
 
 ## Testing
-
-*Demonstrate a thoughtful, multi-layered approach to ensuring product quality and reliability.*
 
 ### Testing Strategy Overview
 Our testing approach encompasses multiple layers to ensure comprehensive coverage and reliability of the FitHub platform. The team successfully implemented comprehensive testing across all three platforms during Milestone 2.
@@ -600,11 +528,6 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 ---
 
 ## Individual Contributions
-
-*This section should only include personal contributions between Customer Milestone 1 and Customer Milestone 2.*
-
-*Each team member should add their individual contribution using the format below, sorted alphabetically by surname:*
-
 ---
 
 ### [Team Member Name]
@@ -636,31 +559,6 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 - [Brief summary of conflicts and how they were resolved]
 
 **Additional Information:** [Any additional significant tasks not listed above]
-
-### Bahadır Demirel
-**Responsibilities:** I was responsible for the frontend translation of the web application to ensure it supports multiple languages. Additionally, I was assigned the task of creating an analytics display to show important data about the system's usage to the administrators.
-
-**Main Contributions:** For Customer Milestone 2, I successfully implemented the i18n library to handle all translations. Since the project is dynamic, I constantly updated the translation files whenever new pages were created or content was changed. This required me to commit a high number of Pull Requests (PRs) to the GitHub repository to keep the translations synchronized. I also completed the analytics dashboard, which now fetches and displays the total number of users, comments, and recipes.
-
-**Significant Issues:**
-#### Code-related Issues:
-1. **[FRONTEND - Implement Translation Sections]** [[Issue #624](https://github.com/bounswe/bounswe2025group6/issues/624)] - [Translating sections are added]
-2. **[FRONTEND - Implement Analytics Feature]** [[Issue #571](https://github.com/bounswe/bounswe2025group6/issues/571)] - [Analytics data is fetched and displayed on dashboard]
-3. **[FRONTEND - Implement Unit Tests and Missing Translation Sections]** [[Issue #632](https://github.com/bounswe/bounswe2025group6/issues/632)] - [Implemented unit tests and translated missing parts]
-
-#### Non-code-related Issues:
-1. **[Add Demo Data]** [[Issue #609](https://github.com/bounswe/bounswe2025group6/issues/609)] - [Entered mock data for MVP Demo Day]
-2. **[Add Week 8 Weekly Efforts]** [[Issue #570](https://github.com/bounswe/bounswe2025group6/issues/570)] - [Tracked team members' contributions for weekly report.]
-
-**Pull Requests:**
-- **Created:** [[PR #523](https://github.com/bounswe/bounswe2025group6/pull/523)] - [Compe352 texts converted to Cmpe451 in web pages]
-- **Created:** [[PR #552](https://github.com/bounswe/bounswe2025group6/pull/552)] - [Unit tests for EmailVerification/LoginVerification/RegisterVerification]
-- **Created:** [[PR #572](https://github.com/bounswe/bounswe2025group6/pull/572] - [Implemented analytics to dashboard]
-- **Created:** [[PR #625](https://github.com/bounswe/bounswe2025group6/pull/625] - [Implemented translation for changed/created pages]
-- **Created:** [[PR #633](https://github.com/bounswe/bounswe2025group6/pull/633] - [Implemented translation for missed parts and implemented unit tests]
-- **Reviewed:** [[PR #564](https://github.com/bounswe/bounswe2025group6/pull/564)] - [Selenium setup and implemented e2e test files]
-
-**Conflicts and Resolutions:** Translating was really hard because it takes too many times to translate and I had to translate every time when a new page is created or an existant page is changed. That's why it took so many times. Also, I tried to implement unit tests in PR#633, but I couldn't be able to do it. Thanks to Ahmet Selçuk, he helped me to fix it. He is the star of the team in this semester.
 
 ---
 
@@ -699,6 +597,56 @@ Aligning the "Discover Recipes" page filtering logic with the backend API was th
 
 ---
 
+### Bahadır Demirel
+**Responsibilities:** I was responsible for the frontend translation of the web application to ensure it supports multiple languages. Additionally, I was assigned the task of creating an analytics display to show important data about the system's usage to the administrators.
+
+**Main Contributions:** For Customer Milestone 2, I successfully implemented the i18n library to handle all translations. Since the project is dynamic, I constantly updated the translation files whenever new pages were created or content was changed. This required me to commit a high number of Pull Requests (PRs) to the GitHub repository to keep the translations synchronized. I also completed the analytics dashboard, which now fetches and displays the total number of users, comments, and recipes.
+
+**Significant Issues:**
+#### Code-related Issues:
+1. **[FRONTEND - Implement Translation Sections]** [[Issue #624](https://github.com/bounswe/bounswe2025group6/issues/624)] - [Translating sections are added]
+2. **[FRONTEND - Implement Analytics Feature]** [[Issue #571](https://github.com/bounswe/bounswe2025group6/issues/571)] - [Analytics data is fetched and displayed on dashboard]
+3. **[FRONTEND - Implement Unit Tests and Missing Translation Sections]** [[Issue #632](https://github.com/bounswe/bounswe2025group6/issues/632)] - [Implemented unit tests and translated missing parts]
+
+#### Non-code-related Issues:
+1. **[Add Demo Data]** [[Issue #609](https://github.com/bounswe/bounswe2025group6/issues/609)] - [Entered mock data for MVP Demo Day]
+2. **[Add Week 8 Weekly Efforts]** [[Issue #570](https://github.com/bounswe/bounswe2025group6/issues/570)] - [Tracked team members' contributions for weekly report.]
+
+**Pull Requests:**
+- **Created:** [[PR #523](https://github.com/bounswe/bounswe2025group6/pull/523)] - [Compe352 texts converted to Cmpe451 in web pages]
+- **Created:** [[PR #552](https://github.com/bounswe/bounswe2025group6/pull/552)] - [Unit tests for EmailVerification/LoginVerification/RegisterVerification]
+- **Created:** [[PR #572](https://github.com/bounswe/bounswe2025group6/pull/572] - [Implemented analytics to dashboard]
+- **Created:** [[PR #625](https://github.com/bounswe/bounswe2025group6/pull/625] - [Implemented translation for changed/created pages]
+- **Created:** [[PR #633](https://github.com/bounswe/bounswe2025group6/pull/633] - [Implemented translation for missed parts and implemented unit tests]
+- **Reviewed:** [[PR #564](https://github.com/bounswe/bounswe2025group6/pull/564)] - [Selenium setup and implemented e2e test files]
+
+**Conflicts and Resolutions:** Translating was really hard because it takes too many times to translate and I had to translate every time when a new page is created or an existant page is changed. That's why it took so many times. Also, I tried to implement unit tests in PR#633, but I couldn't be able to do it. Thanks to Ahmet Selçuk, he helped me to fix it. He is the star of the team in this semester.
+
+---
+
+### Muhammed Ekinci
+
+---
+
+### Ahmet Selcuk Ersoy
+
+---
+
+### Ahmet Hacioglu
+
+---
+
+### Taha Ensar Kukul
+
+---
+
+### Ali Gokcek
+
+---
+
+### Talha Ozdogan
+
+---
 
 ### Celil Özkan
 #### **Responsibilities**
@@ -852,6 +800,30 @@ Since we were only 2 people with Özgür and developed in our own times, no majo
 
 ---
 
+### Cem Sarpkaya
+
+- Responsibilities: I was responsible for the setup of automated deployment pipeline, maintenance of the deployed system, communication between components of the sytem, bug fixes, containerization and configuration. I was also responsible for the communication between the teaching staff, customer, and team members.
+
+- Main contributions: I configured the automated deployment via Jenkins, seperated the configurations for HTTP and HTTPS for interoperability, dockerized the process of building a mobile application package, made small improvements on the performance, and fixed bugs.
+
+- Significant issues:
+  - Code related:
+    - [#626](https://github.com/bounswe/bounswe2025group6/issues/626) Backend dietary info fix
+    - [#509](https://github.com/bounswe/bounswe2025group6/issues/509) Automated deployment configuration
+    - [#636](https://github.com/bounswe/bounswe2025group6/issues/636) Dockerfile for building the mobile application package
+  - Non code related:
+    - [#607](https://github.com/bounswe/bounswe2025group6/issues/607) Documented the notes of meeting 5
+    - [#608](https://github.com/bounswe/bounswe2025group6/issues/608) Prepared the milestone 2 report
+    - [#551](https://github.com/bounswe/bounswe2025group6/issues/551) Reviewed the backend testing status
+
+Pull requests:
+
+- [#637](https://github.com/bounswe/bounswe2025group6/pull/637) Mobile application Dockerfile
+- [#627](https://github.com/bounswe/bounswe2025group6/pull/627) Dietary info fix
+- [#510](https://github.com/bounswe/bounswe2025group6/pull/510) Automated deployment configuration
+
+---
+
 ### Özgür Savaşcıoğlu
 **Responsibilities:** I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
 
@@ -886,81 +858,9 @@ In addition to coding tasks, I contributed to maintaining and updating documenta
 - Reviewed [PR #482 – Ingredient Prices by Celil](https://github.com/bounswe/bounswe2025group6/pull/482)
 **Conflicts and Resolutions:**
 No major conflicts occurred during merges. Minor merge issues related to dependency synchronization were resolved through communication with the backend teammate.
+
 ---
 
 ## Pre-release Software
 
-### Release Information
-- **Release Name:** 0.2.0-beta
-- **Tag Name:** customer-milestone-2_cmpe451-fall2025
-- **Release Description:** [Brief description of requirements covered in this milestone]
-
-### Dockerized Applications
-
-#### Web Application
-**Docker Configuration:**
-- `docker-compose.yml` provided in project root
-- `.env.example` file with all required environment variables
-- Clear instructions in README.md for development and production setup
-
-#### Mobile Application  
-**Docker Configuration:**
-- Dedicated Dockerfile for mobile application build
-- `.env.example` file for mobile-specific environment variables
-- Build instructions for both development and production
-
-### Deployment Instructions
-
-#### Prerequisites
-- Docker and Docker Compose installed
-- [Any other system requirements]
-
-#### Quick Start
-```bash
-# Clone repository
-git clone [repository-url]
-cd [project-directory]
-
-# Copy environment configuration
-cp .env.example .env
-
-# Start all services
-docker-compose up -d
-
-# Access applications
-# Web: http://localhost:3000
-# API: http://localhost:8000
-```
-
-#### Detailed Setup
-*[Link to comprehensive setup documentation in README.md]*
-
-### Demo Preparation
-- [List of features ready for demonstration]
-- [Known limitations or mock data usage]
-- [Demo scenario overview]
-
----
-
-## Appendices
-
-### A. Meeting Notes Links
-- [Link to all weekly meeting notes for the milestone period]
-- [Link to subgroup meeting notes]
-- [Link to customer feedback sessions]
-
-### B. Technical Documentation
-- [Link to API documentation updates]
-- [Link to database schema changes]
-- [Link to deployment guides]
-
-### C. Testing Documentation
-- [Link to test reports]
-- [Link to coverage reports]
-- [Link to testing strategy documents]
-
----
-
-*Report prepared by: [Team Name/Members]*  
-*Date: [Submission Date]*  
-*Version: 0.2.0-beta*
+[fithub-0.2.0-beta](https://github.com/bounswe/bounswe2025group6/releases/tag/customer-milestone-2_cmpe451-fall2025)
