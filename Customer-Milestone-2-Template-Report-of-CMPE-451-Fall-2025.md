@@ -877,7 +877,39 @@ Because I handled a large portion of the **direct implementation workload**, thi
 
 ---
 
-## Ahmet Hacioglu
+## Ahmet Ertuğrul Hacıoğlu
+
+**Responsibilities:** I was a member of the Frontend team, actively contributing to both technical implementation and project coordination. My key responsibilities included participating in frontend subgroup meetings to determine milestone distributions, documenting team decisions, and implementing critical meal planning functionality and comprehensive testing infrastructure. I also took on coordination tasks such as organizing meeting documentation and facilitating milestone planning discussions. Lastly, I helped to create scenarios for presentation.
+
+**Main Contributions:** For Customer Milestone 2, I was primarily responsible for implementing the core **Meal Planner and Shopping List system**, which represents the central MVP feature of our application. My work focused on creating a comprehensive meal planning interface that allows users to discover recipes, create meal plans, generate shopping lists, and manage their saved plans. Additionally, I significantly contributed to the project's **testing infrastructure** by implementing comprehensive unit tests across multiple critical pages and components. I also played a coordination role by documenting lab meetings and facilitating team communication throughout the milestone period.
+
+**Significant Issues:** *(Only sharing most significant top 3 issues per category)*
+
+#### Code-related Issues:
+1. **FRONTEND - Meal Planner & Shopping Page Implementation** [[Issue #574](https://github.com/bounswe/bounswe2025group6/issues/574)] - Implemented the complete meal planning system with recipe filtering, plan creation, and shopping list generation
+2. **Implement Comprehensive Unit Testing** [[Issue #628](https://github.com/bounswe/bounswe2025group6/issues/628)] - Created extensive unit test suite covering profile, admin, community, meal planner, and shopping list pages
+3. **Unit Tests for ForgotPasswordPage and ResetPasswordPage** [[Issue #546](https://github.com/bounswe/bounswe2025group6/issues/546)] - Implemented comprehensive unit tests for password reset flow validation
+
+#### Non-code-related Issues:
+1. **Lab 7 Report Documentation** [[Issue #584](https://github.com/bounswe/bounswe2025group6/issues/584)] - Created and coordinated Lab 7 report documentation for milestone preparation
+2. **Write Initial Draft of Milestone Report 2** [[Issue #642](https://github.com/bounswe/bounswe2025group6/issues/642)] - Initiated the Customer Milestone 2 report documentation process
+3. **Lab 6 Meeting Notes** [[Issue #562](https://github.com/bounswe/bounswe2025group6/issues/562)] - Documented Lab 6 meeting proceedings and action items
+
+**Pull Requests:**
+- **Created:** [[PR #575](https://github.com/bounswe/bounswe2025group6/pull/575)] - Comprehensive meal planning system implementation with filtering, planning, and shopping list features
+- **Created:** [[PR #629](https://github.com/bounswe/bounswe2025group6/pull/629)] - Comprehensive unit tests for profile, admin login, admin reports, community pages, meal planner, and shopping list
+- **Created:** [[PR #550](https://github.com/bounswe/bounswe2025group6/pull/550)] - Unit tests for ForgotPasswordPage and ResetPasswordPage with multi-step flow validation
+- **Created:** [[PR #479](https://github.com/bounswe/bounswe2025group6/pull/479)] - Recipe steps handling and edit page functionality fixes
+- **Reviewed:** [[PR #641](https://github.com/bounswe/bounswe2025group6/pull/641)] - Backend testing documentation enhancement
+- **Reviewed:** [[PR #623](https://github.com/bounswe/bounswe2025group6/pull/623)] - Frontend authentication end-to-end test fixes
+- **Reviewed:** [[PR #577](https://github.com/bounswe/bounswe2025group6/pull/577)] - Meal planner filtering and CSS improvements
+- **Reviewed:** [[PR #549](https://github.com/bounswe/bounswe2025group6/pull/549)] - DashboardPage and HomePage unit tests
+- **Reviewed:** [[PR #503](https://github.com/bounswe/bounswe2025group6/pull/503)] - Ingredient and recipe detail page styling improvements
+
+**Conflicts and Resolutions:**
+- During the meal planner implementation, I encountered integration challenges with the backend API endpoints that required close coordination with the backend team to ensure proper data flow and filtering functionality. These were resolved through collaborative debugging sessions and API specification alignment.
+
+**Additional Information:** Beyond the listed contributions, I actively participated in team coordination by facilitating frontend subgroup meetings and maintaining comprehensive documentation of team decisions. I also contributed to milestone planning discussions and helped coordinate cross-team integration efforts. My testing implementations significantly improved the project's overall test coverage, contributing to the 97.3% frontend test passing rate achieved during Milestone 2.
 
 ---
 
