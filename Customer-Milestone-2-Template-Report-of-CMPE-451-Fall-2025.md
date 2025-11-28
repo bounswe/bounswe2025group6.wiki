@@ -186,29 +186,58 @@ During the MVP milestone presentation on November 25, 2025, the customer provide
 ## Utilized Standards
 
 ### Web Content Accessibility Guidelines (WCAG 2.1)
-- **Standard:** [WCAG 2.1 AA Level]
-- **Implementation:** [Link to relevant GitHub issue/PR]
-- **Description:** [How implementation fulfills the requirements - e.g., color contrast ratios, keyboard navigation, screen reader support]
+
+**Standard:** WCAG 2.1 — Level AA  
+**Reference:** https://www.w3.org/TR/WCAG21/  
+**Implementation:** [Insert relevant GitHub issue/PR link]
+
+**Description:**  
+We ensured that all UI components meet minimum accessibility criteria: colour contrast ratios follow WCAG recommendations (e.g., 4.5:1 for normal text), all interactive elements are reachable via keyboard navigation, images and multimedia include appropriate alt-text or captions, and the layout remains responsive across devices. These improvements support users with visual, motor, and cognitive accessibility needs.
+
+---
 
 ### Internationalization (i18n)
-- **Standard:** [W3C Internationalization Guidelines]
-- **Implementation:** [Link to relevant GitHub issue/PR] 
-- **Description:** [How language switching, RTL support, and locale formatting fulfill internationalization requirements]
 
-### HTML5 Semantic Markup
-- **Standard:** [HTML5 Specification]
-- **Implementation:** [Link to relevant GitHub issue/PR]
-- **Description:** [How semantic elements and accessibility attributes fulfill web standards]
+**Standard:** W3C Internationalization (i18n) guidelines / multilingual best practices  
+**Reference:** https://www.w3.org/International/  
+**Implementation:** [Insert relevant GitHub issue/PR link]
 
-### Progressive Web App Standards
-- **Standard:** [PWA Specifications]
-- **Implementation:** [Link to relevant GitHub issue/PR]
-- **Description:** [If applicable - service workers, manifest, responsive design]
+**Description:**  
+The application supports multiple languages (e.g., English and Turkish), allows user selection of locale-based settings, and handles formatting of dates, numbers, and currency according to user locale. All UI strings are externalized, and dynamic content is localized. This ensures a consistent multilingual user experience and expands accessibility to global audiences.
 
-### API Design Standards
-- **Standard:** [RESTful API Design Principles]
-- **Implementation:** [Link to relevant GitHub issue/PR]
-- **Description:** [How backend API design follows REST principles and HTTP standards]
+---
+
+### Semantic HTML5 / Web Standards Compliance
+
+**Standard:** HTML5 semantic markup and related W3C web standards  
+**Reference:** https://www.w3.org/standards/  
+**Implementation:** [Insert relevant GitHub issue/PR link]
+
+**Description:**  
+The frontend follows semantic HTML5 structure using elements such as `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>`. ARIA roles are used where necessary to improve assistive technology compatibility. All HTML, CSS, and JS conform to W3C-compliant coding practices, improving accessibility, browser compatibility, and maintainability.
+
+---
+
+### Progressive Web App (PWA) Standards
+
+**Standard:** PWA specifications including service workers, web app manifest, offline capabilities, and responsive design  
+**Reference:** https://en.wikipedia.org/wiki/Progressive_web_app  
+**Implementation:** [Insert relevant GitHub issue/PR link]
+
+**Description:**  
+The application applies PWA principles where relevant: a web app manifest defines icons and startup behaviour, service workers manage caching for offline usage, and responsive design ensures usability on both mobile and desktop devices. These features enhance reliability and provide an app-like user experience.
+
+---
+
+### RESTful API Design Principles / HTTP API Standards
+
+**Standard:** REST API principles such as statelessness, resource-based endpoint design, standard HTTP methods, and meaningful status codes  
+**Reference:** https://arxiv.org/abs/2305.07346  
+**Implementation:** [Insert relevant GitHub issue/PR link]
+
+**Description:**  
+The backend API follows RESTful conventions. Endpoints are organized around clear resources (e.g., `/users`, `/recipes`, `/ingredients`), standard HTTP methods (GET, POST, PUT/PATCH, DELETE) are used appropriately, and responses include meaningful status codes with JSON-formatted bodies. This ensures predictability, interoperability, and ease of integration with external systems.
+
 
 ---
 
