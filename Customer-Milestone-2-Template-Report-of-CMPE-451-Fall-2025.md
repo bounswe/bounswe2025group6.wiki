@@ -570,7 +570,7 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 ## Individual Contributions
 ---
 
-### [Team Member Name]
+## [Team Member Name]
 
 **Responsibilities:** [General description of responsibilities assigned to you]
 
@@ -602,7 +602,7 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 
 ---
 
-### Seyit Mustafa Demir
+## Seyit Mustafa Demir
 
 
 **Responsibilities:** I was responsible for implementing core interactive features within the mobile application, specifically focusing on recipe details, user engagement, and search functionality. My primary duties included developing the recipe rating system, displaying nutritional and cost information with currency conversion, and ensuring the "Discover Recipes" page offered a seamless user experience through advanced filtering and pagination. I also took charge of generating mock data for milestones.
@@ -637,7 +637,7 @@ Aligning the "Discover Recipes" page filtering logic with the backend API was th
 
 ---
 
-### Bahadır Demirel
+## Bahadır Demirel
 **Responsibilities:** I was responsible for the frontend translation of the web application to ensure it supports multiple languages. Additionally, I was assigned the task of creating an analytics display to show important data about the system's usage to the administrators.
 
 **Main Contributions:** For Customer Milestone 2, I successfully implemented the i18n library to handle all translations. Since the project is dynamic, I constantly updated the translation files whenever new pages were created or content was changed. This required me to commit a high number of Pull Requests (PRs) to the GitHub repository to keep the translations synchronized. I also completed the analytics dashboard, which now fetches and displays the total number of users, comments, and recipes.
@@ -664,7 +664,7 @@ Aligning the "Discover Recipes" page filtering logic with the backend API was th
 
 ---
 
-### Muhammed Ekinci
+## Muhammed Ekinci
 
 #### Responsibilities
 During this milestone cycle, I mainly focused on implementing critical mobile features required for the continuity and stability of the project. I developed features such as bookmarking, follow/unfollow, and account deletion, which significantly improved user experience and aligned the mobile app with our long-term roadmap.
@@ -747,7 +747,7 @@ My efforts combined both technical development and project-level coordination, h
 ---
 
 
-### Ahmet Selçuk Ersoy
+## Ahmet Selçuk Ersoy
 
 **Responsibilities:**  
 I was primarily responsible for frontend development with a focus on UI/UX improvements, feature implementation, styling revisions, performance and stability fixes.  
@@ -849,7 +849,7 @@ Because I handled a large portion of the **direct implementation workload**, thi
 
 ---
 
-### Ali Gokcek
+## Ali Gokcek
 
 **Responsibilities:** I served as the coordinator for the mobile team, responsible for arranging and delegating tasks. On the technical side, I implemented the "Meal Planner" feature, which serves as the core functionality of our mobile application.
 
@@ -880,15 +880,15 @@ Because I handled a large portion of the **direct implementation workload**, thi
 
 ---
 
-### Ahmet Hacioglu
+## Ahmet Hacioglu
 
 ---
 
-### Taha Ensar Kukul
+## Taha Ensar Kukul
 
 ---
 
-### Talha Ozdogan
+## Talha Ozdogan
 
 #### Responsibilities
 My main responsibility has been developing and improving the FitHub mobile app as part of our mobile team of four people. I worked on delivering features that keep the app functional, consistent, and aligned with our project requirements. This included implementing localization across multiple screens, adding analytics to understand how users interact with the app, and building the badge system that is showed in various places in the app. I also spent time improving UI elements so new features fit smoothly into the overall design.
@@ -959,7 +959,7 @@ Beyond development, I contributed to milestone scenario documentation (Issue [#5
 
 ---
 
-### Celil Özkan
+## Celil Özkan
 #### **Responsibilities**
 I continued working as a core member of the backend team together with Özgür. Throughout this milestone interval, I was responsible for **implementing and maintaining backend functionalities**, **fixing logic-level bugs**, **improving endpoint correctness**, and **ensuring unit test completeness across recipes and ingredients**. Beyond backend development, I took an active role in **planning the second milestone roadmap**, **monitoring team progress**, and **ensuring alignment across subgroups**. I also consistently **reviewed pending issues**, **guided teammates on missing tasks**, and **supported documentation efforts** such as milestone deliverables, weekly efforts, and unit test coverage summaries.
 
@@ -1111,7 +1111,7 @@ Since we were only 2 people with Özgür and developed in our own times, no majo
 
 ---
 
-### Cem Sarpkaya
+## Cem Sarpkaya
 
 - **Responsibilities:** I was responsible for the setup of automated deployment pipeline, maintenance of the deployed system, communication between components of the sytem, bug fixes, containerization and configuration. I was also responsible for the communication between the teaching staff, customer, and team members.
 
@@ -1135,7 +1135,7 @@ Since we were only 2 people with Özgür and developed in our own times, no majo
 
 ---
 
-### Özgür Savaşcıoğlu
+## Özgür Savaşcıoğlu
 **Responsibilities:** I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
 
 **Main Contributions:** My main contributions were centered around backend development. These included implementing comprehensive unit tests and the required documentation, developing the badge system and user recipe count functionality, implementing the unbookmark feature, and adding the health rating calculation. I also fixed several bugs such as the deleted-user login issue and the health rating calculation error.
