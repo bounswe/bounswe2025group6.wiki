@@ -749,19 +749,16 @@ My efforts combined both technical development and project-level coordination, h
 
 ### Ahmet Selçuk Ersoy
 
----
 
 **Responsibilities:**  
 My primary responsibility throughout Customer Milestone 2 was frontend development, with a particular focus on page functionality, UI/UX enhancements, visual consistency, and performance-based refinement. I was mainly assigned to Ingredient/Recipe components, nutrition and rating systems, pricing representation and theme alignment; however, I frequently contributed outside my original scope when needed, especially in cases where milestone progress depended on fast resolution. During the milestone I also played a stabilizing role — identifying bugs, refactoring logic, coordinating backend fixes, assisting with deployment database recovery, creating mock test data, reviewing PRs and delivering urgent hotfixes to ensure the product remained functional and presentable.
 
----
 
 **Main Contributions:**  
 At the beginning of this milestone, I structured and published the frontend task distribution for the team, assigning areas such as Ingredient/Recipe/Rating development to myself, Meal Planner functionality to Ahmet, Bookmark/Following & Profile redesign to Taha, language fixes to Bahadır, and testing responsibilities collectively. While I successfully completed all items under my allocated scope — including nutrition visualizations, multi-market price displays, rating implementation, theme restructuring and unit/price consistency — I also took on additional work from other members' domains when progress slowed or deadlines approached. This included further development of the Meal Planner page, implementing bookmarking and following functionality, redesigning profile and community screens, refining pagination and allergen logic, and improving interaction flows across multiple pages.
 
 I additionally contributed to system reliability by developing frontend unit tests, detecting nutritional and cost calculation inaccuracies from backend, and helping restore our broken deployment database with newly prepared mock data. As the demo date approached, I also delivered multiple last-minute fixes such as broken test corrections, css repairs and layout adjustments — ensuring milestone delivery was smooth, stable, and visually consistent. In summary, a considerable portion of visible frontend progress in this milestone was shaped through my implementation, debugging, and last-phase stabilization efforts.
 
----
 
 ### Significant Issues
 
@@ -784,8 +781,6 @@ I additionally contributed to system reliability by developing frontend unit tes
   Revised and structured requirement documents to reflect customer expectations accurately.
 
 - —
-
----
 
 ### Pull Requests
 
@@ -843,10 +838,11 @@ I additionally contributed to system reliability by developing frontend unit tes
 - **PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552) – Styling Review**  
 - **PR [#571](https://github.com/bounswe/bounswe2025group6/pull/571) – Analytics Review**
 
----
+**Conflicts and Resolutions:**  
+Because I handled most sections independently and drove the majority of my own implementation tasks, I did not encounter any major merge conflicts during this milestone. The only conflicts I faced were small and style-related, often caused by overlapping CSS or UI adjustments. These were resolved quickly through minor refactoring and alignment of styling conventions, without requiring significant review cycles or blocking development progress.
 
 **Additional Information:**  
-Because I handled a large portion of the **direct implementation workload**, this milestone naturally contains fewer non-code tasks. The majority of my contribution existed in UI development, refactor work, testing, debugging, feature delivery, and emergency stabilization — especially in the final sprint window.
+Because I handled a large portion of the **direct implementation workload**, this milestone naturally contains fewer non-code tasks for myself. The majority of my contribution existed in UI development, refactor work, testing, debugging, feature delivery, and emergency stabilization — especially in the final sprint window.
 
 ---
 
