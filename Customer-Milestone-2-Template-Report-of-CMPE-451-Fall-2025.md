@@ -747,100 +747,101 @@ My efforts combined both technical development and project-level coordination, h
 ---
 
 
-## Ahmet Selçuk Ersoy
+### Ahmet Selçuk Ersoy
+
+---
 
 **Responsibilities:**  
-I was primarily responsible for frontend development with a focus on UI/UX improvements, feature implementation, styling revisions, performance and stability fixes.  
-My main areas included Ingredient/Recipe pages, rating functionality, nutritional data display, cost and pricing mechanisms, and general interface consistency. Although initially scoped to these areas, I voluntarily expanded my responsibility beyond expected boundaries — contributing to Meal Planner upgrades, bookmark/follow system, profile/community design, and urgent hotfix work before the demo.  
-I also supported testing, bug detection, deployment recovery, and sprint documentation.
+My primary responsibility throughout Customer Milestone 2 was frontend development, with a particular focus on page functionality, UI/UX enhancements, visual consistency, and performance-based refinement. I was mainly assigned to Ingredient/Recipe components, nutrition and rating systems, pricing representation and theme alignment; however, I frequently contributed outside my original scope when needed, especially in cases where milestone progress depended on fast resolution. During the milestone I also played a stabilizing role — identifying bugs, refactoring logic, coordinating backend fixes, assisting with deployment database recovery, creating mock test data, reviewing PRs and delivering urgent hotfixes to ensure the product remained functional and presentable.
 
 ---
 
 **Main Contributions:**  
+At the beginning of this milestone, I structured and published the frontend task distribution for the team, assigning areas such as Ingredient/Recipe/Rating development to myself, Meal Planner functionality to Ahmet, Bookmark/Following & Profile redesign to Taha, language fixes to Bahadır, and testing responsibilities collectively. While I successfully completed all items under my allocated scope — including nutrition visualizations, multi-market price displays, rating implementation, theme restructuring and unit/price consistency — I also took on additional work from other members' domains when progress slowed or deadlines approached. This included further development of the Meal Planner page, implementing bookmarking and following functionality, redesigning profile and community screens, refining pagination and allergen logic, and improving interaction flows across multiple pages.
 
-At the start of Milestone 2, I organized and published the **Frontend Task Split**, assigning responsibility scopes as:
-
-| Frontend Task Allocation — Planned by Me |
-|---|
-| **Ingredients/Recipe/Rating → Selçuk** |
-| Meal Planner Page → Ahmet |
-| Bookmark/Following + Profile Revamp → Taha |
-| Language Text Fixes → Bahadır |
-| Unit Tests → Shared |
-
-Even though the responsibilities were divided, I ended up performing work **beyond my assigned scope**, picking up tasks that were incomplete, time-sensitive or blocking milestone progress.
-
-### Contributions under my assigned area:
-- Implemented ingredient & recipe rating functionality  
-- Displayed prices across four different markets  
-- Displayed ingredient allowed units and recipe ingredient quantities  
-- Displayed total nutrition breakdown for recipes  
-- Applied UI theme alignment across main recipe pages  
-- Nutrition & health rating implementation  
-- Cost-per-market + lowest-cost display logic  
-- Currency auto-adjustment per user preference  
-
-### Contributions beyond my allocated scope:
-- **Meal Planner filters & UI fixes** (partially owned by Ahmet)  
-- **Bookmark & following interaction system** (assigned originally to Taha)  
-- **Profile & community UI/UX refresh + visual modernisation**  
-- Ingredient pagination, allergen and base unit/value fix  
-- Created + integrated mock dataset when database broke on deployment  
-
-### Stability & Testing Contributions:
-- Developed unit tests for DashboardPage & HomePage  
-- Detected backend dietary value errors & incorrect cost response  
-- Executed urgent **test hotfixes written by teammates** before demo  
-- Resolved last-minute CSS/UI issues to ensure smooth demo experience  
-
-Overall, a large portion of visible frontend development during Milestone 2 reflects my implementation, debugging, visual refinement, and last-minute stabilization improvements.
+I additionally contributed to system reliability by developing frontend unit tests, detecting nutritional and cost calculation inaccuracies from backend, and helping restore our broken deployment database with newly prepared mock data. As the demo date approached, I also delivered multiple last-minute fixes such as broken test corrections, css repairs and layout adjustments — ensuring milestone delivery was smooth, stable, and visually consistent. In summary, a considerable portion of visible frontend progress in this milestone was shaped through my implementation, debugging, and last-phase stabilization efforts.
 
 ---
 
-### Significant Issues *(Top 3 only — Code & Non-code)*
+### Significant Issues
 
-#### Code-related Issues:
-1. **Meal Planner Filtering & CSS Fix** — [Issue #576](https://github.com/bounswe/bounswe2025group6/issues/576)  
-   Filtering rework, UI consistency, layout/styling repair  
-2. **Profile & Community UI Refresh** — [Issue #582](https://github.com/bounswe/bounswe2025group6/issues/582)  
-   Major redesign increasing usability & clarity across profile flows  
-3. **General UI Bug Fixes** — [Issue #592](https://github.com/bounswe/bounswe2025group6/issues/592)  
-   Multiple UX fixes improving responsiveness and navigation experience  
+#### Code-Related Issues
+- **Issue [#576](https://github.com/bounswe/bounswe2025group6/issues/576) – Meal Planner Filtering & CSS Fix**  
+  Filtering logic rewritten, CSS layout restructured, visual stability restored.
 
-#### Non-code-related Issues:
-1. **Add Meeting Notes — 21.10.2025** — [Issue #484](https://github.com/bounswe/bounswe2025group6/issues/484)  
-   Prepared and documented meeting notes, decisions and follow-ups  
-2. —  
-3. —  
+- **Issue [#582](https://github.com/bounswe/bounswe2025group6/issues/582) – Profile & Community UI Refresh**  
+  Modernized UI, improved typography, spacing & navigation, increased readability and visual coherence.
+
+- **Issue [#592](https://github.com/bounswe/bounswe2025group6/issues/592) – General UI Bug Fixes**  
+  Multiple UX fixes shipped — eliminated alignment breaks, spacing inconsistencies, display errors.
+
+
+#### Non-Code-Related Issues
+- **Issue [#484](https://github.com/bounswe/bounswe2025group6/issues/484) – Add Meeting Notes (21.10.2025)**  
+  Documented meeting agenda, decisions, clarification points and follow-up items for sprint continuity.
+
+- **Issue [#487](https://github.com/bounswe/bounswe2025group6/issues/487) – Update Project Requirements for Customer Milestone 1**  
+  Revised and structured requirement documents to reflect customer expectations accurately.
+
+- —
 
 ---
 
 ### Pull Requests
 
-| Type | Link |
-|---|---|
-| **Created** | [#479](https://github.com/bounswe/bounswe2025group6/pull/479) — Recipe step fix & edit page improvement |
-| | [#493](https://github.com/bounswe/bounswe2025group6/pull/493) — Interactive rating system |
-| | [#494](https://github.com/bounswe/bounswe2025group6/pull/494) — Ingredient UI redesign w/ market logos |
-| | [#498](https://github.com/bounswe/bounswe2025group6/pull/498) — Nutrition cards + currency fix |
-| | [#475](https://githubgithub.com/bounswe/bounswe2025group6/pull/475) — Hotfix milestone patch |
-| | [#503](https://github.com/bounswe/bounswe2025group6/pull/503) — Ingredient/Recipe styling |
-| | [#549](https://github.com/bounswe/bounswe2025group6/pull/549) — Unit tests + testHelpers |
-| | [#566](https://github.com/bounswe/bounswe2025group6/pull/566) — Base unit/price correction |
-| | [#568](https://github.com/bounswe/bounswe2025group6/pull/568) — Mock data + allergens/pagination fix |
-| | [#577](https://github.com/bounswe/bounswe2025group6/pull/577) — Meal Planner filters update |
-| | [#579](https://github.com/bounswe/bounswe2025group6/pull/579) — Allergen/Community filter fix |
-| | [#582](https://github.com/bounswe/bounswe2025group6/pull/582) — Profile/Community UI Refresh |
-| | [#593](https://github.com/bounswe/bounswe2025group6/pull/593) — General UI Bug Fix PR |
-| | [#602](https://github.com/bounswe/bounswe2025group6/pull/602) — Static filtering (Meal Planner) |
-| | [#604](https://github.com/bounswe/bounswe2025group6/pull/604) — Analytics UI improvements |
-| | [#612](https://github.com/bounswe/bounswe2025group6/pull/612) — Final UI polish & bugfix pack |
-| **Reviewed** | [#550](https://github.com/bounswe/bounswe2025group6/pull/550), [#552](https://github.com/bounswe/bounswe2025group6/pull/552), [#571](https://github.com/bounswe/bounswe2025group6/pull/571) |
+- **PR [#479](https://github.com/bounswe/bounswe2025group6/pull/479) – Recipe Steps Handling Fix**  
+  Fixed step parsing, repaired edit page behavior.
 
----
+- **PR [#493](https://github.com/bounswe/bounswe2025group6/pull/493) – Interactive Rating Feature**  
+  Fully implemented rating flow (user/dietitian modes), UI integration complete.
 
-**Conflicts and Resolutions:**  
-No major conflicts occurred. Minor styling/logic disagreements were resolved via quick communication + refactoring before merge.
+- **PR [#494](https://github.com/bounswe/bounswe2025group6/pull/494) – Ingredient UI w/ Market Logos**  
+  Modern card design, multiple-market pricing display.
+
+- **PR [#498](https://github.com/bounswe/bounswe2025group6/pull/498) – Nutrition + Health Cards**  
+  Nutrition breakdown, health rating, currency responsiveness.
+
+- **PR [#475](https://github.com/bounswe/bounswe2025group6/pull/475) – Hotfix Milestone Patch**  
+  Emergency fixes merged prior to demo.
+
+- **PR [#503](https://github.com/bounswe/bounswe2025group6/pull/503) – Ingredient/Recipe Styling Update**  
+  Modern theme adoption, layout fixes.
+
+- **PR [#549](https://github.com/bounswe/bounswe2025group6/pull/549) – Unit Tests**  
+  Added Dashboard/HomePage test coverage + helpers.
+
+- **PR [#566](https://github.com/bounswe/bounswe2025group6/pull/566) – Base Unit & Price Fix**  
+  Resolved inconsistent measurement/price mapping.
+
+- **PR [#568](httpsgithub.com/bounswe/bounswe2025group6/pull/568) – Mock Data + Allergen/Pagination Fixes**  
+  Sample environment restored — production crash recovery.
+
+- **PR [#577](https://github.com/bounswe/bounswe2025group6/pull/577) – Meal Planner Filters**  
+  Logic rewrite + CSS normalization.
+
+- **PR [#579](https://github.com/bounswe/bounswe2025group6/pull/579) – Allergen & Filter Fix**  
+  Community/recipe interaction filtering improved.
+
+- **PR [#582](https://github.com/bounswe/bounswe2025group6/pull/582) – Profile/Community UI Refresh**  
+  Major layout modernization + UX cleanup.
+
+- **PR [#593](httpsgithub.com/bounswe/bounswe2025group6/pull/593) – Bug Fix Batch**  
+  Multi-component stability improvement.
+
+- **PR [#602](https://github.com/bounswe/bounswe2025group6/pull/602) – Static Filtering Migration**  
+  Meal Planner filter strategy restructured.
+
+- **PR [#604](https://github.com/bounswe/bounswe2025group6/pull/604) – Dashboard/Analytics UI Improvements**  
+  Data visualization & layout consistency.
+
+- **PR [#612](https://github.com/bounswe/bounswe2025group6/pull/612) – Final UI/UX Polish**  
+  Last-sprint refinements prior to delivery.
+
+
+**Reviewed:**  
+- **PR [#550](https://github.com/bounswe/bounswe2025group6/pull/550) – Code Review**  
+- **PR [#552](https://github.com/bounswe/bounswe2025group6/pull/552) – Styling Review**  
+- **PR [#571](https://github.com/bounswe/bounswe2025group6/pull/571) – Analytics Review**
 
 ---
 
