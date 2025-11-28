@@ -180,10 +180,8 @@ During the MVP milestone presentation on November 25, 2025, the customer provide
 
 - After the milestone 1, as a team we decided to shift the ultimate deadline for main tasks to about 1 week before the presentation date of milestone 2. We reserved the remaining time for testing, fixing bugs and improvement. Another change was to set up an automated deployment pipeline, which greatly reduced the time spent on testing. Team formations were not altered, and no feature changes were made for later milestones. These altogether greatly imporved our pacing and time management. With the current pace, we aim to be able to finish up the remaining parts by the final milestone. Here is our [roadmap](https://github.com/orgs/bounswe/projects/134/views/4). 
 
-## Roadmap Screenshots
-
 <details>
-<summary>Screenshots</summary>
+<summary>Roadmap Screenshots</summary>
 
 <img src="https://github.com/user-attachments/assets/33433680-e02d-4ef1-82dd-c03b9f4e53ed" style="max-width:100%;" />
 <img src="https://github.com/user-attachments/assets/cf6226d2-6a65-403d-b21d-f37b27f78f09" style="max-width:100%;" />
