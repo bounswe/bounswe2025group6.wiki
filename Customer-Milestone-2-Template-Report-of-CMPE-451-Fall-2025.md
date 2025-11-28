@@ -440,7 +440,7 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 
 
 #### Mobile Unit Tests
-**Coverage:** ~90% coverage (Flutter test framework - 10 test files)
+**Coverage:** ~90% coverage (all passing) (Flutter test framework - 10 test files)
 
 **Key Test Categories:**
 - **Authentication Flows**: Login, registration, password reset, email verification
@@ -530,7 +530,7 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 #### Overall Test Health
 - **Frontend**: 97.3% passing rate (476/488 tests)
 - **Backend**: ~100% coverage with comprehensive endpoint testing
-- **Mobile**: ~90% coverage with scenario-specific validation
+- **Mobile**: 100% passing rate, ~90% coverage with scenario-specific validation
 - **Integration**: All critical workflows validated
 - **E2E**: Cross-browser compatibility confirmed
 
@@ -849,17 +849,42 @@ Because I handled a large portion of the **direct implementation workload**, thi
 
 ---
 
+### Ali Gokcek
 
+**Responsibilities:** I served as the coordinator for the mobile team, responsible for arranging and delegating tasks. On the technical side, I implemented the "Meal Planner" feature, which serves as the core functionality of our mobile application.
+
+**Main Contributions:** My primary contribution was the end-to-end implementation of the mobile Meal Planner. Additionally, I refactored and expanded the coverage of legacy tests from CMPE352. I also developed scenarios for the MVP presentation, conducted customer observation, resolved minor bugs, and reviewed the Docker configuration for the mobile application.
+
+**Significant Issues:** *(Only share most significant top 3 issues per category)*
+
+#### Code-related Issues:
+1. **MOBILE - Implement meal planner feature** [[Issue #507](https://github.com/bounswe/bounswe2025group6/issues/507)] - Developed the core meal planning functionality allowing users to schedule meals.
+2. **MOBILE - Fix and increase coverage of the login_screen, forgot_password screen and meal planner** [[Issue #553](https://github.com/bounswe/bounswe2025group6/issues/553)] - Refactored legacy code and improved test coverage for authentication and planning modules.
+3. **MOBILE - BUGFIX - fix floating number bug on recipe detail rating values** [[Issue #613](https://github.com/bounswe/bounswe2025group6/issues/613)] - Resolved a UI issue where rating values were displaying with incorrect floating-point precision.
+
+#### Non-code-related Issues:
+1. **Finalize scenarios for the MVP milestone presentation** [[Issue #588](https://github.com/bounswe/bounswe2025group6/issues/588)] - Designed and finalized the user scenarios used during the live MVP demo.
+2. **Document Customer MVP Meeting notes** [[Issue #640](https://github.com/bounswe/bounswe2025group6/issues/640)] - Recorded and formatted the minutes and feedback from the customer MVP observation session.
+3. **Document and create lab 5 meeting notes** [[Issue #512](https://github.com/bounswe/bounswe2025group6/issues/512)] - Documented the team's progress and discussions during the Lab 5 session.
+
+**Pull Requests:**
+- **Created:** [[PR #539](https://github.com/bounswe/bounswe2025group6/pull/539)] - MOBILE - Meal planner
+- **Reviewed:** [[PR #537](https://github.com/bounswe/bounswe2025group6/pull/537)] - MOBILE - Implement Follow/Unfollow Functionality
+- **Merged:** [[PR #542](https://github.com/bounswe/bounswe2025group6/pull/542)] - MOBILE - Implement User Badges
+
+**Conflicts and Resolutions:**
+*If you experienced any conflicts regarding pull requests:*
+- We experienced a merge conflict regarding the recipe card implementation, where two developers implemented the same feature using different approaches. This was resolved by reviewing both methods, selecting the more optimal implementation, and discarding the redundant code.
+
+**Additional Information:** N/A
+
+---
 
 ### Ahmet Hacioglu
 
 ---
 
 ### Taha Ensar Kukul
-
----
-
-### Ali Gokcek
 
 ---
 
