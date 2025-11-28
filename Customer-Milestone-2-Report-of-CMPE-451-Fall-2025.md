@@ -568,39 +568,6 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 ---
 
 ## Individual Contributions
----
-
-## [Team Member Name]
-
-**Responsibilities:** [General description of responsibilities assigned to you]
-
-**Main Contributions:** [Overall description of contributions to the project until Customer Milestone 2]
-
-**Significant Issues:** *(Only share most significant top 3 issues per category)*
-
-#### Code-related Issues:
-1. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief description of your contribution]
-2. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief description of your contribution]  
-3. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief description of your contribution]
-
-#### Non-code-related Issues:
-1. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief explanation]
-2. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief explanation]
-3. **[Issue Title]** [[[Issue #XXX](https://claude.ai/chat/link)](link)] - [Brief explanation]
-
-**Pull Requests:**
-- **Created:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description]
-- **Created:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description]
-- **Reviewed:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description of review contribution]
-- **Merged:** [[[PR #XXX](https://claude.ai/chat/link)](link)] - [Description]
-
-**Conflicts and Resolutions:**
-*If you experienced any conflicts regarding pull requests:*
-- [Brief summary of conflicts and how they were resolved]
-
-**Additional Information:** [Any additional significant tasks not listed above]
-
----
 
 ## Seyit Mustafa Demir
 
