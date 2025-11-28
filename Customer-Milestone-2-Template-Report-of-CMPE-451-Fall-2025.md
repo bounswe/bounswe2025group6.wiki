@@ -103,23 +103,23 @@ Based on the Milestone 1 feedback, the team implemented several key improvements
 During the MVP milestone presentation on November 25, 2025, the customer provided valuable feedback:
 
 **Positive Reception:**
-- 1. **Generally positive response** to the overall implementation and theatrical presentation style
-- 2. **Appreciated the other profile visit functionality** and user interaction features
-- 3. **Liked the ingredient prices per portion feature** and suggested allowing users to choose the number of portions
-- 4. **Praised the realistic meal planning scenarios** demonstrated during the presentation
+- **Generally positive response** to the overall implementation and theatrical presentation style
+- **Appreciated the other profile visit functionality** and user interaction features
+- **Liked the ingredient prices per portion feature** and suggested allowing users to choose the number of portions
+- **Praised the realistic meal planning scenarios** demonstrated during the presentation
 
 **Areas for Improvement:**
-- 5. **Analytics dashboard design** could be enhanced for better user experience
-- 6. **Currency label bug** needs to be fixed - labels aren't changing properly when currency is switched
-- 7. **Dynamic nutritional indicators**: Calorie and protein symbols could change based on being high or low values
-- 8. **Activity Stream implementation** was identified as the most important feature for standards compliance
-- 9. **Direct recipe sharing navigation** should be improved instead of requiring copied shopping list workflow
+- **Analytics dashboard design** could be enhanced for better user experience
+- **Currency label bug** needs to be fixed - labels aren't changing properly when currency is switched
+- **Dynamic nutritional indicators**: Calorie and protein symbols could change based on being high or low values
+- **Activity Stream implementation** was identified as the most important feature for standards compliance
+- **Direct recipe sharing navigation** should be improved instead of requiring copied shopping list workflow
 
 **Strategic Direction Feedback:**
-- 10. **Focus on healthy recipes for everyone's taste** - emphasis should remain on fitness as priority while ensuring "yummy" factor isn't hindered
-- 11. **Golden information feature**: Add contextual nutritional information under recipes (e.g., "Blueberries contain plenty of antioxidants" for recipes containing blueberries)
-- 12. **Schema.org recipe standard** implementation suggested for better standardization and quality mock recipe discovery
-- 13. **Enhanced filtering tags**: In addition to allergens, add info tags like "Omega 3 rich" and "High Protein" as filters in the meal planner
+- **Focus on healthy recipes for everyone's taste** - emphasis should remain on fitness as priority while ensuring "yummy" factor isn't hindered
+- **Golden information feature**: Add contextual nutritional information under recipes (e.g., "Blueberries contain plenty of antioxidants" for recipes containing blueberries)
+- **Schema.org recipe standard** implementation suggested for better standardization and quality mock recipe discovery
+- **Enhanced filtering tags**: In addition to allergens, add info tags like "Omega 3 rich" and "High Protein" as filters in the meal planner
 
 ---
 
@@ -1009,11 +1009,11 @@ Since we were only 2 people with Özgür and developed in our own times, no majo
 
 ### Cem Sarpkaya
 
-- Responsibilities: I was responsible for the setup of automated deployment pipeline, maintenance of the deployed system, communication between components of the sytem, bug fixes, containerization and configuration. I was also responsible for the communication between the teaching staff, customer, and team members.
+- **Responsibilities:** I was responsible for the setup of automated deployment pipeline, maintenance of the deployed system, communication between components of the sytem, bug fixes, containerization and configuration. I was also responsible for the communication between the teaching staff, customer, and team members.
 
-- Main contributions: I configured the automated deployment via Jenkins, seperated the configurations for HTTP and HTTPS for interoperability, dockerized the process of building a mobile application package, made small improvements on the performance, and fixed bugs.
+- **Main contributions:** I configured the automated deployment via Jenkins, seperated the configurations for HTTP and HTTPS for interoperability, dockerized the process of building a mobile application package, made small improvements on the performance, and fixed bugs.
 
-- Significant issues:
+- **Significant issues:**
   - Code related:
     - [#626](https://github.com/bounswe/bounswe2025group6/issues/626) Backend dietary info fix
     - [#509](https://github.com/bounswe/bounswe2025group6/issues/509) Automated deployment configuration
@@ -1023,7 +1023,7 @@ Since we were only 2 people with Özgür and developed in our own times, no majo
     - [#608](https://github.com/bounswe/bounswe2025group6/issues/608) Prepared the milestone 2 report
     - [#551](https://github.com/bounswe/bounswe2025group6/issues/551) Reviewed the backend testing status
 
-Pull requests:
+**Pull requests:**
 
 - [#637](https://github.com/bounswe/bounswe2025group6/pull/637) Mobile application Dockerfile
 - [#627](https://github.com/bounswe/bounswe2025group6/pull/627) Dietary info fix
