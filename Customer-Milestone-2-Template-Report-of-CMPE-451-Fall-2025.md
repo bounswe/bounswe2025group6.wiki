@@ -646,6 +646,73 @@ Aligning the "Discover Recipes" page filtering logic with the backend API was th
 
 ### Talha Ozdogan
 
+#### Responsibilities
+My main responsibility has been developing and improving the FitHub mobile app as part of our mobile team of four people. I worked on delivering features that keep the app functional, consistent, and aligned with our project requirements. This included implementing localization across multiple screens, adding analytics to understand how users interact with the app, and building the badge system that is showed in various places in the app. I also spent time improving UI elements so new features fit smoothly into the overall design.
+
+I was also responsible for writing and updating mobile tests for the core user scenarios, making sure new changes didn’t break existing functionality. I regularly reviewed mobile-related pull requests from teammates to help maintain code quality. In addition to the technical work, I also contributed to weekly documentation and participated in milestone planning to keep the team aligned and on track.
+
+#### Main Contributions
+Between Milestone 1 and Milestone 2, I focused on delivering several core features and improvements for the FitHub mobile app. I implemented the mobile dashboard analytics on the home page (Issue [#508](https://github.com/bounswe/bounswe2025group6/issues/508), PR [#531](https://github.com/bounswe/bounswe2025group6/pull/531)), which tracks user interactions and presents key metrics in a clear way. I also built the badge system used across user profiles (Issue [#528](https://github.com/bounswe/bounswe2025group6/issues/528), PR [#542](https://github.com/bounswe/bounswe2025group6/pull/542)), making sure badges displayed consistently across different user views.
+
+A major part of my work involved localization. I added ingredient translations for the Recipe Details, Upload Recipe, and Meal Planner screens (Issue [#527](https://github.com/bounswe/bounswe2025group6/issues/527), PR [#538](https://github.com/bounswe/bounswe2025group6/pull/538)), extended dietary information tags such as “vegan” and “gluten-free” to reflect the selected language (Issue [#620](https://github.com/bounswe/bounswe2025group6/issues/620), PR [#621](https://github.com/bounswe/bounswe2025group6/pull/621)), added missing skill-level badges for external profiles (Issue [#615](https://github.com/bounswe/bounswe2025group6/issues/615), PR [#616](https://github.com/bounswe/bounswe2025group6/pull/616)), and updated ingredient units across multiple screens to match user language preferences (Issue [#596](https://github.com/bounswe/bounswe2025group6/issues/596), PR [#597](https://github.com/bounswe/bounswe2025group6/pull/597)). I also fixed issues with Turkish ingredient search to ensure accurate results (Issue [#617](https://github.com/bounswe/bounswe2025group6/issues/617), PR [#618](https://github.com/bounswe/bounswe2025group6/pull/618)).
+
+On the testing side, I updated and added tests for the new_password_screen and for four core user flows defined in the MVP milestone plan (Issue [#558](https://github.com/bounswe/bounswe2025group6/issues/558), PR [#560](https://github.com/bounswe/bounswe2025group6/pull/560)) to catch issues early and ensure stability as new features were added.
+
+I reviewed several contributions from teammates, including recipe bookmarking (PR [#541](https://github.com/bounswe/bounswe2025group6/pull/541)), detailed nutrition and cost displays (PR [#540](https://github.com/bounswe/bounswe2025group6/pull/540)), translation fixes for the bookmarks page (PR [#544](https://github.com/bounswe/bounswe2025group6/pull/544)), and pagination/filter improvements on the Discover Recipes page (PR [#619](https://github.com/bounswe/bounswe2025group6/pull/619)). These reviews helped maintain quality and consistency across the mobile app.
+
+Beyond development, I contributed to milestone scenario documentation (Issue [#588](https://github.com/bounswe/bounswe2025group6/issues/588)), prepared demo data (Issue [#609](https://github.com/bounswe/bounswe2025group6/issues/609)), took meeting notes (Issue [#585](https://github.com/bounswe/bounswe2025group6/issues/585)), and kept weekly documentation updated (Issue [#506](https://github.com/bounswe/bounswe2025group6/issues/506)). I also participated in the Milestone 2 demo presentation, where I presented as Kevin Türker, an exchange student in Turkey, to showcase the app’s multilingual capabilities.
+
+
+#### Significant Issues
+##### Code-related (max 3)
+- **Issue [#508](https://github.com/bounswe/bounswe2025group6/issues/508) – Implement dashboard analytics feature for mobile users**  
+  Developed the analytics functionality for the home page dashboard, allowing the app to track user interactions and display key metrics clearly. This feature was fully implemented and tested.
+
+- **Issue [#526](https://github.com/bounswe/bounswe2025group6/issues/526) – Implement badge system for mobile users**  
+  Built the badge system across user profiles to visually represent achievements and skill levels. The feature was implemented consistently across screens and verified for correct behavior.
+
+- **Issue [#620](https://github.com/bounswe/bounswe2025group6/issues/620) – Implement localization for dietary information tags**  
+  Added multilingual support for dietary tags like “vegan” and “gluten-free” so they reflect the user’s selected language. The implementation ensures accessibility and consistency across the app.
+
+##### Non-code-related (max 3)
+- **Issue [#588](https://github.com/bounswe/bounswe2025group6/issues/588) – Milestone scenario documentation**  
+  Contributed to defining and documenting the milestone scenarios, ensuring all core user flows and project requirements were clearly outlined for the team.
+
+- **Issue [#558](https://github.com/bounswe/bounswe2025group6/issues/558) – Mobile testing documentation and scenario tests**  
+  Wrote and updated documentation for mobile tests covering the main MVP user scenarios, improving clarity and reliability for the team when running and reviewing tests.
+
+- **Issue [#640](https://github.com/bounswe/bounswe2025group6/issues/640) – MVP Demo Feedback Notes**  
+  Got feedback from the TAs after the demo presentation. Then, took notes and added them to the MVP feedback notes document.
+
+
+#### Pull Requests
+- **PRs Created:**  
+  PR [#531](https://github.com/bounswe/bounswe2025group6/pull/531) – Dashboard analytics for mobile users  
+  PR [#542](https://github.com/bounswe/bounswe2025group6/pull/542) – Badge system for mobile users  
+  PR [#538](https://github.com/bounswe/bounswe2025group6/pull/538) – Ingredient translation updates  
+  PR [#560](https://github.com/bounswe/bounswe2025group6/pull/560) – Updated tests for new_password_screen and MVP scenarios  
+  PR [#621](https://github.com/bounswe/bounswe2025group6/pull/621) – Localization for dietary information tags  
+  PR [#618](https://github.com/bounswe/bounswe2025group6/pull/618) – Ingredient translation fixes and Turkish search improvements  
+  PR [#616](https://github.com/bounswe/bounswe2025group6/pull/616) – Added skill-level badges for external profiles  
+  PR [#597](https://github.com/bounswe/bounswe2025group6/pull/597) – Localized ingredient units across multiple screens  
+  PR [#631](https://github.com/bounswe/bounswe2025group6/pull/631) – Added missing dietary information tag translations
+
+- **PRs Reviewed:**  
+  PR [#541](https://github.com/bounswe/bounswe2025group6/pull/541) – Recipe bookmarking functionality  
+  PR [#540](https://github.com/bounswe/bounswe2025group6/pull/540) – Nutrition details and cost display improvements  
+  PR [#544](https://github.com/bounswe/bounswe2025group6/pull/544) – Language translation fix for bookmarks page  
+  PR [#619](https://github.com/bounswe/bounswe2025group6/pull/619) – Pagination and filter fixes for Discover Recipes  
+
+- **Merged PRs:**  
+  All PRs I created were successfully merged into the main branch following review.  
+
+- **Conflicts Experienced:**  
+  While reviewing PR [#540](https://github.com/bounswe/bounswe2025group6/pull/540), there was a conflict caused by missing parts when merging main into the branch. I provided a detailed review highlighting the missing sections. Afterwards, we met together and carefully performed the merge, resolving the issues successfully.
+
+
+#### Additional Information
+- I also tested the mobile app manually, and whenever I found a problem, I took a screenshot, opened a clear and specific issue showing how to reproduce it (for example, [#615](https://github.com/bounswe/bounswe2025group6/issues/615) and [#617](https://github.com/bounswe/bounswe2025group6/issues/617)), worked on a fix or suggested one, and shared the results with the team.
+
 ---
 
 ### Celil Özkan
