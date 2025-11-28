@@ -511,20 +511,146 @@ Our testing approach encompasses multiple layers to ensure comprehensive coverag
 ### End-to-End (E2E) Tests
 
 #### Selenium WebDriver Implementation
-**Tool:** Selenium WebDriver (newly implemented in Milestone 2)
 
-**Critical User Workflows:**
-1. **Authentication Flow**: Registration → email verification → login → dashboard access
-2. **Meal Planning Journey**: Recipe discovery → meal plan creation → shopping list generation → sharing
-3. **Community Engagement**: Profile browsing → following users → recipe bookmarking → community posting
+**Tool:** Selenium WebDriver with Jest test framework
 
-**Cross-Platform Testing:**
-- **Web Application**: Chrome, Firefox, Safari, Edge compatibility
-- **Responsive Design**: Desktop, tablet, mobile breakpoints
-- **Mobile Application**: iOS and Android device testing
+**Test Statistics:**
 
-**Rationale:** E2E tests validate complete user journeys and ensure consistent functionality across different browsers and devices.
+- **Total E2E Test Suites**: 12 test files covering major application flows
+- **Authentication Test Coverage**: Comprehensive login, registration, password recovery, logout, and session management
+- **Page Object Model (POM)**: Implemented for maintainable and reusable test code
+- **Test Execution**: Organized into phases for systematic validation
 
+**Critical User Workflows Tested:**
+
+**1. Authentication Flow (auth.test.js - 331 lines, 20+ test cases):**
+
+- **Login Functionality** (4 tests):
+  - Valid credentials → successful login → dashboard access
+  - Invalid credentials → error message display → remain on login page
+  - Forgot password link navigation
+  - Register link navigation
+
+- **Registration Flow** (6 tests):
+  - Registration page display and navigation
+  - Invalid email format validation
+  - Weak password validation
+  - Password mismatch detection
+  - Terms acceptance requirement
+  - Login link navigation from registration
+
+- **Password Recovery** (3 tests):
+  - Forgot password page display
+  - Invalid email format validation
+  - Navigation back to login page
+
+- **Post-Authentication Verification** (5 tests):
+  - Dashboard display after successful login
+  - Welcome message rendering
+  - Dashboard subtitle display
+  - Dashboard analytics cards (minimum 4 cards)
+  - Card titles validation
+
+- **Session Management** (2 tests):
+  - Successful logout → redirect to login → protected route access denied
+  - Session persistence after page refresh → maintain dashboard access
+
+**Rationale for Authentication E2E Tests:**
+
+Authentication is the foundation of user experience and security. These tests validate:
+
+- **User Onboarding**: New users can successfully register with proper validation, ensuring data quality and security from the start
+- **Access Control**: Only authenticated users can access protected routes, preventing unauthorized access to user data
+- **Error Handling**: Invalid inputs are properly caught and displayed, providing clear feedback to users
+- **Session Reliability**: Users maintain their authenticated state across page refreshes, ensuring seamless navigation
+- **Security**: Logout properly terminates sessions and prevents access to protected content
+
+**Why These Specific Test Cases:**
+
+- **Valid/Invalid Credentials**: Validates the core login mechanism and error handling - critical for user trust and security
+- **Form Validation**: Ensures client-side validation works before server communication, improving UX and reducing server load
+- **Navigation Flows**: Verifies users can move between auth pages (login ↔ register ↔ forgot password), ensuring intuitive user experience
+- **Dashboard Access**: Confirms successful authentication results in proper dashboard rendering with all expected elements
+- **Session Persistence**: Validates that authentication state survives page refreshes, critical for user experience
+- **Logout Functionality**: Ensures proper session termination and security, preventing unauthorized access after logout
+
+**What Failure Points Are Validated:**
+
+- **Async Operations**: Tests handle toast notifications, dynamic content loading, and form submission timing
+- **Error Message Display**: Validates both toast notifications and inline error messages are properly shown
+- **Route Protection**: Ensures protected routes redirect unauthenticated users appropriately
+- **State Management**: Verifies authentication state is properly maintained across page navigations
+- **UI Responsiveness**: Tests wait for elements to load, handling dynamic React rendering
+
+**2. Additional E2E Test Coverage:**
+
+The E2E test suite extends beyond authentication to cover:
+
+- **Home Page**: Hero section, features display, language switching, navigation links
+- **Dashboard**: Analytics cards, welcome messages, user-specific content
+- **Navigation**: Menu navigation, protected route access, redirect flows
+- **Registration**: Complete registration workflow with user/dietitian type selection
+- **Recipes**: Recipe discovery, filtering, pagination, detail views
+- **Profile**: Profile display, tabs navigation, statistics, settings
+- **Community**: Post creation, voting, commenting, user interactions
+- **Meal Planner**: Calendar view, meal plan creation, recipe selection
+- **Shopping List**: List generation from meal plans, item management
+- **Ingredients**: Ingredient browsing, detail views, market pricing
+
+**Test Infrastructure:**
+
+**Page Object Model Implementation:**
+
+- **LoginPage**: Encapsulates login form interactions, error message retrieval, navigation to register/forgot password
+- **RegisterPage**: Handles registration form with user type selection, validation error detection, success message verification
+- **ForgotPasswordPage**: Manages multi-step password recovery flow, reset code entry, new password submission
+- **DashboardPage**: Validates dashboard elements, welcome messages, analytics cards, navigation state
+
+**Test Configuration:**
+
+- **Base URL Configuration**: Centralized test configuration for different environments
+- **Test Data Management**: Reusable test user credentials and data
+- **Timeout Management**: Proper wait strategies for async operations (element wait: 10s, page load: 15s)
+- **Browser Support**: Chrome WebDriver with proper arguments for CI/CD compatibility
+
+**NPM Scripts Organization:**
+
+- Individual test execution: `e2e:auth`, `e2e:home`, `e2e:register`, etc.
+- Full suite execution: `e2e:all` for comprehensive validation
+
+**How E2E Tests Ensure Core Functionality:**
+
+**1. Complete User Journey Validation:**
+   - Tests simulate real user interactions from landing page through authentication to core features
+   - Validates that all components work together, not just in isolation
+   - Ensures data flows correctly from frontend to backend and back
+
+**2. Cross-Browser Compatibility:**
+   - Selenium WebDriver tests can be run across different browsers (Chrome, Firefox, Safari, Edge)
+   - Validates that UI components render correctly and interactions work consistently
+   - Identifies browser-specific issues before production deployment
+
+**3. Regression Prevention:**
+   - E2E tests catch breaking changes in user flows when new features are added
+   - Validates that existing functionality remains intact after code changes
+   - Provides confidence for refactoring and feature additions
+
+**4. Integration Validation:**
+   - Tests verify that frontend correctly communicates with backend APIs
+   - Validates authentication tokens, session management, and API responses
+   - Ensures error handling works end-to-end (frontend displays backend errors appropriately)
+
+**5. User Experience Assurance:**
+   - Tests validate that UI elements appear, are clickable, and provide appropriate feedback
+   - Ensures navigation flows are intuitive and error messages are clear
+   - Verifies that loading states, success messages, and error notifications work correctly
+
+**Known Limitations and Future Improvements:**
+
+- **Performance Testing**: Current tests validate functionality; performance benchmarks to be added
+- **Visual Regression**: Functional tests are in place; visual regression testing to be integrated
+
+**Rationale:** E2E tests provide the highest level of confidence that the application works as intended from a user's perspective. While unit tests validate individual components and integration tests validate API interactions, E2E tests ensure that the complete user experience is functional, intuitive, and reliable. They catch issues that only appear when all system components work together, making them essential for production readiness.
 ### Testing Results Summary
 
 #### Overall Test Health
