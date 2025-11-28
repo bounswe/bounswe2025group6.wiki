@@ -185,59 +185,55 @@ During the MVP milestone presentation on November 25, 2025, the customer provide
 
 ## Utilized Standards
 
-### Web Content Accessibility Guidelines (WCAG 2.1)
-
-**Standard:** WCAG 2.1 — Level AA  
-**Reference:** https://www.w3.org/TR/WCAG21/  
-**Implementation:** [Insert relevant GitHub issue/PR link]
-
-**Description:**  
-We ensured that all UI components meet minimum accessibility criteria: colour contrast ratios follow WCAG recommendations (e.g., 4.5:1 for normal text), all interactive elements are reachable via keyboard navigation, images and multimedia include appropriate alt-text or captions, and the layout remains responsive across devices. These improvements support users with visual, motor, and cognitive accessibility needs.
-
 ---
 
 ### Internationalization (i18n)
-
-**Standard:** W3C Internationalization (i18n) guidelines / multilingual best practices  
+**Standard:** W3C Internationalization Guidelines  
 **Reference:** https://www.w3.org/International/  
-**Implementation:** [Insert relevant GitHub issue/PR link]
+**Implementation:** PR available → [PR #453](https://github.com/bounswe/bounswe2025group6/pull/453)
 
-**Description:**  
-The application supports multiple languages (e.g., English and Turkish), allows user selection of locale-based settings, and handles formatting of dates, numbers, and currency according to user locale. All UI strings are externalized, and dynamic content is localized. This ensures a consistent multilingual user experience and expands accessibility to global audiences.
+**Summary:**  
+The application supports multiple languages (English/Turkish). All UI texts are externalized and locale-aware formatting is applied for dates, numbers and messages. Language selection is user-controlled and translations are structured for scalability.
 
 ---
 
-### Semantic HTML5 / Web Standards Compliance
+### Web Content Accessibility Guidelines (WCAG 2.1)
+**Standard:** WCAG 2.1 Level AA  
+**Reference:** https://www.w3.org/TR/WCAG21/  
+**Implementation:** PR available → [PR #424](https://github.com/bounswe/bounswe2025group6/pull/424)
 
-**Standard:** HTML5 semantic markup and related W3C web standards  
+**Summary:**  
+Accessibility improvements are implemented especially for mobile. Contrast levels meet the required thresholds and interactive components support screen-reader usage and touch-friendly interaction areas. These steps contribute to inclusiveness and accessibility.
+
+---
+
+### Semantic HTML5 / Web Standards
+**Standard:** HTML5 semantic structure & W3C standards  
 **Reference:** https://www.w3.org/standards/  
-**Implementation:** [Insert relevant GitHub issue/PR link]
+**Implementation:** No dedicated issue/PR — applied as standard development practice
 
-**Description:**  
-The frontend follows semantic HTML5 structure using elements such as `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>`. ARIA roles are used where necessary to improve assistive technology compatibility. All HTML, CSS, and JS conform to W3C-compliant coding practices, improving accessibility, browser compatibility, and maintainability.
+**Summary:**  
+Semantic tags (`header`, `main`, `section`, etc.) are used to provide meaningful document structure. ARIA roles enhance screen reader compatibility where necessary. This compliance was inherently followed during frontend development.
 
 ---
 
-### Progressive Web App (PWA) Standards
-
-**Standard:** PWA specifications including service workers, web app manifest, offline capabilities, and responsive design  
+### Progressive Web App (PWA) Principles
+**Standard:** PWA best practices (manifest, caching, responsiveness)  
 **Reference:** https://en.wikipedia.org/wiki/Progressive_web_app  
-**Implementation:** [Insert relevant GitHub issue/PR link]
+**Implementation:** No dedicated issue/PR — architecture compatible for future PWA conversion
 
-**Description:**  
-The application applies PWA principles where relevant: a web app manifest defines icons and startup behaviour, service workers manage caching for offline usage, and responsive design ensures usability on both mobile and desktop devices. These features enhance reliability and provide an app-like user experience.
+**Summary:**  
+While no standalone PWA feature is deployed yet, the system is responsive and cache-oriented, making it compatible with future PWA implementation. Service workers and manifest integration can be extended on top of the existing structure.
 
 ---
 
-### RESTful API Design Principles / HTTP API Standards
-
-**Standard:** REST API principles such as statelessness, resource-based endpoint design, standard HTTP methods, and meaningful status codes  
+### RESTful API Design Principles
+**Standard:** REST API resource-oriented structure  
 **Reference:** https://arxiv.org/abs/2305.07346  
-**Implementation:** [Insert relevant GitHub issue/PR link]
+**Implementation:** No dedicated issue/PR — applied through backend design
 
-**Description:**  
-The backend API follows RESTful conventions. Endpoints are organized around clear resources (e.g., `/users`, `/recipes`, `/ingredients`), standard HTTP methods (GET, POST, PUT/PATCH, DELETE) are used appropriately, and responses include meaningful status codes with JSON-formatted bodies. This ensures predictability, interoperability, and ease of integration with external systems.
-
+**Summary:**  
+Backend endpoints follow REST conventions using proper HTTP verbs (GET, POST, PUT/PATCH, DELETE) and returning meaningful status codes with JSON responses. This ensures predictable behaviour and smooth integration with external systems.
 
 ---
 
