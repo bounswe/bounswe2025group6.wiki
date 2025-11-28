@@ -666,7 +666,86 @@ Aligning the "Discover Recipes" page filtering logic with the backend API was th
 
 ### Muhammed Ekinci
 
+#### Responsibilities
+During this milestone cycle, I mainly focused on implementing critical mobile features required for the continuity and stability of the project. I developed features such as bookmarking, follow/unfollow, and account deletion, which significantly improved user experience and aligned the mobile app with our long-term roadmap.
+
+In addition to development, I played an active role in documentation and requirement management. Together with Özgür, I worked extensively on refining project requirements, preparing milestone documentation, and shaping the overall roadmap for the project’s future stages. We ensured that requirement updates, planning decisions, and milestone expectations were clearly defined and consistent across the team.
+
+I also contributed to testing efforts by fixing unstable test flows and increasing test coverage for key mobile screens. Throughout the milestone, I participated in weekly discussions, reviewed numerous PRs from teammates, and helped maintain alignment between mobile features and high-level project planning.
+
 ---
+
+#### Main Contributions
+Between Milestone 1 and Milestone 2, I delivered several core functionalities for the mobile application. I implemented the **bookmark functionality** (Issue [#511](https://github.com/bounswe/bounswe2025group6/issues/511), PR [#541](https://github.com/bounswe/bounswe2025group6/pull/541)), enabling users to save and manage recipes easily. I developed the **follow/unfollow system** (Issue [#529](https://github.com/bounswe/bounswe2025group6/issues/529), PR [#537](https://github.com/bounswe/bounswe2025group6/pull/537)), which is essential for social interaction. Additionally, I implemented the **account deletion option** (Issue [#449](https://github.com/bounswe/bounswe2025group6/issues/449), PR [#594](https://github.com/bounswe/bounswe2025group6/pull/594)), improving user autonomy and compliance.
+
+On the testing side, I submitted a major test-related PR:  
+- **Fix & increase coverage for verify_code_screen and register_screen** (Issue [#556](https://github.com/bounswe/bounswe2025group6/issues/556), PR [#559](https://github.com/bounswe/bounswe2025group6/pull/559)), which strengthened our test reliability and addressed several failing or missing test cases.
+
+Beyond coding, I contributed heavily to documentation and project planning. I updated **Milestone 1 requirements** (Issue [#487](https://github.com/bounswe/bounswe2025group6/issues/487)), prepared **Lab 5 MVP implementation documentation** (Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)), and helped **review requirement compliance** for Customer Milestone 2 (Issue [#587](https://github.com/bounswe/bounswe2025group6/issues/587)).  
+
+Together with Özgür and Selçuk, I evaluated the completeness and consistency of requirements, defined future roadmap steps, and ensured that planning aligned with customer expectations.
+
+---
+
+#### Significant Issues
+
+##### Code-related (max 3)
+- **Issue [#511](https://github.com/bounswe/bounswe2025group6/issues/511) – Implement Bookmark Functionality**  
+  Developed the full mobile bookmarking system with backend integration and UI updates.  
+  **PR:** [#541](https://github.com/bounswe/bounswe2025group6/pull/541)
+
+- **Issue [#529](https://github.com/bounswe/bounswe2025group6/issues/529) – Implement Follow/Unfollow Functionality**  
+  Implemented a complete follow/unfollow flow used in user profile interactions.  
+  **PR:** [#537](https://github.com/bounswe/bounswe2025group6/pull/537)
+
+- **Issue [#449](https://github.com/bounswe/bounswe2025group6/issues/449) – Add Account Deletion Option to Profile Settings**  
+  Added a secure account deletion option for mobile users.  
+  **PR:** [#594](https://github.com/bounswe/bounswe2025group6/pull/594)
+
+##### Non-code-related (max 3)
+- **Issue [#487](https://github.com/bounswe/bounswe2025group6/issues/487) – Update Project Requirements for Customer Milestone 1**  
+  Revised and structured requirement documents to reflect customer expectations accurately.
+
+- **Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513) – Document Lab 5: MVP Implementation & Planning**  
+  Contributed to preparing Lab 5 documentation and detailing MVP goals and planning structure.
+
+- **Issue [#587](https://github.com/bounswe/bounswe2025group6/issues/587) – Review and Document Requirements Compliance**  
+  Reviewed milestone deliverables and documented the compliance analysis for Customer Milestone 2.
+
+---
+
+#### Pull Requests
+
+##### PRs Created
+- PR [#541](https://github.com/bounswe/bounswe2025group6/pull/541) – Bookmark functionality  
+- PR [#537](https://github.com/bounswe/bounswe2025group6/pull/537) – Follow/Unfollow functionality  
+- PR [#594](https://github.com/bounswe/bounswe2025group6/pull/594) – Account deletion feature  
+- PR [#559](https://github.com/bounswe/bounswe2025group6/pull/559) – Fix & increase coverage for verify_code_screen and register_screen  
+
+##### PRs Reviewed
+- PR [#530](https://github.com/bounswe/bounswe2025group6/pull/530) – Rating system with CRUD operations  
+- PR [#540](https://github.com/bounswe/bounswe2025group6/pull/540) – Nutrition and cost information improvements  
+- PR [#554](https://github.com/bounswe/bounswe2025group6/pull/554) – Fix login & forgot password tests  
+- PR [#557](https://github.com/bounswe/bounswe2025group6/pull/557) – Enhance profile & recipe card tests  
+- PR [#616](https://github.com/bounswe/bounswe2025group6/pull/616) – Add missing level badge to external profiles  
+- PR [#621](https://github.com/bounswe/bounswe2025group6/pull/621) – Fix dietary info tags in Recipe Details page  
+- PR [#631](https://github.com/bounswe/bounswe2025group6/pull/631) – Add missing dietary information tag translations  
+
+##### Merged PRs
+All PRs I developed were merged successfully after review.
+
+##### Conflicts Experienced
+I did not encounter significant merge conflicts during my own PRs but assisted in resolving smaller inconsistencies in areas overlapping with profile and recipe-related features.
+
+---
+
+#### Additional Information
+Aside from the development tasks, I regularly contributed to weekly documentation, participated in milestone meetings, and coordinated requirement discussions with Özgür. I also helped maintain consistency across planning documents and ensured that implemented features matched our roadmap.
+
+My efforts combined both technical development and project-level coordination, helping the team maintain stable progress toward the milestone goals.
+
+---
+
 
 ### Ahmet Selçuk Ersoy
 
