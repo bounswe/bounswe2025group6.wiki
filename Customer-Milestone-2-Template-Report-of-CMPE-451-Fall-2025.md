@@ -178,7 +178,25 @@ During the MVP milestone presentation on November 25, 2025, the customer provide
 
 ### Planning and Team Process
 
-- After the milestone 1, as a team we decided to shift the ultimate deadline for main tasks to about 1 week before the presentation date of milestone 2. We reserved the remaining time for testing, fixing bugs and improvement. Another change was to set up an automated deployment pipeline, which greatly reduced the time spent on testing. Team formations were not altered, and no feature changes were made for later milestones. These altogether greatly imporved our pacing and time management. With the current pace, we aim to be able to finish up the remaining parts by the final milestone. Here is our [roadmap](https://github.com/orgs/bounswe/projects/134/views/4). [screenshots of the roadmap]
+- After the milestone 1, as a team we decided to shift the ultimate deadline for main tasks to about 1 week before the presentation date of milestone 2. We reserved the remaining time for testing, fixing bugs and improvement. Another change was to set up an automated deployment pipeline, which greatly reduced the time spent on testing. Team formations were not altered, and no feature changes were made for later milestones. These altogether greatly imporved our pacing and time management. With the current pace, we aim to be able to finish up the remaining parts by the final milestone. Here is our [roadmap](https://github.com/orgs/bounswe/projects/134/views/4). 
+
+## Roadmap Screenshots
+
+<details>
+<summary>Screenshots</summary>
+
+<img src="https://github.com/user-attachments/assets/33433680-e02d-4ef1-82dd-c03b9f4e53ed" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/cf6226d2-6a65-403d-b21d-f37b27f78f09" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/3e5be6ff-4bba-4ba3-8975-0d9c2f704040" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/c48bc5ff-e79c-44f3-8d31-c149b867fb8b" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/6a2df8de-f7fc-40aa-ab1b-c3a98e85ab5e" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/759bc47a-97e2-48ec-918c-eb265cf9b66c" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/45062ab9-afc1-4fa8-bd90-bca3d790835c" style="max-width:100%;" />
+<img src="https://github.com/user-attachments/assets/f7d89e76-6a1d-4373-ac76-e9ed88d45f05" style="max-width:100%;" />
+
+</details>
+
+
 
 ---
 
