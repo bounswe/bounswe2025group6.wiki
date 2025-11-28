@@ -103,33 +103,33 @@ Based on the Milestone 1 feedback, the team implemented several key improvements
 During the MVP milestone presentation on November 25, 2025, the customer provided valuable feedback:
 
 **Positive Reception:**
-1. **Generally positive response** to the overall implementation and theatrical presentation style
-2. **Appreciated the other profile visit functionality** and user interaction features
-3. **Liked the ingredient prices per portion feature** and suggested allowing users to choose the number of portions
-4. **Praised the realistic meal planning scenarios** demonstrated during the presentation
+- 1. **Generally positive response** to the overall implementation and theatrical presentation style
+- 2. **Appreciated the other profile visit functionality** and user interaction features
+- 3. **Liked the ingredient prices per portion feature** and suggested allowing users to choose the number of portions
+- 4. **Praised the realistic meal planning scenarios** demonstrated during the presentation
 
 **Areas for Improvement:**
-5. **Analytics dashboard design** could be enhanced for better user experience
-6. **Currency label bug** needs to be fixed - labels aren't changing properly when currency is switched
-7. **Dynamic nutritional indicators**: Calorie and protein symbols could change based on being high or low values
-8. **Activity Stream implementation** was identified as the most important feature for standards compliance
-9. **Direct recipe sharing navigation** should be improved instead of requiring copied shopping list workflow
+- 5. **Analytics dashboard design** could be enhanced for better user experience
+- 6. **Currency label bug** needs to be fixed - labels aren't changing properly when currency is switched
+- 7. **Dynamic nutritional indicators**: Calorie and protein symbols could change based on being high or low values
+- 8. **Activity Stream implementation** was identified as the most important feature for standards compliance
+- 9. **Direct recipe sharing navigation** should be improved instead of requiring copied shopping list workflow
 
 **Strategic Direction Feedback:**
-10. **Focus on healthy recipes for everyone's taste** - emphasis should remain on fitness as priority while ensuring "yummy" factor isn't hindered
-11. **Golden information feature**: Add contextual nutritional information under recipes (e.g., "Blueberries contain plenty of antioxidants" for recipes containing blueberries)
-12. **Schema.org recipe standard** implementation suggested for better standardization and quality mock recipe discovery
-13. **Enhanced filtering tags**: In addition to allergens, add info tags like "Omega 3 rich" and "High Protein" as filters in the meal planner
+- 10. **Focus on healthy recipes for everyone's taste** - emphasis should remain on fitness as priority while ensuring "yummy" factor isn't hindered
+- 11. **Golden information feature**: Add contextual nutritional information under recipes (e.g., "Blueberries contain plenty of antioxidants" for recipes containing blueberries)
+- 12. **Schema.org recipe standard** implementation suggested for better standardization and quality mock recipe discovery
+- 13. **Enhanced filtering tags**: In addition to allergens, add info tags like "Omega 3 rich" and "High Protein" as filters in the meal planner
 
 ---
 
 ## List and Status of All Project Deliverables
 
 ### Completed Deliverables
-- [x] **Weekly Reports & Meeting Notes** – [Link to Lab 5, 6, 7 reports and meeting notes in wiki]
+- [x] **Weekly Reports & Meeting Notes** – First section of this document has links
 - [x] **Milestone Review** – Current document (Customer Milestone 2 Report)
 - [x] **Individual Contributions** – Documented below for each team member between Milestone 1 and 2
-- [x] **Pre-release Software (v0.2.0-beta)** – [Link to customer-milestone-2_cmpe451-fall2025 release]
+- [x] **Pre-release Software (v0.2.0-beta)** – Linked at the end
 
 ### Evaluation and reflection on the status of deliverables
 
@@ -279,8 +279,7 @@ Zeynep receives Kevin's shopping list and uses it as an opportunity for English 
 
 ### 2. Analysis: Connecting Use Case to Principles
 
-#### Accessibility
-*How does your system ensure the use case is usable by people with a wide range of abilities?*
+### Accessibility
 
 **Visual Accessibility:** 
 - **WCAG 2.1 AA Compliance**: Implemented minimum color contrast ratios (4.5:1 for normal text, 3:1 for large text) across all platforms
@@ -303,7 +302,7 @@ Zeynep receives Kevin's shopping list and uses it as an opportunity for English 
 - Translation feature implementation allowing users to switch languages contextually (ingredient-level translation)
 - Simplified navigation flows that accommodate different technical skill levels
 
-#### Inclusivity
+### Inclusivity
 
 **Economic Diversity:**
 - **Budget-Conscious Features**: Multi-market price comparison (A101, ŞOK, Migros, BIM) enabling users to find most affordable options
