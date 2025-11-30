@@ -171,6 +171,8 @@
 - [11‐24‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90OzgurSavascioglu)
 - [11-24-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90TalhaOzdogan)
 - [11-24-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90AhmetSelcukErsoy)
+- [11-24-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90Bahad%C4%B1rDemirel)
+
 
 </details>
 
