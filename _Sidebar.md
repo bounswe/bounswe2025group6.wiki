@@ -164,6 +164,11 @@
 - [11-17-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90MuhammedEkinci)
 </details>
 
+<details>
+<summary><strong>11-24 Week 10</strong></summary>
+
+- [11-24-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐24‐AliGokcek)
+</details>
 
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
