@@ -19,10 +19,10 @@
 - [PR #612](https://github.com/bounswe/bounswe2025group6/pull/612): FRONTEND: UI/UX Fixes
 
 ### Code Reviews
-- [PR #612](https://github.com/bounswe/bounswe2025group6/pull/575): FRONTEND: Implement comprehensive meal planning system #575
-- [PR #612](https://github.com/bounswe/bounswe2025group6/pull/580): BACKEND - Fix bug for dynamic recipe cost fetching of meal planner #580
-- [PR #612](https://github.com/bounswe/bounswe2025group6/pull/590): BACKEND - Add exclude alergens filter for meal planner #590
-- [PR #612](https://github.com/bounswe/bounswe2025group6/pull/600): BACKEND - Fix cost per serving for meal planner #600
+- [PR #575](https://github.com/bounswe/bounswe2025group6/pull/575): FRONTEND: Implement comprehensive meal planning system #575
+- [PR #580](https://github.com/bounswe/bounswe2025group6/pull/580): BACKEND - Fix bug for dynamic recipe cost fetching of meal planner #580
+- [PR #590](https://github.com/bounswe/bounswe2025group6/pull/590): BACKEND - Add exclude alergens filter for meal planner #590
+- [PR #600](https://github.com/bounswe/bounswe2025group6/pull/600): BACKEND - Fix cost per serving for meal planner #600
 
 
 ### Other Contributions
