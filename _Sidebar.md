@@ -173,7 +173,7 @@
 - [11-24-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90AhmetSelcukErsoy)
 - [11-24-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90Bahad%C4%B1rDemirel)
 - [11-24-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90SeyitMustafaDemir)
-
+- [11-24-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90MuhammedEkinci)
 
 </details>
 
