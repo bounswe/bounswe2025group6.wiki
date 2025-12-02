@@ -33,6 +33,14 @@ Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Mo
 ## Muhammed Ekinci
 
 
+## Taha Ensar Kukul
+- Contributed to the [Current Compliance Status Documentation](https://github.com/bounswe/bounswe2025group6/issues/650) and reviewed the issue.
+- Contributed to the Lab8 Report page. [#649](https://github.com/bounswe/bounswe2025group6/issues/649)
+- Participated to the Milestone 3 discussion with the team.
+- Reviewed the customer feedback with the Ahmet to write the Current Compliance Status Documentation.
+
+
+
 ## Seyit Mustafa Demir
 - Contributed to the [Plan and structure acceptance tests ](https://github.com/bounswe/bounswe2025group6/issues/645) with adding Stakeholder-Focused Acceptance Criteria part.
 - Created Lab 8 Meeting Notes [Lab 8 Meeting Notes](https://github.com/bounswe/bounswe2025group6/issues/644)
