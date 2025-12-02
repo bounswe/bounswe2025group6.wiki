@@ -55,8 +55,7 @@ Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Mo
 - Contributed to the [Plan and structure acceptance tests ](https://github.com/bounswe/bounswe2025group6/issues/645) with adding Stakeholder-Focused Acceptance Criteria part.
 - I have reviewed other parts written by @talhaozdogan and @celilozknn in [Lab-8:-Requirements-Review-&-Acceptance-Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 - Created Lab 8 Meeting Notes [Lab 8 Meeting Notes](https://github.com/bounswe/bounswe2025group6/issues/644)
-- Participated to the Milestone 3 discussion with the team
-
+- Participated to the Milestone 3 discussion with the team and discuss mobil-related things 
 ## Bahadir Demirel
 - Created Lab8 Report Page. [Issue #649](https://github.com/bounswe/bounswe2025group6/issues/649)
 - Discussed "User Experience Assessment" according to feedback from MVP Demo and added the results to the [report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Ali. [Issue #646](https://github.com/bounswe/bounswe2025group6/issues/646)
