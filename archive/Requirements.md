@@ -116,16 +116,22 @@
 - **1.2.3.5**: The system shall ensure that images and videos are displayed at a high enough quality and within common aspect ratios to appear sharp, undistorted, and smoothly playable on modern devices.  
 - **1.2.3.6**: The system shall ensure that all media assets include descriptive alternative text for accessibility and that a visually appropriate placeholder thumbnail is displayed if a media asset fails to load.  
 - **1.2.3.7**: The system shall provide accessible options for recipe presentation, including text, visual, and audio formats, to support diverse user needs.  
-- **1.2.3.8**: The system shall support activity feeds (based on Activity Streams 2.0) to represent recipe-sharing activities (e.g., uploads, ratings, comments) in a standardized and interoperable format.  
+- **1.2.3.8**: The system shall support activity feeds (based on Activity Streams 2.0) and display a dedicated "Activity Stream" UI where users can view real-time updates (uploads, ratings, comments) from the community and users they follow.  
 - **1.2.3.9**: The system shall highlight positive contributions (e.g., recipe quality, constructive comments) through acknowledgments such as badges or reactions, while ensuring moderation against harmful content.  
 - **1.2.3.10**: The system shall provide transparent community guidelines and fair moderation processes to handle harmful behavior such as harassment, spam, or exclusionary practices.  
+- **1.2.3.11**: The system shall allow users to share recipes directly from the recipe detail page to external platforms via a dedicated sharing interface, independent of the shopping list
+- **1.2.3.12**: The system shall allow users to interactively adjust the number of portions on a recipe page, dynamically recalculating and displaying the ingredient quantities and the total estimated price per portion.
+- **1.2.3.13** The system shall display dynamic visual indicators (e.g., color-coded icons) next to nutritional values (such as Calories and Protein) to indicate if the value is considered "High" or "Low" based on daily reference values.
+- **1.2.3.14** The system shall display "Golden Info" cards on the recipe detail page, providing educational trivia or health benefits related to specific ingredients used in the dish (e.g., antioxidant properties of blueberries).
+- **1.2.3.15** The system shall automatically tag recipes with specific health attributes (e.g., "High Protein," "Omega-3 Rich") based on the nutritional composition of the ingredients.
+
 
 ### 1.2.4 Meal Planning
 - **1.2.4.1**: The system shall display random recipes fitting the user’s budget for breakfast, lunch, and dinner, in accessible and local formats.  
 - **1.2.4.2**: The system shall generate meal plans based on user filters, using accessible interfaces and fair recipe selection.  
 - **1.2.4.3**: The system shall classify recipes by meal tags, with accessible labels and diverse dietary options.  
 - **1.2.4.4**: The system shall display the user’s meal plan accessibly, with text and visual options.  
-- **1.2.4.5**: The system shall filter meal plans by price and preferences, using accessible controls and fair algorithms.  
+- **1.2.4.5**: The system shall filter meal plans by price, dietary preferences, and specific nutritional goals (e.g., High Protein, Omega-3 Rich), using accessible controls and fair algorithms.  
 - **1.2.4.6**: The system shall generate shopping lists from meal plans, in accessible and local formats.  
 - **1.2.4.7**: The system shall calculate shopping lists transparently, with accessible and local currency displays.  
 - **1.2.4.8**: The system shall display the total cost of shopping lists accessibly, in local currency.  
@@ -186,6 +192,7 @@
 - 2.6.2 The system shall conform to RESTful API design principles using standard HTTP methods and status codes.
 - 2.6.3 All data exports shall use standardized formats (JSON, JSON-LD, CSV) conforming to relevant specifications.
 - 2.6.4 The system shall use standard media types (MIME types) for all content negotiation.
+- 2.6.5 The system shall implement Schema.org structured data markup for all public recipe pages to ensure search engine standardization, discoverability, and compatibility with external recipe parsers.
 
 ## **2.7 Maintainability**
 - 2.7.1 The system codebase shall maintain a minimum of 70% test coverage.
