@@ -24,6 +24,9 @@
 
 
 ## Bahadir Demirel
+- Created Lab8 Report Page. [Issue #649](https://github.com/bounswe/bounswe2025group6/issues/649)
+- Discussed "User Experience Assessment" according to feedback from MVP Demo and added the results to the [report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Ali.
+- Analyzed user requirements and selected the updated requirements according to user feedback with Ali.
 
 ### Participants: 
 - Celil Özkan 
