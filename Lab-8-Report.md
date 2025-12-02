@@ -29,7 +29,8 @@ Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Mo
 
 
 ## Seyit Mustafa Demir
-
+- Contributed to the [https://github.com/bounswe/bounswe2025group6/issues/645](https://github.com/bounswe/bounswe2025group6/issues/645) with adding Stakeholder-Focused Acceptance Criteria part.
+- Created Lab 8 Meeting Notes [Lab 8 Meeting Notes](https://github.com/bounswe/bounswe2025group6/issues/644)
 
 ## Bahadir Demirel
 - Created Lab8 Report Page. [Issue #649](https://github.com/bounswe/bounswe2025group6/issues/649)
