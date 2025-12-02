@@ -14,7 +14,11 @@
 - I have analyzed and determined the missing and covered requirements for Milestone 2. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
 
 ## Celil Özkan
+- **Authored and contributed sections of the Acceptance Test Planning document**
+Wrote the Introduction section and contributed the *Cross-Platform Consistency Targets Using Milestone 2 Benchmarks* subsection within the Planning & Structure chapter, which was mainly written by Talha, providing close support to ensure alignment and consistency. [Test Document Issue Link](https://github.com/bounswe/bounswe2025group6/issues/645), [Test Document Link](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 
+- **Reviewed and validated teammate contributions for accuracy and completeness**
+Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Moderation*, including verifying the number of tests and alignment with project milestones. Managed issue status, labels, and board positions to maintain organization and prepare the task for review.[Test Document Issue Link](https://github.com/bounswe/bounswe2025group6/issues/645), [Test Document Link](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 
 ## Talha Özdoğan
 
