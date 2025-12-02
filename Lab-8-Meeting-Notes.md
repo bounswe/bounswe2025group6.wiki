@@ -39,8 +39,12 @@ Participants:
 ## Action Items   
 |   | Details | Assignee(s) | Reviewer(s) | Due | Issue |
 |:--|:--------|:------------|:------------|:---|:------|
-| 1 | Review and Document the Status of Software Requirements for Milestone 3 Planning | @OzgurSavascioglu | @ahmetselcukersoy @ekincimuhammed @cemsarpkaya | 03.12.2025 | [[#647](https://github.com/bounswe/bounswe2025group6/issues/647)] |
+| 1 | Review and Document the Status of Software Requirements for Milestone 3 Planning | @OzgurSavascioglu | @ahmetselcukersoy @ekincimuhammed @cemsarpkaya | 02.12.2025 | [[#647](https://github.com/bounswe/bounswe2025group6/issues/647)] |
 | 2 | Create the Lab 8: Requirements Review & Acceptance Planning report | @aligokcek1 | @bahadirdemirel | 03.12.2025 | [[#646](https://github.com/bounswe/bounswe2025group6/issues/646)] |
-| 3 | Plan and structure acceptance tests | @celilozkn @talhaozdogan @seyitm | @OzgurSavascioglu | 03.12.2025 | [[#645](https://github.com/bounswe/bounswe2025group6/issues/645)] |
+| 3 | Plan and structure acceptance tests | @celilozkn @talhaozdogan @seyitm | @OzgurSavascioglu | 02.12.2025 | [[#645](https://github.com/bounswe/bounswe2025group6/issues/645)] |
 | 4 | Lab 8 Meeting Notes | @seyitm | @talhaozdogan | 03.12.2025 | [[#644](https://github.com/bounswe/bounswe2025group6/issues/644)] |
+| 5 | Update/add requirements based on the MVP feedback | @aligokcek1 | @OzgurSavascioglu | 03.12.2025 | [[#648](https://github.com/bounswe/bounswe2025group6/issues/648)] |
+| 6 | Create Lab 8 Report | @bahadirdemirel | @ekincimuhammed | 03.12.2025 | [[#649](https://github.com/bounswe/bounswe2025group6/issues/649)] |
+| 7 | Current Compliance Status Documentation | @ahmeterthacioglu | @e-taha | 03.12.2025 | [[#650](https://github.com/bounswe/bounswe2025group6/issues/650)] |
+
 
