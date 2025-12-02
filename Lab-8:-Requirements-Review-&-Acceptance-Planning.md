@@ -16,7 +16,7 @@
 
 ## **1. List of Planned to Be Implemented Requirements in Milestone 3**
 
-### **1.1 Functional Requirements **
+### 1.1 Functional Requirements
 - **1.1.2.3** – Upload, update, and remove profile photo  
 - **1.1.2.4** – Change username and password  
 - **1.1.3.2.13** – Ask questions on Q&A page *(Milestone 3)*  
@@ -26,7 +26,7 @@
 - **1.2.2.7** – Moderation rules documentation *(Milestone 3)*  
 - **1.2.4.10** – Allergen detection (not covered for mobile)  
 
-### **1.2 Non-Functional Requirements **
+### 1.2 Non-Functional Requirements
 - **2.2.10** – Rate limiting  
 - **2.2.11** – Failed login attempt limiting  
 
