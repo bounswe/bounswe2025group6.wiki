@@ -7,6 +7,9 @@
 
 ## Ahmet Ertuğrul Hacıoğlu
 - Created Current Compliance Status Documentation. [Issue #650](https://github.com/bounswe/bounswe2025group6/issues/650)
+- Documented our current W3C standards compliance status, identified the Activity Streams 2.0 gap, and created a comprehensive plan with timeline and quality assurance framework to achieve full compliance before final delivery. [Issue #650](https://github.com/bounswe/bounswe2025group6/issues/650)
+- Contributed to the Lab8 Report page. [#649](https://github.com/bounswe/bounswe2025group6/issues/649)
+- Participated to the Milestone 3 discussion with the team members.
 
 ## Özgür Savaşcıoğlu
 - I contributed to the distribution of tasks for this lab and to the creation of sub-teams for each task.
