@@ -9,7 +9,7 @@
 
 
 ## Ahmet Selçuk Ersoy
-
+- I have analyzed and determined the missing and covered requirements for Milestone 2. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
 
 ## Celil Özkan
 
