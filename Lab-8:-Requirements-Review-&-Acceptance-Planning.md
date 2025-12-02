@@ -109,9 +109,9 @@ To ensure that the final delivery aligns with real user needs, the acceptance pr
 
 ---
 
-# **Planning & Structure**
+## **Planning & Structure**
 
-## **1. Scenario-Centered Acceptance Suites**
+### **1. Scenario-Centered Acceptance Suites**
 
 Acceptance tests will be organized around **user workflows** rather than technical modules. Each suite corresponds to an **end-to-end user goal**:
 
@@ -136,7 +136,7 @@ This structure makes the acceptance layer an **end-to-end validation filter**, r
 
 ---
 
-## **2. Cross-Platform Consistency Targets Using Milestone 2 Benchmarks**
+### **2. Cross-Platform Consistency Targets Using Milestone 2 Benchmarks**
 
 **Milestone 2 established a near-complete technical foundation:**
 
@@ -154,7 +154,7 @@ This ensures the **97–100% technical coverage** from Milestone 2 translates in
 
 ---
 
-## **3. Non-Functional Acceptance Dimensions**
+### **3. Non-Functional Acceptance Dimensions**
 
 Beyond correctness, acceptance tests will evaluate:
 
@@ -167,44 +167,44 @@ These criteria target stakeholder expectations that Milestone 2’s numerical te
 
 ---
 
-# **Acceptance Criteria (Stakeholder-Focused)**
+## **Acceptance Criteria (Stakeholder-Focused)**
 
-## **1. Onboarding & Account Management**
+### **1. Onboarding & Account Management**
 - Registration → verification → login works smoothly  
 - Password resets via code or link function clearly  
 - Invalid input consistently triggers helpful messages  
 - Session persistence aligns with Milestone 2’s authentication E2E tests  
 
-## **2. Recipe Discovery & Use**
+### **2. Recipe Discovery & Use**
 - Filtering aligns with dietary/allergen rules  
 - Cost & nutrition calculations match backend-tested logic (**150+ recipe/ingredient tests**)  
 - Bookmark/like/rating actions respond consistently  
 - Recipe details appear the same on Web and Mobile  
 
-## **3. Meal Planning & Shopping List**
+### **3. Meal Planning & Shopping List**
 - Weekly plans can be created, edited, deleted without broken flows  
 - Suggestions respect dietary constraints  
 - Shopping lists aggregate ingredients correctly, matching backend integration calculations  
 - Results align with Milestone 2’s **50+ integration tests**  
 
-## **4. Community & Moderation**
+### **4. Community & Moderation**
 - Posts, comments, and votes update correctly cross-platform  
 - Report handling matches backend “Reports” suite (**~40 cases**)  
 - Invalid or harmful content is blocked cleanly  
 
-## **5. Profile, Preferences & Health**
+### **5. Profile, Preferences & Health**
 - Currency, language, and unit preferences persist system-wide  
 - Health ratings follow permission rules validated in backend coverage  
 - Badges and recipe counts update accurately  
 
-## **6. System Stability & Experience**
+### **6. System Stability & Experience**
 - No crashes in key workflows  
 - No silent failures  
 - UI remains predictable and consistent across devices  
 
 ---
 
-# **Outcome for Milestone 3**
+## **Outcome for Milestone 3**
 
 With Milestone 2’s strong numerical base, the acceptance layer becomes the **final filter ensuring the system behaves as users truly expect**.  
 Milestone 3 succeeds only when **every major user scenario passes on every platform**, proving the delivered product is **the right solution**, not just a technically correct one.
