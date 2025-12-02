@@ -47,7 +47,7 @@
 
 
 ## Bahadir Demirel
-- Discussed and contributed to the MVP report: [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- Discussed and contributed to the MVP report: [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) (Unit Test Coverage)
 - Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 
