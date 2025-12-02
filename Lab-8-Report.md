@@ -1,7 +1,9 @@
 # Lab 8 report
 
 ## Ali Gökçek
-
+- Updated/added requirements based on the MVP feedback. Issue [#648](https://github.com/bounswe/bounswe2025group6/issues/648)
+- Created the Lab 8: Requirements Review & Acceptance Planning report. Issue [#646](https://github.com/bounswe/bounswe2025group6/issues/646)
+- Discussed "User Experience Assessment" according to feedback from MVP Demo and added the results to the [report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Bahadir.
 
 ## Ahmet Ertuğrul Hacıoğlu
 
