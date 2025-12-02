@@ -11,6 +11,10 @@
 - Contributed to the Lab8 Report page. [#649](https://github.com/bounswe/bounswe2025group6/issues/649)
 - Participated to the Milestone 3 discussion with the team members.
 
+## Cem Sarpkaya
+
+- Revised and summarized the non covered requirements after milestone 2 and planbed their feasibility for milestone 3 [#647](https://github.com/bounswe/bounswe2025group6/issues/647)
+
 ## Özgür Savaşcıoğlu
 - I contributed to the distribution of tasks for this lab and to the creation of sub-teams for each task.
 - I also contributed to reviewing and documenting the status of software requirements for Milestone 3 planning. As part of this, we updated the previously created requirements status document. Specifically, I facilitated coordination with the sub-team working on user feedback and incorporated the new requirements they identified into our requirements status analysis. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
