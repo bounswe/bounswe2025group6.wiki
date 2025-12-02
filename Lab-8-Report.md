@@ -11,10 +11,6 @@
 - Contributed to the Lab8 Report page. [#649](https://github.com/bounswe/bounswe2025group6/issues/649)
 - Participated to the Milestone 3 discussion with the team members.
 
-## Cem Sarpkaya
-
-- Revised and summarized the non covered requirements after milestone 2 and planbed their feasibility for milestone 3 [#647](https://github.com/bounswe/bounswe2025group6/issues/647)
-
 ## Özgür Savaşcıoğlu
 - I contributed to the distribution of tasks for this lab and to the creation of sub-teams for each task.
 - I also contributed to reviewing and documenting the status of software requirements for Milestone 3 planning. As part of this, we updated the previously created requirements status document. Specifically, I facilitated coordination with the sub-team working on user feedback and incorporated the new requirements they identified into our requirements status analysis. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
@@ -42,10 +38,13 @@ Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Mo
 
 ## Muhammed Ekinci
 
+
 - [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): We revisited the entire [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements), and as described in [Issue #640](https://github.com/bounswe/bounswe2025group6/issues/640), we revised the uploaded feedback and added new requirements to the [Lab-8: Requirements Review & Acceptance Planning Document](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) (Section "Newly Added Requirements (Feedback-Based)").
 
-- [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): I contributed by extracting the statistics [here](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)(Section "Updated Statistics & Coverage Analysis") and revising all requirements to check whether they were completed or [not completed yet](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements).
+- [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): I contributed on Revisiting Requirements in [Lab-8: Requirements Review & Acceptance Planning Document](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) mainly focused on extracting the statistics (Section "Updated Statistics & Coverage Analysis") and revising all requirements to check whether they were completed or [not completed yet](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements).
+
 - I have participated in the Milestone 3 discussion at last 30 minutes with the team to discuss the things to implement according to our planning and the feedback we got in the Milestone 2 demo. 
+
 ## Taha Ensar Kukul
 - Contributed to the [Current Compliance Status Documentation](https://github.com/bounswe/bounswe2025group6/issues/650) and reviewed the issue.
 - Contributed to the Lab8 Report page. [#649](https://github.com/bounswe/bounswe2025group6/issues/649)
