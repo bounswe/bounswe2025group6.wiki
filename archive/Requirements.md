@@ -122,8 +122,7 @@
 - **1.2.3.11**: The system shall allow users to share recipes directly from the recipe detail page to external platforms via a dedicated sharing interface, independent of the shopping list
 - **1.2.3.12**: The system shall allow users to interactively adjust the number of portions on a recipe page, dynamically recalculating and displaying the ingredient quantities and the total estimated price per portion.
 - **1.2.3.13** The system shall display dynamic visual indicators (e.g., color-coded icons) next to nutritional values (such as Calories and Protein) to indicate if the value is considered "High" or "Low" based on daily reference values.
-- **1.2.3.14** The system shall display "Golden Info" cards on the recipe detail page, providing educational trivia or health benefits related to specific ingredients used in the dish (e.g., antioxidant properties of blueberries).
-- **1.2.3.15** The system shall automatically tag recipes with specific health attributes (e.g., "High Protein," "Omega-3 Rich") based on the nutritional composition of the ingredients.
+- **1.2.3.14** The system shall automatically tag recipes with specific health attributes (e.g., "High Protein," "Omega-3 Rich") based on the nutritional composition of the ingredients.
 
 
 ### 1.2.4 Meal Planning
