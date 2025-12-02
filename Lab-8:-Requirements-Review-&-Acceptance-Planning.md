@@ -34,7 +34,7 @@
 
 ## **2. Updated Statistics & Coverage Analysis**
 
-## **2.1 Updated Requirement Counts**
+### 2.1 Updated Requirement Counts
 
 ### **Functional Requirements**
 Previously: **68**  
@@ -47,7 +47,7 @@ Still: **38**
 
 ---
 
-### **2.2 Updated Coverage Summary**
+### 2.2 Updated Coverage Summary
 
 Missing functional requirements: **8**  
 Missing non-functional requirements: **2**  
