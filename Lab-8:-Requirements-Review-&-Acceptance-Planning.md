@@ -14,7 +14,7 @@
 
 ---
 
-# **1. List of Planned to Be Implemented Requirements in Milestone 3**
+## **1. List of Planned to Be Implemented Requirements in Milestone 3**
 
 ### **1.1 Functional Requirements **
 - **1.1.2.3** – Upload, update, and remove profile photo  
@@ -32,7 +32,7 @@
 
 ---
 
-# **2. Updated Statistics & Coverage Analysis**
+## **2. Updated Statistics & Coverage Analysis**
 
 ## **2.1 Updated Requirement Counts**
 
@@ -63,7 +63,7 @@ Total missing: **10**
 
 ---
 
-# **3. Milestone 3 Requirements**
+## **3. Milestone 3 Requirements**
 The following requirements are **scheduled for Milestone 3** and intentionally excluded from the current milestone:
 
 - **1.1.3.2.13** – Ask questions  
@@ -76,7 +76,7 @@ The following requirements are **scheduled for Milestone 3** and intentionally e
 
 ---
 
-# **4. Classification of Missing Requirements**
+## **4. Classification of Missing Requirements**
 
 ### **4.1 Functional (8 Total)**
 
@@ -100,7 +100,7 @@ The following requirements are **scheduled for Milestone 3** and intentionally e
 
 ---
 
-# **5. Summary**
+## **5. Summary**
 - The system now includes **111 total requirements** after feedback-based additions.  
 - **101 requirements** are implemented, resulting in **91.0% total coverage**.  
 - Functional requirement coverage increased to **89.0%**, with the same 8 items still missing.  
