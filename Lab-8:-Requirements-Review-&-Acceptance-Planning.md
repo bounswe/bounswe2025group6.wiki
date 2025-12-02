@@ -27,7 +27,6 @@
 
 ### 1.2 Non-Functional Requirements
 - **2.2.10** – API endpoints shall implement rate limiting (100 requests per hour per user) to prevent abuse. 
-- **2.2.11** – Failed login attempts shall be limited to 5 attempts per 15 minutes with temporary account lockout.  
 
 ---
 
