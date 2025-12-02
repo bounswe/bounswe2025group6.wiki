@@ -24,7 +24,8 @@
 
 ## Talha Özdoğan
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
-- Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) to ensure that the whole final document is consistent and reflects our planning well. 
+- To be specific, in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) document, I've contributed to the test coverage of the mobile side in the **Testing Strategy** and **Acceptance Test Plan** sections. Moreover, I've contributed to writing the feedbacks and responses to them in the **Incorporation of Instructor Feedback** section. 
 
 ## Muhammed Ekinci
 - Created Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513) 
