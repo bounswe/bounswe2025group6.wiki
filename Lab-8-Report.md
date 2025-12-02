@@ -17,6 +17,7 @@
 - I also participated in the internal team discussions for Milestone 3 planning.
 
 ## Ahmet Selçuk Ersoy
+- I also participated in the internal team discussions for Milestone 3 planning.
 - I have analyzed and determined the missing and covered requirements for Milestone 2. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
 
 ## Celil Özkan
