@@ -2,6 +2,7 @@
  - [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
  - [Customer Milestone 2 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
  - [Customer Milestone 2 Template Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Milestone-2-Template-Report-of-CMPE-451-Fall-2025)
+- [Lab8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 
 
 # ⚡ Milestone Demo Plan
