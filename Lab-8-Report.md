@@ -27,6 +27,8 @@ Wrote the Introduction section and contributed the *Cross-Platform Consistency T
 - **Reviewed and validated teammate contributions for accuracy and completeness**
 Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Moderation*, including verifying the number of tests and alignment with project milestones. Managed issue status, labels, and board positions to maintain organization and prepare the task for review.[Issue #645](https://github.com/bounswe/bounswe2025group6/issues/645), [Test Document Link](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 
+- **Milestone 3 Backend Roadmap** has been discussed with all team members, I have contributed by providing backend endpoints' status and possible actions for milestone 3. Concluded I will write Q/A page endpoints, and add profile photo image upload.
+
 ## Talha Özdoğan
 - [Issue #645](https://github.com/bounswe/bounswe2025group6/issues/645): I contributed to [Lab-8:-Requirements-Review-&-Acceptance-Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) document by writing the Planning and Structure section. I've included the scenario centered acceptance suites, cross platform consistency checks, and non-functional acceptance criteria. 
 - I have also reviewed other parts written by @seyitm and @celilozknn in [Lab-8:-Requirements-Review-&-Acceptance-Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) document the to ensure that the document is consistent.
