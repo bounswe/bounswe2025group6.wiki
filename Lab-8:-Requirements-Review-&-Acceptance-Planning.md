@@ -212,7 +212,7 @@ Milestone 3 succeeds only when **every major user scenario passes on every platf
 
 ---
 
-# Compliance Status and Next Milestone Planning
+# Compliance Status
 
 ## 1. W3C Standards Compliance Assessment
 
