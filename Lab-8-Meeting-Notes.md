@@ -35,6 +35,30 @@ Participants:
 
 - All findings and plans have been incorporated into the group report **Lab 8: Requirements Review & Acceptance Planning**.
 
+### Milestone 3 Planning
+- QA forum will be added, only the dietitian can answer there  
+- Dietitian functionality will be checked (mobile team will review)  
+- Whether we can give health rating and are badges displayed correctly will be checked (mobile team will review)  
+- Questions coming to the QA page should be reportable  
+- Profile photo will be added to mobile/front (upload, update, delete)  
+- Ability to change username will be added.
+- Documentation for how to act on the QA page (1.2.2.7)  
+- Rate limiting  
+- Fix/update analytics UI  
+- Recipe count endpoint will be fixed, it will be faster  
+- Share recipe will be added on frontend and mobile
+- Portions will be added, filters in meal planner will work per portion; while creating the shopping list, it will be prepared based on number of people  
+- In recipe detail page we will indicate that recipes are for one portion  
+- Dynamic icon for nutrition values  
+- Dietary info filter will be added to meal planner  
+- Activity stream will be searched  
+- Front currency bug will be fixed  
+
+#### Optional
+- Standardization via schema.org  
+- Frontend will decrease the number of requests
+
+
 
 ## Action Items   
 |   | Details | Assignee(s) | Reviewer(s) | Due | Issue |
