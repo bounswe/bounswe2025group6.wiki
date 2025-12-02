@@ -1,8 +1,8 @@
-# **Milestone 3 Requirements Planning – Analysis & Statistics **
+# Milestone 3 Requirements Planning – Analysis & Statistics 
 
 ---
 
-# **Newly Added Requirements (Feedback-Based)**
+## **Newly Added Requirements (Feedback-Based)**
 
 ### **1.2.3 Community Recipe Sharing — New Requirements**
 - **1.2.3.11** – Users shall be able to share recipes directly to external platforms via a dedicated sharing interface.  
