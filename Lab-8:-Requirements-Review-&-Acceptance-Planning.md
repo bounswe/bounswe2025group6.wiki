@@ -1,6 +1,4 @@
-# Milestone 3 Requirements Planning – Analysis & Statistics 
-
----
+# Revisit Requirements
 
 ## **Newly Added Requirements (Feedback-Based)**
 
@@ -109,6 +107,7 @@ The following requirements are **scheduled for Milestone 3** and intentionally e
 - Non-functional coverage remains **94.7%**, with 2 missing items (rate limiting & failed login limit).  
 - **5 missing requirements belong to Milestone 3** and are intentionally excluded.  
 
+--- 
 
 # **Acceptance Test Planning**
 
