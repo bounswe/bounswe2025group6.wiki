@@ -8,7 +8,9 @@
 ## Ahmet Ertuğrul Hacıoğlu
 
 ## Özgür Savaşcıoğlu
-
+- I contributed to the distribution of tasks for this lab and to the creation of sub-teams for each task.
+- I also contributed to reviewing and documenting the status of software requirements for Milestone 3 planning. As part of this, we updated the previously created requirements status document. Specifically, I facilitated coordination with the sub-team working on user feedback and incorporated the new requirements they identified into our requirements status analysis. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
+- I also participated in the internal team discussions for Milestone 3 planning.
 
 ## Ahmet Selçuk Ersoy
 - I have analyzed and determined the missing and covered requirements for Milestone 2. [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647)
