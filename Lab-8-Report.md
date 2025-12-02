@@ -6,6 +6,7 @@
 - Discussed "User Experience Assessment" according to feedback from MVP Demo and added the results to the [report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Bahadir.
 
 ## Ahmet Ertuğrul Hacıoğlu
+- Created Current Compliance Status Documentation. [Issue #650](https://github.com/bounswe/bounswe2025group6/issues/650)
 
 ## Özgür Savaşcıoğlu
 - I contributed to the distribution of tasks for this lab and to the creation of sub-teams for each task.
