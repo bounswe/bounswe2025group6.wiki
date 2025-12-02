@@ -208,3 +208,29 @@ These criteria target stakeholder expectations that Milestone 2’s numerical te
 
 With Milestone 2’s strong numerical base, the acceptance layer becomes the **final filter ensuring the system behaves as users truly expect**.  
 Milestone 3 succeeds only when **every major user scenario passes on every platform**, proving the delivered product is **the right solution**, not just a technically correct one.
+
+# User Experience (UX) Assessment
+## 1. Feedback Received
+During our MVP customer observation sessions, we gathered valuable insights regarding both the visual interface and the functional flow of the application. The feedback highlights a mix of feature validation and specific pain points:
+- Positive Validation: Users explicitly appreciated the Profile Visit Page and found the Price Per Portion feature to be a unique and cool addition.
+- Navigation & Flow Issues: Users found the recipe sharing process cumbersome, noting a lack of direct navigation for sharing recipes (currently limited to copying from the shopping list).
+- Visual & UI Feedback: The analytics interface on the frontend was flagged as needing design improvements. Additionally, users suggested that nutritional symbols (Calories, Protein, etc) are currently too static and lack visual cues for high/low values.
+- Bugs: A functional bug was identified where the currency label does not update correctly on the frontend.
+- Feature Requests: There is a strong demand for an Activity Stream, which was highlighted as the "most important" missing standard. Users also requested more granular control over portion sizes regarding pricing and deeper nutritional data (e.g., "Golden Info" trivia and specific filters for Omega-3 or High Protein).
+## 2. Required UX Improvements
+Based on the feedback above, the following specific improvements are necessary to elevate the user experience:
+- Visual Polish:
+  - Analytics UI: Redesign the analytics frontend to be more intuitive and visually appealing.
+  - Dynamic Iconography: Implement dynamic icons for nutritional values (e.g., color-coded or shape-changing icons) that visually indicate whether a recipe is "High" or "Low" in calories or protein.
+- Functional Enhancements:
+  - Sharing Flow: Refactor the sharing mechanism to allow direct navigation and sharing from the recipe page, rather than relying on the shopping list.
+  - Portion Selector: Enhance the "Price Per Portion" feature by adding a selector that allows users to toggle the number of portions, dynamically updating the estimated price.
+  - Currency Fix: Debug and fix the currency label issue to ensure it reflects the user's settings or location accurately.
+Content Enrichment:
+  - "Golden Info" Integration: Add a dedicated section under recipes for educational or fun facts (e.g., specific health benefits of ingredients like Blueberries).
+  - Expanded Filters: Add "High Protein" and "Omega-3 Rich" tags to the recipe detail screen and include them as filter options in the meal planner.
+## 3. UX Goals for Final Delivery
+Our overarching goals for the final delivery focus on standardization, engagement, and personalization:
+- Standardization via Schema.org: We aim to implement the Schema.org recipe standard. This will not only improve the system's architectural standardization but also ensure that high-quality mock recipes are easily discoverable and parsable.
+- Community & Engagement (The Activity Stream): Our primary goal is to implement the Activity Stream. As the most requested feature, this is critical for transforming the app from a static tool into a social platform where users can see standard community activities.
+- Seamless Personalization: We aim to deliver a highly personalized experience where users can filter meals not just by allergens, but by specific health goals (Omega-3, Protein), supported by dynamic visual feedback that makes nutritional decision-making effortless.
