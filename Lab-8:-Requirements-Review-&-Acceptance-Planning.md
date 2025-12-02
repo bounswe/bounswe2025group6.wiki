@@ -100,14 +100,6 @@ The following requirements are **scheduled for Milestone 3** and intentionally e
 
 ---
 
-## **5. Summary**
-- The system now includes **111 total requirements** after feedback-based additions.  
-- **101 requirements** are implemented, resulting in **91.0% total coverage**.  
-- Functional requirement coverage increased to **89.0%**, with the same 8 items still missing.  
-- Non-functional coverage remains **94.7%**, with 2 missing items (rate limiting & failed login limit).  
-- **5 missing requirements belong to Milestone 3** and are intentionally excluded.  
-
---- 
 
 # **Acceptance Test Planning**
 
