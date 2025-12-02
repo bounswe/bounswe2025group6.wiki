@@ -14,27 +14,27 @@
 
 ---
 
-## **1. List of Planned to Be Implemented Requirements in Milestone 3**
+## **List of Planned Requirements to Be Implemented in Milestone 3**
 
 ### 1.1 Functional Requirements
-- **1.1.2.3** – Upload, update, and remove profile photo  
-- **1.1.2.4** – Change username and password  
-- **1.1.3.2.13** – Ask questions on Q&A page *(Milestone 3)*  
-- **1.2.2.1** – Q&A page for nutrition questions *(Milestone 3)*  
-- **1.2.2.2** – Restrict Q&A responses to dietitians *(Milestone 3)*  
-- **1.2.2.6** – I18n support for Q&A *(Milestone 3)*  
-- **1.2.2.7** – Moderation rules documentation *(Milestone 3)*  
-- **1.2.4.10** – Allergen detection (not covered for mobile)  
+- **1.1.2.2** – Registered users shall be able to upload, update, and remove their profile photo. 
+- **1.1.2.3** – Registered users should be able to change their username and password. 
+- **1.1.3.2.11** – Registered users shall be able to ask questions on the Q&A page. *(Milestone 3)*  
+- **1.2.2.1** – The system shall provide a dedicated Q&A page where users can post questions related to healthy eating and nutrition, using accessible forms that support screen readers and keyboard navigation. *(Milestone 3)*  
+- **1.2.2.2** – The system shall restrict responses to user questions on the Q&A page to verified dietitians only. *(Milestone 3)*  
+- **1.2.2.6** – The system shall support internationalization (i18n) by displaying nutrition tips and Q&A content in the user’s preferred language and locale-specific formats. *(Milestone 3)*  
+- **1.2.2.7** – The system shall provide transparent documentation of moderation rules for Q&A content to ensure fairness and non-discrimination. *(Milestone 3)*  
+- **1.2.4.10** – The system shall detect allergens and provide accessible warnings, inclusive of diverse needs. (for mobile)  
 
 ### 1.2 Non-Functional Requirements
-- **2.2.10** – Rate limiting  
-- **2.2.11** – Failed login attempt limiting  
+- **2.2.10** – API endpoints shall implement rate limiting (100 requests per hour per user) to prevent abuse. 
+- **2.2.11** – Failed login attempts shall be limited to 5 attempts per 15 minutes with temporary account lockout.  
 
 ---
 
-## **2. Updated Statistics & Coverage Analysis**
+## **Updated Statistics & Coverage Analysis**
 
-### 2.1 Updated Requirement Counts
+### Updated Requirement Counts
 
 ### **Functional Requirements**
 Previously: **68**  
@@ -47,7 +47,7 @@ Still: **38**
 
 ---
 
-### 2.2 Updated Coverage Summary
+### Updated Coverage Summary
 
 Missing functional requirements: **8**  
 Missing non-functional requirements: **2**  
@@ -60,43 +60,6 @@ Total missing: **10**
 | Functional | 65 | 8 | 73 | **89.0%** |
 | Non-Functional | 36 | 2 | 38 | **94.7%** |
 | **Overall** | **101** | **10** | **111** | **91.0%** |
-
----
-
-## **3. Milestone 3 Requirements**
-The following requirements are **scheduled for Milestone 3** and intentionally excluded from the current milestone:
-
-- **1.1.3.2.13** – Ask questions  
-- **1.2.2.1** – Q&A page  
-- **1.2.2.2** – Dietitian-only responses  
-- **1.2.2.6** – Internationalization for Q&A  
-- **1.2.2.7** – Moderation rules documentation  
-
-**Total Milestone 3 Planned Items:** **5**
-
----
-
-## **4. Classification of Missing Requirements**
-
-### **4.1 Functional (8 Total)**
-
-| ID | Requirement | Category |
-|----|-------------|----------|
-| 1.1.2.3 | Profile photo upload/update/delete | Profile Management |
-| 1.1.2.4 | Change username & password | Profile Management |
-| 1.1.3.2.13 | Ask questions (*Milestone 3*) | Registered User |
-| 1.2.2.1 | Q&A page (*Milestone 3*) | Nutrition Education |
-| 1.2.2.2 | Dietitian-only answers (*Milestone 3*) | Nutrition Education |
-| 1.2.2.6 | i18n for Q&A (*Milestone 3*) | Nutrition Education |
-| 1.2.2.7 | Moderation rules (*Milestone 3*) | Nutrition Education |
-| 1.2.4.10 | Allergen detection (mobile not covered) | Meal Planning |
-
-### **4.2 Non-Functional (2 Total)**
-
-| ID | Requirement | Category |
-|----|-------------|----------|
-| 2.2.10 | Rate limiting | Security |
-| 2.2.11 | Failed login attempt limiting | Security |
 
 ---
 
