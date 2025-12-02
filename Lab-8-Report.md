@@ -41,7 +41,7 @@ Reviewed Seyit’s sections, *Meal Planning & Shopping List* and *Community & Mo
 - [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): We revisited the entire [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements), and as described in [Issue #640](https://github.com/bounswe/bounswe2025group6/issues/640), we revised the uploaded feedback and added new requirements to the [Lab-8: Requirements Review & Acceptance Planning Document](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) (Section "Newly Added Requirements (Feedback-Based)").
 
 - [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): I contributed by extracting the statistics [here](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)(Section "Updated Statistics & Coverage Analysis") and revising all requirements to check whether they were completed or [not completed yet](https://github.com/bounswe/bounswe2025group6/wiki/Not-Covered-Requirements).
-
+- I have participated in the Milestone 3 discussion at last 30 minutes with the team to discuss the things to implement according to our planning and the feedback we got in the Milestone 2 demo. 
 ## Taha Ensar Kukul
 - Contributed to the [Current Compliance Status Documentation](https://github.com/bounswe/bounswe2025group6/issues/650) and reviewed the issue.
 - Contributed to the Lab8 Report page. [#649](https://github.com/bounswe/bounswe2025group6/issues/649)
