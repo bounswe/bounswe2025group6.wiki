@@ -6,8 +6,7 @@
 - **1.2.3.11** – Users shall be able to share recipes directly to external platforms via a dedicated sharing interface.  
 - **1.2.3.12** – Users shall be able to adjust portion size interactively, with dynamic recalculation of ingredients and per-portion price.  
 - **1.2.3.13** – The system shall display dynamic visual indicators (color-coded icons) for nutritional values (High/Low).  
-- **1.2.3.14** – The system shall display "Golden Info" cards with educational or health-related trivia about ingredients.  
-- **1.2.3.15** – The system shall automatically tag recipes with health attributes (e.g., "High Protein").  
+- **1.2.3.14** – The system shall automatically tag recipes with health attributes (e.g., "High Protein").  
 
 ### **Update to Existing Requirement**
 - **1.2.3.8 (Updated)** – The system shall support Activity Streams 2.0 **and** provide a dedicated “Activity Stream UI” to display real-time updates from the community and followed users.
