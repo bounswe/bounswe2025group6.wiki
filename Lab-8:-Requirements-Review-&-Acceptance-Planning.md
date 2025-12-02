@@ -1,3 +1,115 @@
+# **Milestone 3 Requirements Planning – Analysis & Statistics **
+
+---
+
+# **Newly Added Requirements (Feedback-Based)**
+
+### **1.2.3 Community Recipe Sharing — New Requirements**
+- **1.2.3.11** – Users shall be able to share recipes directly to external platforms via a dedicated sharing interface.  
+- **1.2.3.12** – Users shall be able to adjust portion size interactively, with dynamic recalculation of ingredients and per-portion price.  
+- **1.2.3.13** – The system shall display dynamic visual indicators (color-coded icons) for nutritional values (High/Low).  
+- **1.2.3.14** – The system shall display "Golden Info" cards with educational or health-related trivia about ingredients.  
+- **1.2.3.15** – The system shall automatically tag recipes with health attributes (e.g., "High Protein").  
+
+### **Update to Existing Requirement**
+- **1.2.3.8 (Updated)** – The system shall support Activity Streams 2.0 **and** provide a dedicated “Activity Stream UI” to display real-time updates from the community and followed users.
+
+---
+
+# **1. List of Planned to Be Implemented Requirements in Milestone 3**
+
+### **1.1 Functional Requirements **
+- **1.1.2.3** – Upload, update, and remove profile photo  
+- **1.1.2.4** – Change username and password  
+- **1.1.3.2.13** – Ask questions on Q&A page *(Milestone 3)*  
+- **1.2.2.1** – Q&A page for nutrition questions *(Milestone 3)*  
+- **1.2.2.2** – Restrict Q&A responses to dietitians *(Milestone 3)*  
+- **1.2.2.6** – I18n support for Q&A *(Milestone 3)*  
+- **1.2.2.7** – Moderation rules documentation *(Milestone 3)*  
+- **1.2.4.10** – Allergen detection (not covered for mobile)  
+
+### **1.2 Non-Functional Requirements **
+- **2.2.10** – Rate limiting  
+- **2.2.11** – Failed login attempt limiting  
+
+---
+
+# **2. Updated Statistics & Coverage Analysis**
+
+## **2.1 Updated Requirement Counts**
+
+### **Functional Requirements**
+Previously: **68**  
+Newly added: **+5** (1.2.3.11 to 1.2.3.15)
+
+✔ **Updated Functional Requirement Total: 73**
+
+### **Non-Functional Requirements**
+Still: **38**
+
+---
+
+### **2.2 Updated Coverage Summary**
+
+Missing functional requirements: **8**  
+Missing non-functional requirements: **2**  
+Total missing: **10**  
+
+### 📊 **Coverage Table**
+
+| Requirement Type | Covered | Will Be Covered | Total | Coverage % |
+|------------------|---------|-------------|--------|-------------|
+| Functional | 65 | 8 | 73 | **89.0%** |
+| Non-Functional | 36 | 2 | 38 | **94.7%** |
+| **Overall** | **101** | **10** | **111** | **91.0%** |
+
+---
+
+# **3. Milestone 3 Requirements**
+The following requirements are **scheduled for Milestone 3** and intentionally excluded from the current milestone:
+
+- **1.1.3.2.13** – Ask questions  
+- **1.2.2.1** – Q&A page  
+- **1.2.2.2** – Dietitian-only responses  
+- **1.2.2.6** – Internationalization for Q&A  
+- **1.2.2.7** – Moderation rules documentation  
+
+**Total Milestone 3 Planned Items:** **5**
+
+---
+
+# **4. Classification of Missing Requirements**
+
+### **4.1 Functional (8 Total)**
+
+| ID | Requirement | Category |
+|----|-------------|----------|
+| 1.1.2.3 | Profile photo upload/update/delete | Profile Management |
+| 1.1.2.4 | Change username & password | Profile Management |
+| 1.1.3.2.13 | Ask questions (*Milestone 3*) | Registered User |
+| 1.2.2.1 | Q&A page (*Milestone 3*) | Nutrition Education |
+| 1.2.2.2 | Dietitian-only answers (*Milestone 3*) | Nutrition Education |
+| 1.2.2.6 | i18n for Q&A (*Milestone 3*) | Nutrition Education |
+| 1.2.2.7 | Moderation rules (*Milestone 3*) | Nutrition Education |
+| 1.2.4.10 | Allergen detection (mobile not covered) | Meal Planning |
+
+### **4.2 Non-Functional (2 Total)**
+
+| ID | Requirement | Category |
+|----|-------------|----------|
+| 2.2.10 | Rate limiting | Security |
+| 2.2.11 | Failed login attempt limiting | Security |
+
+---
+
+# **5. Summary**
+- The system now includes **111 total requirements** after feedback-based additions.  
+- **101 requirements** are implemented, resulting in **91.0% total coverage**.  
+- Functional requirement coverage increased to **89.0%**, with the same 8 items still missing.  
+- Non-functional coverage remains **94.7%**, with 2 missing items (rate limiting & failed login limit).  
+- **5 missing requirements belong to Milestone 3** and are intentionally excluded.  
+
+
 # **Acceptance Test Planning**
 
 Before outlining our plans for upcoming acceptance tests, we wanted to briefly summarize our **current status**. **Milestone 2 demonstrated strong technical stability across all platforms**: the frontend shows a **97.3% unit test pass rate (476/488)**, the backend is **close to full coverage with over 400 test cases**, the mobile application maintains **~90% coverage with all tests passing**, and we have added **50+ backend integration tests** along with **12 complete end-to-end suites**. In short, we can state that our **coverage across all components is nearing full completeness**, and we continue progressing toward that goal. We believe **Milestone 3** can shift the focus from *“does the code work?”* to *“does the product behave exactly as stakeholders/users expect?”*
