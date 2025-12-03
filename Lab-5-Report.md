@@ -10,7 +10,7 @@
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
 
 ## Özgür Savaşcıoğlu
-- Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- I contributed to MVP Milestone discussion. To be specific, I worked on the current unit test coverage status of the Backend and contributed to the reflection of the current status to the document. In addition, I contributed to the progress tracking section in the document and provided milestone view links for the roadmap. I Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
 - Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 ## Ahmet Selçuk Ersoy
