@@ -28,8 +28,12 @@
 - To be specific, in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) document, I've contributed to the test coverage of the mobile side in the **Testing Strategy** and **Acceptance Test Plan** sections. Moreover, I've contributed to writing the feedbacks and responses to them in the **Incorporation of Instructor Feedback** section. 
 
 ## Muhammed Ekinci
-- Created Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513) 
-- Documented [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) 
+- I opened the [issue #513](https://github.com/bounswe/bounswe2025group6/issues/513) and created the initial draft of the main document: [MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning).
+
+- I focused on the Mobile section, reviewed the current unit test coverage, and updated the document to reflect the mobile app’s testing status. I also reviewed the scenarios section.
+
+- At the end of the lab, I reviewed the entire [document](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning) for consistency and submitted it.
+
 
 ## Cem Sarpkaya
 
