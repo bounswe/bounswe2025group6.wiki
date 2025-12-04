@@ -7,7 +7,8 @@
 - Documented [Lab 5 meeting notes](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5-Meeting-Notes-(04.11.2025))
 
 ## Ahmet Ertuğrul Hacıoğlu
-- Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- Contributed to MVP Milestone discussion Issue. I worked on current unit test status of the frontend and add the status to the document. [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- I also reviewed the scenarios section.
 
 ## Özgür Savaşcıoğlu
 - I contributed to MVP Milestone discussion. To be specific, I worked on the current unit test coverage status of the Backend and contributed to the reflection of the current status to the document. In addition, I contributed to the progress tracking section in the document and provided milestone view links for the roadmap. I Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
