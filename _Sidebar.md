@@ -184,7 +184,7 @@
 
 - [12‐01‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90OzgurSavascioglu)
 - [12‐01‐BahadirDemirel](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90BahadirDemirel)
-
+- [12*01-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90MuhammedEkinci)
 
 </details>
 
