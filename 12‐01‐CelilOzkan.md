@@ -7,7 +7,7 @@
 
 ### Pull Requests
 - PR [#658](https://github.com/bounswe/bounswe2025group6/pull/658): The PR related to Q/A page implementation, just as described above, we have implemented the Q/A page, which will enable users to ask question that will be only answered by dietitians on the app
-- PR [#657](https://github.com/bounswe/bounswe2025group6/pull/658657: Made necesasry change to backend endpoint so that users can add their profile photos.
+- PR [#657](https://github.com/bounswe/bounswe2025group6/pull/657): Made necesasry change to backend endpoint so that users can add their profile photos.
 
 ### Code Reviews
 
