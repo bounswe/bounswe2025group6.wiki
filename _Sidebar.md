@@ -182,7 +182,7 @@
 <details>
 <summary><strong>12-01 Week 11</strong></summary>
 
-- - [12‐01‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90OzgurSavascioglu)
+- [12‐01‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90OzgurSavascioglu)
 
 </details>
 
