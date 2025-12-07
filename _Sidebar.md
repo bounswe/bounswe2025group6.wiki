@@ -179,6 +179,13 @@
 
 </details>
 
+<details>
+<summary><strong>12-01 Week 11</strong></summary>
+
+- 
+
+</details>
+
 - [Weekly Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Weekly-Report-Template-MM%E2%80%90DD%E2%80%90FullName)
 
 # 👥 Lab Reports
