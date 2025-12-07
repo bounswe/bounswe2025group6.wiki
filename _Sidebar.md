@@ -188,6 +188,7 @@
 - [12-01-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90SeyitMustafaDemir)
 - [12-01-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90TalhaOzdogan)
 - [12-01-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/12‐01‐AliGokcek)
+- [12-01-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90CelilOzkan)
 
 </details>
 
