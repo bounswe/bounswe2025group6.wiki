@@ -250,6 +250,7 @@
 # 📂 Mobile Subgroup Meeting Notes
   - [Mobile Meeting 1 (08.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1-(451))
   - [Mobile Meeting 2 (27.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-2-(27.10.2025))
+  - [Mobile Meeting 3 (08.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-3-(08.12.2025))
 
  
 <details>
