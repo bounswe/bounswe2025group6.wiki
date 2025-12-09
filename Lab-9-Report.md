@@ -24,6 +24,7 @@
 ## Muhammed Ekinci
 
 ## Taha Ensar Kukul
+- Contributed to the team discussion regarding the Milestone 3 Demo Preparation: Issue #[664](https://github.com/bounswe/bounswe2025group6/issues/664)
 - Contributed to the Demo Data strategy by discussing the examples in general and writing the example 4: Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Bahadir Demirel
