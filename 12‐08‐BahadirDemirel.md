@@ -1,23 +1,17 @@
 ## 📝 Work Completed This Week
 
 ### Issues Created
-- Issue #[number]: [Brief description]
-- Issue #[number]: [Brief description]
+- Issue [#665](https://github.com/bounswe/bounswe2025group6/issues/665): [Added 'demo data strategy' to milestone report.]
+
 
 ### Pull Requests
-- PR #[number]: [Brief description and status]
-- PR #[number]: [Brief description and status]
 
 ### Code Reviews
-- Reviewed PR #[number] by @[username]
-- Reviewed PR #[number] by @[username]
 
 ### Other Contributions
-- [Documentation updates, meeting participation, research, etc.]
-- [Any other relevant work]
+- Contributed to the team discussion regarding the [Milestone 3 Demo](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation#demo-data-strategy-content--use-case-alignment) Preparation.
 
 ---
 
 ## 🚧 Blockers/Challenges
-- [Any obstacles faced this week]
-- [Dependencies on other team members]
+- React
