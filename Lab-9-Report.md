@@ -4,6 +4,8 @@
 - Contributed to the demo presentation plan: Issue #[664](https://github.com/bounswe/bounswe2025group6/issues/664)
 
 ## Ahmet Ertuğrul Hacıoğlu
+- Contributed to the Demo Data strategy by adding "Example 1"  with @ekincimuhammed   in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation): Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
+- Reviewed Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Cem Sarpkaya
 
