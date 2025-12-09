@@ -29,6 +29,8 @@
 
 
 ## Celil Özkan
+- Contributed to Presentation flow, I, Selçuk, Talha, and Ali designed the whole scenario flow, I mostly designed user part with Celil and made suggestion for Talha's flow. Also suggested what backend and frontend endpoints are implemented and added flow points regarding those endpoints. Issue [#667](https://github.com/bounswe/bounswe2025group6/issues/667).
+- Created lab report issue Issue [#663](https://github.com/bounswe/bounswe2025group6/issues/663).
 
 ## Talha Özdoğan
 
