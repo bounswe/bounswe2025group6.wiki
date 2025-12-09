@@ -20,6 +20,8 @@
 - Contributed to the Demo Data strategy by adding "Example 3"  with @seyitm   in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation): Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Ahmet Selçuk Ersoy
+- Contributed to the demo presentation plan, specifically user scenarios(web&mobile): Issue #[664](https://github.com/bounswe/bounswe2025group6/issues/664)
+
 
 ## Seyit Mustafa Demir
 - Created [Lab 9: Milestone 3 Demo Preparation Issue](https://github.com/bounswe/bounswe2025group6/issues/664)
