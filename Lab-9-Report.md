@@ -28,6 +28,10 @@
 
 ## Muhammed Ekinci
 
+- I contributed to [issue #664](https://github.com/bounswe/bounswe2025group6/issues/664): [Demo-Data Strategy (Content & Use-Case Alignment)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation#demo-data-strategy-content--use-case-alignment) part  
+- I contributed to [issue #665](https://github.com/bounswe/bounswe2025group6/issues/665) in the part of Demo-Data Strategy [Example 2](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation#2-dietitian-profile-with-photo--activity-history): Dietitian Profile (With Photo & Activity History)
+- I contributed to demo planning and scenarios, suggested scenarios to presenters: Celil and Talha
+
 ## Taha Ensar Kukul
 - Contributed to the team discussion regarding the Milestone 3 Demo Preparation: Issue #[664](https://github.com/bounswe/bounswe2025group6/issues/664)
 - Contributed to the Demo Data strategy by discussing the examples in general and writing the example 4: Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
