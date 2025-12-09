@@ -9,7 +9,7 @@
 
 ## Özgür Savaşcıoğlu
 
-- - Contributed to the Demo Data strategy by adding "Example 3"  with @seyitm   in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation): Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
+- Contributed to the Demo Data strategy by adding "Example 3"  with @seyitm   in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation): Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Ahmet Selçuk Ersoy
 
