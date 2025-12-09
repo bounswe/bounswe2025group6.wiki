@@ -16,6 +16,9 @@
 ## Ahmet Selçuk Ersoy
 
 ## Seyit Mustafa Demir
+- Created [Lab 9: Milestone 3 Demo Preparation Issue](https://github.com/bounswe/bounswe2025group6/issues/664)
+- Contributed to the Demo Data Strategy by adding example 3 with @OzgurSavascioglu : Issue [665](https://github.com/bounswe/bounswe2025group6/issues/665) and discuss other examples with team members. 
+
 
 ## Celil Özkan
 
