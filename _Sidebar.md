@@ -204,8 +204,7 @@
   - [Lab6 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-6-Report)
   - [Lab7 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7-Report)
   - [Lab8 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8-Report)
-
-
+  - [Lab9 Report](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9-Report)
   - [Lab Report Template](https://github.com/bounswe/bounswe2025group6/wiki/Lab-Report-Template)
 
 # 📋 Lab Agendas
