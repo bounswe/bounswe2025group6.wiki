@@ -26,6 +26,8 @@
 
 ## Bahadir Demirel
 - Contributed to the Demo Data strategy by discussing the examples in general and writing the example 2 with Cem, and tracked the progress with the issue that is created by myself. Issue [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
+- Discussed and voted for the teammates that will be in demo presentation.
+
 
 ### Participants: 
 - Celil Özkan 
