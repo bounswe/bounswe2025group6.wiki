@@ -195,7 +195,8 @@
 
 <details>
 <summary><strong>12-08 Week 12</strong></summary>
-- [12‐08‐BahadirDemirel](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90BahadirDemirel)
+
+- [12-08-BahadirDemirel](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90BahadirDemirel)
 
 </details>
 
