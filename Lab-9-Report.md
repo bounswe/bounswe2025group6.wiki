@@ -20,7 +20,7 @@
 - Contributed to the Demo Data strategy by adding "Example 3"  with @seyitm   in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9:-Milestone-3-Demo-Preparation): Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Ahmet Selçuk Ersoy
-- Contributed to the demo presentation plan, specifically user scenarios(web&mobile): Issue #[667](https://github.com/bounswe/bounswe2025group6/issues/667)
+- I contributed to the Demo Plan by helping structure and refine several key parts of the presentation flow—specifically clarifying scenario transitions, adjusting time allocations, and improving the coherence of actions within the student and dietitian segments. I supported the alignment of steps with the intended user narrative but did not prepare the full demo plan: Issue #[667](https://github.com/bounswe/bounswe2025group6/issues/667)
 
 
 ## Seyit Mustafa Demir
