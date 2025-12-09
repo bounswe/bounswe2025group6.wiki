@@ -23,7 +23,7 @@
 - Contributed to the Demo Data strategy by discussing the examples in general and writing the example 4: Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Bahadir Demirel
-
+- Contributed to the Demo Data strategy by discussing the examples in general and writing the example 2 with Cem, and tracked the progress with the issue that is created by myself. Issue [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ### Participants: 
 - Celil Özkan 
