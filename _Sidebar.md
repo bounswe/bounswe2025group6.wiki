@@ -192,8 +192,9 @@
 - [12-01-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90CelilOzkan)
 - [12-01-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90AhmetSelcukErsoy)
 </details>
+
 <details>
-<summary><strong>12-01 Week 11</strong></summary>
+<summary><strong>12-08 Week 12</strong></summary>
 - [12‐08‐BahadirDemirel](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90BahadirDemirel)
 
 </details>
