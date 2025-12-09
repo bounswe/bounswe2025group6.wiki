@@ -10,7 +10,7 @@
 
 ## Cem Sarpkaya
 
-- Contributed to the demo data strategy discussion and worked on example 2, also refining descriptions and edge case data [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
+- Contributed to the demo data strategy discussion and worked on example 2 with @bahadirdemirel, also refining descriptions and edge case data [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
 - Took the meeting notes [#666](https://github.com/bounswe/bounswe2025group6/issues/666)
 
 ## Özgür Savaşcıoğlu
