@@ -10,7 +10,7 @@
 
 ## Cem Sarpkaya
 
-- Contributed to the demo data strategy discussion and worked on example 2 with @bahadirdemirel, also refining descriptions and edge case data [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
+- Contributed to the demo data strategy discussion and worked on example 2, also refining descriptions and edge case data [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
 - Took the meeting notes [#666](https://github.com/bounswe/bounswe2025group6/issues/666)
 
 ## Özgür Savaşcıoğlu
@@ -41,6 +41,7 @@
 - Contributed to the Demo Data strategy by discussing the examples in general and writing the example 4: Issue #[665](https://github.com/bounswe/bounswe2025group6/issues/665)
 
 ## Bahadir Demirel
+- Contributed to the team discussion regarding the Milestone 3 Demo Preparation: Related Issue [#664](https://github.com/bounswe/bounswe2025group6/issues/664)
 - Created Issue [#665](https://github.com/bounswe/bounswe2025group6/issues/665) to track progress of Demo Data Strategy.
 - Contributed to the Demo Data strategy by discussing the examples in general and writing the example 2 with Cem. Related Issue [#665](https://github.com/bounswe/bounswe2025group6/issues/665)
 - Discussed and voted for the teammates that will be in demo presentation.
