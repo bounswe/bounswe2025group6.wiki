@@ -33,6 +33,7 @@
 - Created lab report issue Issue [#663](https://github.com/bounswe/bounswe2025group6/issues/663).
 
 ## Talha Özdoğan
+- I have contributed to Milestone 3 scenenario flow with Selçuk, Celil, and Ali. I mostly designed dietitian part of the scenario dietitian "Talha" since I will be presenting in the demo and also made suggestion for Celil's flow. Also suggested what backend and frontend endpoints are implemented and added flow points regarding those endpoints. Issue [#667](https://github.com/bounswe/bounswe2025group6/issues/667).
 
 ## Muhammed Ekinci
 
