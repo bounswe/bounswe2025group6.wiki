@@ -1,6 +1,7 @@
 # Lab 9 report
 
 ## Ali Gökçek
+- Contributed to the demo presentation plan: Issue #[664](https://github.com/bounswe/bounswe2025group6/issues/664)
 
 ## Ahmet Ertuğrul Hacıoğlu
 
