@@ -45,7 +45,7 @@
 ## Seyit Mustafa Demir
 
 - Reviewed [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5:-MVP-Implementation-&-Planning)
-- Contributed to  Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
+- Contributed to  Issue [Document Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group6/issues/513) in specific I contributed to writing the scenarios parts and refine it. Also review the document.
 
 ## Taha Ensar Kukul
 - Contributed to MVP Milestone discussion Issue [#513](https://github.com/bounswe/bounswe2025group6/issues/513)
