@@ -237,6 +237,7 @@
   - [Lab 6 Meeting Notes (11.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-6-Meeting-Notes)
   - [Lab 7 Meeting Notes (18.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7-Meeting-Notes)
   - [Lab 8 Meeting Notes (02.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8-Meeting-Notes)
+  - [Lab 9 Meeting Notes (09.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9-Meeting-Notes)
 
 
 
