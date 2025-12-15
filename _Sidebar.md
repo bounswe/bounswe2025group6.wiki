@@ -201,7 +201,7 @@
 - [12‐08‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90OzgurSavascioglu)
 - [12‐08‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/12‐08‐AliGokcek)
 - [12-08-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90SeyitMustafaDemir)
-
+- [12-08-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90MuhammedEkinci)
 
 </details>
 
