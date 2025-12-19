@@ -64,67 +64,802 @@
 
 
 #### Sample Usage Scenarios
+**Placeholders Used:**
+- `<REGISTERED_USER_TOKEN>` - JWT token for a registered regular user
+- `<DIETITIAN_TOKEN>` - JWT token for a registered dietitian
+- `<ADMIN_TOKEN>` - JWT token for an admin user
+- `<RECIPE_ID>` - ID of a recipe resource
+- `<QUESTION_ID>` - ID of a Q&A question
+- `<ANSWER_ID>` - ID of a Q&A answer
+- `<COMMENT_ID>` - ID of a forum comment
+- `<REPORT_ID>` - ID of a report resource
+---
 
-##### Scenario 1: \[Name of Scenario]
+#### Scenario 1: User Registration, Login, and Recipe Creation
 
-- Endpoint: `[METHOD] /api/path`
-- Scenario Description: \[Description]
-- The Request:
+**Actor:** Registered User
+
+**Description:** A new user registers, logs in, creates a recipe, and verifies it exists in the system.
+
+##### Step 1: Register a new user account
+
+**Find in Swagger:** Tag = `Registration`, Operation = `register_user`
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/register/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "user@example.com",
+    "username": "newuser",
+    "password": "SecurePassword123!",
+    "first_name": "John",
+    "last_name": "Doe"
+  }'
 ```
-      curl -X POST "https://api.example.com/path" \
-        -H "Authorization: Bearer token" \
-        -H "Content-Type: application/json" \
-        -d '{
-          "field": "value"
-        }'
+
+**Expected response shape:**
+```json
+{
+  "id": "<ID>",
+  "email": "user@example.com",
+  "username": "newuser",
+  "message": "<MESSAGE>",
+  "status": "<STATUS>"
+}
 ```
-- The Response:
+
+##### Step 2: Login to obtain authentication token
+
+**Find in Swagger:** Tag = `Registration` or use JWT endpoint, Operation = `login_view` or `token_obtain_pair`
+
+**Request (using login endpoint):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/login/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "user@example.com",
+    "password": "SecurePassword123!"
+  }'
 ```
+
+**Alternative (using JWT endpoint):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/token/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "user@example.com",
+    "password": "SecurePassword123!"
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "access": "<REGISTERED_USER_TOKEN>",
+  "refresh": "<REFRESH_TOKEN>"
+}
+```
+
+##### Step 3: Create a new recipe
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `create`
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/recipes/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "Healthy Quinoa Salad",
+    "description": "A nutritious and delicious quinoa salad",
+    "instructions": "<INSTRUCTIONS>",
+    "prep_time": 15,
+    "cook_time": 20,
+    "servings": 4,
+    "ingredients": [
       {
-        "field": "value"
+        "ingredient_id": <INGREDIENT_ID>,
+        "amount": 2,
+        "unit": "cups"
       }
+    ]
+  }'
 ```
 
-##### Scenario 2: \[Name of Scenario]
-
-- Endpoint: `[METHOD] /api/path`
-- Scenario Description: \[Description]
-- The Request:
-```
-      curl -X POST "https://api.example.com/path" \
-        -H "Authorization: Bearer token" \
-        -H "Content-Type: application/json" \
-        -d '{
-          "field": "value"
-        }'
-```
-- The Response:
-```
-      {
-        "field": "value"
-      }
+**Expected response shape:**
+```json
+{
+  "id": "<RECIPE_ID>",
+  "title": "Healthy Quinoa Salad",
+  "created_at": "<TIMESTAMP>",
+  "status": "<STATUS>"
+}
 ```
 
+##### Step 4: Verify the recipe exists by retrieving it
 
-##### Scenario 3: \[Name of Scenario]
+**Find in Swagger:** Tag = `Recipes`, Operation = `retrieve`
 
-- Endpoint: `[METHOD] /api/path`
-- Scenario Description: \[Description]
-- The Request:
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/<RECIPE_ID>/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
 ```
-      curl -X POST "https://api.example.com/path" \
-        -H "Authorization: Bearer token" \
-        -H "Content-Type: application/json" \
-        -d '{
-          "field": "value"
-        }'
+
+**Expected response shape:**
+```json
+{
+  "id": "<RECIPE_ID>",
+  "title": "Healthy Quinoa Salad",
+  "description": "<DESCRIPTION>",
+  "author": "<AUTHOR_ID>",
+  "created_at": "<TIMESTAMP>"
+}
 ```
-- The Response:
+
+---
+
+#### Scenario 2: Dietitian Adds Health Rating to Recipe
+
+**Actor:** Dietitian
+
+**Description:** A dietitian logs in, finds an existing recipe, adds a health rating, and verifies the rating is visible.
+
+##### Step 1: Login as dietitian
+
+**Find in Swagger:** Tag = `Registration` or use JWT endpoint, Operation = `login_view` or `token_obtain_pair`
+
+**Request (using login endpoint):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/login/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "dietitian@example.com",
+    "password": "DietitianPassword123!"
+  }'
 ```
-      {
-        "field": "value"
-      }
+
+**Alternative (using JWT endpoint):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/token/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "dietitian@example.com",
+    "password": "DietitianPassword123!"
+  }'
 ```
+
+**Expected response shape:**
+```json
+{
+  "access": "<DIETITIAN_TOKEN>",
+  "refresh": "<REFRESH_TOKEN>"
+}
+```
+
+##### Step 2: Retrieve an existing recipe
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/<RECIPE_ID>/" \
+  -H "Authorization: Bearer <DIETITIAN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<RECIPE_ID>",
+  "title": "<TITLE>",
+  "description": "<DESCRIPTION>",
+  "health_rating": null
+}
+```
+
+##### Step 3: Add health rating to the recipe
+
+**Find in Swagger:** Tag = `Health Ratings`, Operation = `create`
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/health-ratings/" \
+  -H "Authorization: Bearer <DIETITIAN_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "recipe": <RECIPE_ID>,
+    "rating": 8,
+    "comment": "High in protein and fiber, low in saturated fats"
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<RATING_ID>",
+  "recipe": <RECIPE_ID>,
+  "rating": 8,
+  "comment": "<COMMENT>",
+  "created_at": "<TIMESTAMP>",
+  "status": "<STATUS>"
+}
+```
+
+##### Step 4: Verify rating is visible on recipe
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/<RECIPE_ID>/" \
+  -H "Authorization: Bearer <DIETITIAN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<RECIPE_ID>",
+  "title": "<TITLE>",
+  "health_rating": 8,
+  "health_rating_details": {
+    "rating": 8,
+    "comment": "<COMMENT>",
+    "rated_by": "<DIETITIAN_ID>"
+  }
+}
+```
+
+---
+
+#### Scenario 3: User Filters Recipes for Meal Planning
+
+**Actor:** Registered User
+
+**Description:** A registered user uses the meal planner filter endpoint to find recipes that match specific criteria for meal planning (e.g., meal type, nutrition values, time constraints).
+
+##### Step 1: Filter recipes by meal type for meal planning
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `meal_planner`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/meal_planner/?meal_type=lunch&min_health_rating=7&max_calories=600" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "page": 1,
+  "page_size": 10,
+  "total": <TOTAL_COUNT>,
+  "results": [
+    {
+      "id": <RECIPE_ID>,
+      "title": "<TITLE>",
+      "description": "<DESCRIPTION>",
+      "meal_type": "lunch",
+      "calories": <CALORIES>,
+      "health_rating": <RATING>
+    }
+  ]
+}
+```
+
+##### Step 2: Filter recipes by nutrition criteria
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `meal_planner`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/meal_planner/?min_protein=20&max_carbs=50&min_fat=5&max_fat=30" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "page": 1,
+  "page_size": 10,
+  "total": <TOTAL_COUNT>,
+  "results": [
+    {
+      "id": <RECIPE_ID>,
+      "title": "<TITLE>",
+      "protein": <PROTEIN>,
+      "carbs": <CARBS>,
+      "fat": <FAT>
+    }
+  ]
+}
+```
+
+##### Step 3: Filter recipes by preparation time constraints
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `meal_planner`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/meal_planner/?max_total_time=30&min_prep_time=5&max_cook_time=25" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "page": 1,
+  "page_size": 10,
+  "total": <TOTAL_COUNT>,
+  "results": [
+    {
+      "id": <RECIPE_ID>,
+      "title": "<TITLE>",
+      "prep_time": <PREP_TIME>,
+      "cook_time": <COOK_TIME>,
+      "total_time": <TOTAL_TIME>
+    }
+  ]
+}
+```
+
+##### Step 4: Combine multiple filters for comprehensive meal planning
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `meal_planner`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/meal_planner/?meal_type=dinner&min_health_rating=8&max_calories=800&min_protein=25&max_total_time=45&exclude_allergens=nuts,gluten" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "page": 1,
+  "page_size": 10,
+  "total": <TOTAL_COUNT>,
+  "results": [
+    {
+      "id": <RECIPE_ID>,
+      "title": "<TITLE>",
+      "meal_type": "dinner",
+      "health_rating": <RATING>,
+      "calories": <CALORIES>,
+      "protein": <PROTEIN>,
+      "total_time": <TIME>
+    }
+  ]
+}
+```
+
+##### Step 5: Retrieve a specific filtered recipe for details
+
+**Find in Swagger:** Tag = `Recipes`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/recipes/<RECIPE_ID>/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": <RECIPE_ID>,
+  "title": "<TITLE>",
+  "description": "<DESCRIPTION>",
+  "instructions": "<INSTRUCTIONS>",
+  "ingredients": [
+    {
+      "ingredient_name": "<NAME>",
+      "amount": <AMOUNT>,
+      "unit": "<UNIT>"
+    }
+  ],
+  "nutrition": {
+    "calories": <CALORIES>,
+    "protein": <PROTEIN>,
+    "carbs": <CARBS>,
+    "fat": <FAT>
+  }
+}
+```
+
+---
+
+#### Scenario 4: Q&A Question and Answer Flow
+
+**Actor:** Registered User and Dietitian
+
+**Description:** A registered user creates a Q&A question, a dietitian answers it, and the user verifies the answer appears.
+
+##### Step 1: User creates a Q&A question
+
+**Find in Swagger:** Tag = `Q&A`, Operation = `create`
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/qa/questions/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "How much protein should I consume daily?",
+    "content": "I am trying to build muscle and want to know the recommended daily protein intake.",
+    "tags": ["nutrition", "protein", "fitness"]
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<QUESTION_ID>",
+  "title": "How much protein should I consume daily?",
+  "content": "<CONTENT>",
+  "author": "<USER_ID>",
+  "created_at": "<TIMESTAMP>",
+  "status": "<STATUS>",
+  "answers": []
+}
+```
+
+##### Step 2: User retrieves their question to verify it was created
+
+**Find in Swagger:** Tag = `Q&A`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/qa/questions/<QUESTION_ID>/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<QUESTION_ID>",
+  "title": "<TITLE>",
+  "content": "<CONTENT>",
+  "author": "<USER_ID>",
+  "created_at": "<TIMESTAMP>",
+  "answers": []
+}
+```
+
+##### Step 3: Dietitian logs in
+
+**Find in Swagger:** Tag = `Registration` or use JWT endpoint, Operation = `login_view` or `token_obtain_pair`
+
+**Request (using login endpoint):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/login/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "dietitian@example.com",
+    "password": "DietitianPassword123!"
+  }'
+```
+
+**Alternative (using JWT endpoint):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/token/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "dietitian@example.com",
+    "password": "DietitianPassword123!"
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "access": "<DIETITIAN_TOKEN>",
+  "refresh": "<REFRESH_TOKEN>"
+}
+```
+
+##### Step 4: Dietitian views the question
+
+**Find in Swagger:** Tag = `Q&A`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/qa/questions/<QUESTION_ID>/" \
+  -H "Authorization: Bearer <DIETITIAN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<QUESTION_ID>",
+  "title": "<TITLE>",
+  "content": "<CONTENT>",
+  "author": "<USER_ID>",
+  "answers": []
+}
+```
+
+##### Step 5: Dietitian creates an answer to the question
+
+**Find in Swagger:** Tag = `Q&A`, Operation = `question-answer-list-create`
+
+**Note:** Answers are created as nested resources under questions. The question ID must be included in the path.
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/qa/questions/<QUESTION_ID>/answers/" \
+  -H "Authorization: Bearer <DIETITIAN_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "content": "For muscle building, aim for 1.6-2.2 grams of protein per kilogram of body weight per day. For example, if you weigh 70kg, consume approximately 112-154 grams of protein daily."
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<ANSWER_ID>",
+  "question": <QUESTION_ID>,
+  "content": "<CONTENT>",
+  "author": "<DIETITIAN_ID>",
+  "created_at": "<TIMESTAMP>",
+  "status": "<STATUS>"
+}
+```
+
+##### Step 6: User verifies the answer appears on the question
+
+**Find in Swagger:** Tag = `Q&A`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/qa/questions/<QUESTION_ID>/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": "<QUESTION_ID>",
+  "title": "<TITLE>",
+  "content": "<CONTENT>",
+  "answers": [
+    {
+      "id": "<ANSWER_ID>",
+      "content": "<CONTENT>",
+      "author": "<DIETITIAN_ID>",
+      "author_name": "<DIETITIAN_NAME>",
+      "created_at": "<TIMESTAMP>"
+    }
+  ]
+}
+```
+
+---
+
+#### Scenario 5: Report Harmful Content and Admin Review
+
+**Actor:** Registered User and Admin
+
+**Description:** A registered user reports a harmful forum comment, an admin reviews all reports and takes action, and the user verifies the content is handled.
+
+##### Step 1: User views forum comments
+
+**Find in Swagger:** Tag = `Forum`, Operation = `forumpostcomment-list-create`
+
+**Note:** Forum comments are nested under posts. The post ID must be included in the path.
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/forum/posts/<POST_ID>/comments/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "results": [
+    {
+      "id": <COMMENT_ID>,
+      "content": "<CONTENT>",
+      "author": <AUTHOR_ID>,
+      "post": <POST_ID>,
+      "created_at": "<TIMESTAMP>"
+    }
+  ]
+}
+```
+
+##### Step 2: User reports a harmful comment
+
+**Find in Swagger:** Tag = `Reports`, Operation = `create`
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/reports/reports/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "content_type": "postcomment",
+    "object_id": <COMMENT_ID>,
+    "report_type": "harassment",
+    "description": "This comment contains inappropriate language and personal attacks."
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "id": <REPORT_ID>,
+  "content_type": "<CONTENT_TYPE>",
+  "object_id": <COMMENT_ID>,
+  "report_type": "harassment",
+  "reporter": <USER_ID>,
+  "status": "pending",
+  "created_at": "<TIMESTAMP>"
+}
+```
+
+##### Step 3: User verifies their report was submitted
+
+**Find in Swagger:** Tag = `Reports`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/reports/reports/<REPORT_ID>/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": <REPORT_ID>,
+  "content_type": "<CONTENT_TYPE>",
+  "object_id": <COMMENT_ID>,
+  "report_type": "harassment",
+  "status": "pending",
+  "created_at": "<TIMESTAMP>"
+}
+```
+
+##### Step 4: Admin logs in
+
+**Find in Swagger:** Tag = `Reports` or `Admin`, Operation = `admin-login`
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/reports/admin/auth/login/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "admin@example.com",
+    "password": "AdminPassword123!"
+  }'
+```
+
+**Alternative (using standard login or JWT):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/api/login/" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "admin@example.com",
+    "password": "AdminPassword123!"
+  }'
+```
+
+**Expected response shape:**
+```json
+{
+  "access": "<ADMIN_TOKEN>",
+  "refresh": "<REFRESH_TOKEN>"
+}
+```
+
+##### Step 5: Admin retrieves all pending reports
+
+**Find in Swagger:** Tag = `Reports` or `Admin`, Operation = `list`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/reports/admin/reports/" \
+  -H "Authorization: Bearer <ADMIN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "results": [
+    {
+      "id": <REPORT_ID>,
+      "content_type": "<CONTENT_TYPE>",
+      "object_id": <COMMENT_ID>,
+      "report_type": "harassment",
+      "description": "<DESCRIPTION>",
+      "status": "pending",
+      "created_at": "<TIMESTAMP>"
+    }
+  ]
+}
+```
+
+##### Step 6: Admin reviews specific report details
+
+**Find in Swagger:** Tag = `Reports` or `Admin`, Operation = `retrieve`
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/reports/admin/reports/<REPORT_ID>/" \
+  -H "Authorization: Bearer <ADMIN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": <REPORT_ID>,
+  "content_type": "<CONTENT_TYPE>",
+  "object_id": <COMMENT_ID>,
+  "content_object_preview": "<CONTENT_PREVIEW>",
+  "report_type": "harassment",
+  "description": "<DESCRIPTION>",
+  "status": "pending"
+}
+```
+
+##### Step 7: Admin takes action on the report (e.g., remove content)
+
+**Find in Swagger:** Tag = `Reports` or `Admin`, Operation = `resolve_delete` or `resolve_keep` (action endpoints on AdminReportViewSet)
+
+**Note:** Admin report resolution uses action endpoints. To delete the reported content, use `resolve_delete`. To keep the content, use `resolve_keep`.
+
+**Request (to delete content):**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/reports/admin/reports/<REPORT_ID>/resolve_delete/" \
+  -H "Authorization: Bearer <ADMIN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "status": "Report resolved - content deleted"
+}
+```
+
+**Alternative: To keep content (resolve without deletion):**
+
+**Request:**
+```bash
+curl -X POST "https://fithubmp.xyz:8000/reports/admin/reports/<REPORT_ID>/resolve_keep/" \
+  -H "Authorization: Bearer <ADMIN_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "status": "Report resolved - content kept"
+}
+```
+
+##### Step 8: User verifies the reported content is handled
+
+**Find in Swagger:** Tag = `Forum`, Operation = `forumpostcomment-detail`
+
+**Note:** Forum comments are retrieved as nested resources under posts. Both post ID and comment ID must be included in the path.
+
+**Request:**
+```bash
+curl -X GET "https://fithubmp.xyz:8000/forum/posts/<POST_ID>/comments/<COMMENT_ID>/" \
+  -H "Authorization: Bearer <REGISTERED_USER_TOKEN>"
+```
+
+**Expected response shape:**
+```json
+{
+  "id": <COMMENT_ID>,
+  "content": null,
+  "deleted_on": "<TIMESTAMP>",
+  "status": "deleted"
+}
+```
+
+**Note:** The path structure includes both post ID and comment ID (e.g., `/forum/posts/<POST_ID>/comments/<COMMENT_ID>/`)
 
 
 ### 4.4 User Interface / User Experience
