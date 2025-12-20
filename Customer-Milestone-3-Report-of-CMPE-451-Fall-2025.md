@@ -90,13 +90,55 @@
 | \[Name]     | \[Summary]              | \[Link #1], \[Link #2] |
 
 
+
+
 ### 4.2 Status of Requirements
+- **All requirements have been implemented except for requirement 1.1.2.3 (Registered users should be able to change their username and password), which is partially implemented: users can change their username, but password change functionality is implemented only in the backend and is not yet available in the frontend and mobile applications.**
 
-- Completed: \[List Requirement IDs]
-- In Progress: \[List Requirement IDs]
-- Not Started: \[List Requirement IDs]
+#### Completed:
 
+#### [1 Functional Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1-functional-requirements)
 
+- ##### [1.1 User Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#11-user-requirements)
+
+  - ###### [1.1.1 User Registration & Login](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#111-user-registration--login)
+
+    - ###### [1.1.1.1 Registration Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1111-registration-requirements)
+
+    - ###### [1.1.1.2 Login Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1112-login-requirements)
+
+  - ###### [1.1.2 Profile Management](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#112-profile-management)
+  - ###### [1.1.3 User Types](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#113-user-types)
+    - ###### [1.1.3.1 Non-Registered User](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1131-non-registered-user)
+    - ###### [1.1.3.2 Registered User](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1132-registered-user)
+    - ###### [1.1.3.3 Dietitian](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1133-dietitian)
+    - ###### [1.1.3.4 Admin](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#1134-admin)
+#### [1.2 System Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#12-system-requirements)
+  - ##### [1.2.1 Budget Grocery Search & Comparison](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#121-budget-grocery-search--comparison)
+  - ##### [1.2.2 Nutrition Education](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#122-nutrition-education)
+  - ##### [1.2.3 Community Recipe Sharing](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#123-community-recipe-sharing)
+  - ##### [1.2.4 Meal Planning](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#124-meal-planning)
+  - ##### [1.2.5 Administration](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#125-administration)
+#### [2 Non-Functional Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#2-non-functional-requirements)
+  - ##### [2.1 Performance and Responsiveness](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#21-performance-and-responsiveness)
+  - ##### [2.2 Security and Privacy](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#22-security-and-privacy)
+  - ##### [2.3 Usability](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#23-usability)
+  - ##### [2.4 Accessibility](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#24-accessibility)
+  - ##### [2.5 Internationalization](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#25-internationalization)
+  - ##### [2.6 Interoperability](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#26-interoperability)
+  - ##### [2.7 Maintainability](https://github.com/bounswe/bounswe2025group6/wiki/Requirements#27-maintainability)
+#### Not Started:
+
+- None
+
+#### In Progress:
+
+- ##### 1.1.2.3 Registered users should be able to change their username and password.
+   * User cans change their username but not password
+
+   * (Backend endpoint implemented, but not implemented for mobile and frontend)
+
+--- 
 ### 4.3 API Endpoints
 
 #### API Documentation
