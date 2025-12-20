@@ -57,10 +57,10 @@
 
 ## 2. Project Documentation
 
-- Final SRS: \[Link to updated SRS v1.0.0]
-- Final Design: \[Link to updated UML Diagrams]
+- Final SRS: [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
+- Final Design: [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram) - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)
 - API Documentation: \[Link to Swagger/OpenAPI]
-- Deployed Web App: \[Link]
+- Deployed Web App: [FitHub](https://fithubmp.xyz/)
 - Mobile Release: \[Link to GitHub Release with .apk]
 
 ***
