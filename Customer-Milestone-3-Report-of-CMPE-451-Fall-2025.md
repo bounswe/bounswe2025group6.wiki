@@ -1204,12 +1204,19 @@ curl -X GET "https://fithubmp.xyz:8000/forum/posts/<POST_ID>/comments/<COMMENT_I
 **Screenshots (Mobile):**
 
 - **Q&A Page** - [qa_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/qa/qa_screen.dart): Mobile Q&A interface with question cards, author badges, vote counts, upvote/downvote with visual feedback, and pull-to-refresh functionality.
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/3750ef91-6ae6-4291-b413-22c4a0582fba" />
+
 
 - **Dynamic Nutrition Icons** - [recipe_detail_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/recipe_detail_screen.dart): Recipe detail screen with dynamic nutrition display showing calories, protein, carbs, and fat with proportionally sized icons based on Wikidata-linked ingredient data.
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/bc5cbdf7-cfee-41f0-97e3-6697a7b483c6" />
+
 
 - **Profile Photo** - [profile_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/profile_screen.dart): User profile with avatar display, photo upload/change via camera or gallery, follower/following counts, recipe statistics, and badge display.
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/a8c7239e-e9f2-426b-9e27-65d5c0fd19c0" />
+
 
 - **Meal Planner Filter** - [meal_planner_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/meal_planner_screen.dart): Mobile meal planning with dietary filters, allergen exclusions, collapsible filter sections, recipe grid display, and summary view with cost/nutrition calculations.
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/59ca8de3-b101-4db5-ac56-0ee4d35d1d85" />
 
 ---
 
