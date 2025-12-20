@@ -8,8 +8,188 @@
 
 ## 1. Weekly Reports and Meeting Notes
 
-- Weekly Reports: \[Link to weekly reports]
-- Meeting Notes: \[Link to meeting notes]
+### Weekly Reports
+<details>
+<summary><strong>09-22 Week 1</strong></summary>
+
+- [09-22-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09-22-AhmetSelcukErsoy)
+- [09-22-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90OzgurSavascioglu)
+- [09-22-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/09‐22‐AliGökçek)
+- [09-22-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90MuhammedEkinci)
+- [09‐22‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90TalhaOzdogan)
+- [09‐22‐CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90CelilOzkan)
+- [09-22-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/09-22-SeyitMustafaDemir)
+- [09-22-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90TahaEnsarKukul)
+
+
+</details>
+<details>
+<summary><strong>09-29 Week 2</strong></summary>
+
+- [09-29-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90Bahad%C4%B1rDemirel)
+- [09-29-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90CelilOzkan)
+- [09‐29‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90OzgurSavascioglu)
+- [09-29-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90AhmetSelcukErsoy)
+- [09‐29‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/09‐29‐AliGokcek)
+- [09‐29‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90TalhaOzdogan)
+- [09-29-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90MuhammedEkinci)
+- [09-29-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/09-22-SeyitMustafaDemir)
+- [09-29-AhmetErtuğrulHacıoğlu](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9022%E2%80%90AhmetErtuğrulHacıoğlu)
+- [09-29-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/09%E2%80%9029%E2%80%90TahaEnsarKukul)
+
+</details>
+
+<details>
+<summary><strong>10-06 Week 3</strong></summary>
+
+- [10-06-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90Bahad%C4%B1rDemirel)
+- [10-06-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90CelilOzkan)
+- [10-06-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90SeyitMustafaDemir)
+- [10-06-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90OzgurSavascioglu)
+- [10-06-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90MuhammedEkinci)
+- [10-06-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐06‐AliGokcek)
+- [10-06-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90TalhaOzdogan)
+- [10-06-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90AhmetSelcukErsoy)
+- [10-06-AhmetErtugrulHacioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90AhmetErtugrulHacioglu)
+- [10-06-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9006%E2%80%90TahaEnsarKukul)
+</details>
+
+<details>
+<summary><strong>10-13 Week 4</strong></summary>
+
+- [10-13-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐13‐AliGokcek)
+- [10-13-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90CelilOzkan)
+- [10-13-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90Bahad%C4%B1rDemirel)
+- [10-13-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90SeyitMustafaDemir)
+- [10-13-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90OzgurSavascioglu)
+- [10-13-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90MuhammedEkinci)
+- [10-13-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TalhaOzdogan)
+- [10-13-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetSelcukErsoy)
+- [10-13-TahaEnsarKukul](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90TahaEnsarKukul)
+- [10-13-AhmetErtugrulHacioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9013%E2%80%90AhmetErtugrulHacioglu)
+
+</details>
+
+<details>
+<summary><strong>10-20 Week 5</strong></summary>
+
+- [10-20-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90CelilOzkan)
+- [10-20-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90Bahad%C4%B1rDemirel)
+- [10-20-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90TalhaOzdogan)
+- [10-20-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐20‐AliGokcek)
+- [10-20-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90OzgurSavascioglu)
+- [10-20-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90SeyitMustafaDemir)
+- [10-20-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90AhmetSelcukErsoy)
+- [10-20-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9020%E2%80%90MuhammedEkinci)
+</details>
+<details>
+<summary><strong>10-27 Week 6</strong></summary>
+
+- [10-27-OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90OzgurSavascioglu)
+- [10-27-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90Bahad%C4%B1rDemirel)
+- [10-27-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90AhmetSelcukErsoy)
+- [10-27-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90SeyitMustafaDemir)
+- [10-27-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/10‐27‐AliGokcek)
+- [10-27-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90TalhaOzdogan)
+- [10-27-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90MuhammedEkinci)
+- [10-27-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/10%E2%80%9027%E2%80%90CelilOzkan)
+
+</details>
+<details>
+<summary><strong>11-03 Week 7</strong></summary>
+
+- [11-03-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90CelilOzkan)
+- [11-03-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90Bahad%C4%B1rDemirel)
+- [11-03-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐03‐AliGokcek)
+- [11-03-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90AhmetSelcukErsoy)
+- [11-03-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90SeyitMustafaDemir)
+- [11‐03‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90OzgurSavascioglu)
+- [11‐03‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90TalhaOzdogan)
+- [11-03-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9003%E2%80%90MuhammedEkinci)
+
+</details>
+<details>
+<summary><strong>11-10 Week 8</strong></summary>
+
+- [11-10-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90Bahad%C4%B1rDemirel)
+- [11-10-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90AhmetSelcukErsoy)
+- [11-10-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐10‐AliGokcek)
+- [11‐10‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90OzgurSavascioglu)
+- [11-10-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90SeyitMustafaDemir)
+- [11-10-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90MuhammedEkinci)
+- [11-10-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90TalhaOzdogan)
+- [11-10-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9010%E2%80%90CelilOzkan)
+</details>
+<details>
+<summary><strong>11-17 Week 9</strong></summary>
+
+- [11-17-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90CelilOzkan)
+- [11-17-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90Bahad%C4%B1rDemirel)
+- [11-17-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90AhmetSelcukErsoy)
+- [11‐17‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90OzgurSavascioglu)
+- [11‐17‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐17‐AliGokcek)
+- [11‐17‐TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90TalhaOzdogan)
+- [11-17-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90SeyitMustafaDemir)
+- [11-17-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9017%E2%80%90MuhammedEkinci)
+</details>
+
+<details>
+<summary><strong>11-24 Week 10</strong></summary>
+
+- [11-24-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/11‐24‐AliGokcek)
+- [11‐24‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90OzgurSavascioglu)
+- [11-24-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90TalhaOzdogan)
+- [11-24-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90AhmetSelcukErsoy)
+- [11-24-BahadırDemirel](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90Bahad%C4%B1rDemirel)
+- [11-24-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90SeyitMustafaDemir)
+- [11-24-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90MuhammedEkinci)
+- [11-24-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/11%E2%80%9024%E2%80%90CelilOzkan)
+
+</details>
+
+<details>
+<summary><strong>12-01 Week 11</strong></summary>
+
+- [12‐01‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90OzgurSavascioglu)
+- [12‐01‐BahadirDemirel](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90BahadirDemirel)
+- [12-01-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90MuhammedEkinci)
+- [12-01-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90SeyitMustafaDemir)
+- [12-01-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90TalhaOzdogan)
+- [12-01-AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/12‐01‐AliGokcek)
+- [12-01-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90CelilOzkan)
+- [12-01-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9001%E2%80%90AhmetSelcukErsoy)
+</details>
+
+<details>
+<summary><strong>12-08 Week 12</strong></summary>
+
+- [12-08-BahadirDemirel](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90BahadirDemirel)
+- [12-08-AhmetSelcukErsoy](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90AhmetSelcukErsoy)
+- [12‐08‐OzgurSavascioglu](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90OzgurSavascioglu)
+- [12‐08‐AliGokcek](https://github.com/bounswe/bounswe2025group6/wiki/12‐08‐AliGokcek)
+- [12-08-SeyitMustafaDemir](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90SeyitMustafaDemir)
+- [12-08-MuhammedEkinci](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90MuhammedEkinci)
+- [12-08-CelilOzkan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90CelilOzkan)
+- [12-08-TalhaOzdogan](https://github.com/bounswe/bounswe2025group6/wiki/12%E2%80%9008%E2%80%90TalhaOzdogan)
+
+</details>
+
+### Meeting Notes
+  - [Meeting Notes 1 (01.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-01.10.2025)
+  - [Meeting Notes 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-09.10.2025)
+  - [Meeting Notes 3 (21.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-21.10.2025)
+  - [Meeting Notes 4 (30.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-30.10.2025)
+  - [Meeting Notes 5 (20.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Meeting-Notes-20.11.2025)
+
+### Backend Subgroup Meeting Notes
+  - [Backend Meeting 1 (04.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Backend-Subgroup-Meeting-Notes-1-(451))
+### Frontend Subgroup Meeting Notes
+  - [Frontend Meeting 1 (05.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-1-(451))
+  - [Frontend Meeting 2 (09.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Frontend-Subgroup-Meeting-Notes-2-(451))
+### Mobile Subgroup Meeting Notes
+  - [Mobile Meeting 1 (08.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-Notes-1-(451))
+  - [Mobile Meeting 2 (27.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-2-(27.10.2025))
+  - [Mobile Meeting 3 (08.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-3-(08.12.2025))
 
 ***
 
