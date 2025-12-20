@@ -1426,6 +1426,28 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
   - [#698](https://github.com/bounswe/bounswe2025group6/pull/698): MOBILE - Direct recipe sharing implementation.
   - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
 
+### Özgür Savaşcıoğlu (BACKEND)
+
+1. Responsibilities: I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
+
+2. Main Contributions: My main contributions were centered around backend development. These included implementing comprehensive unit tests and the required documentation, automating the RecipeCount Updates, implementing the  User-Created Content ID Endpoints, and adding the necessary changes for Activity Stream to the Backend. I also fixed updated the pre-existing endpoint for reporting to add question and answers as reportable contents.
+
+3. Significant Issues (Top 3 per category):
+
+   - Code-Related:
+     - [Issue #680](https://github.com/bounswe/bounswe2025group6/issues/680): BACKEND: Implement Activity Stream Endpoint
+     - [Issue #669](https://github.com/bounswe/bounswe2025group6/issues/669): BACKEND: Implement User-Created Content ID Endpoints
+     -    [Issue #659](https://github.com/bounswe/bounswe2025group6/issues/659): [BACKEND] Automate recipeCount updates in RegisteredUser model
+
+   - Non-Code-Related:
+     - [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): # Review and Document the Status of Software Requirements for Milestone 3 Planning
+     - [Issue #726](https://github.com/bounswe/bounswe2025group6/issues/726): Contributed to the # Milestone 3 Report by adding API Endpoints section and updating UML Class Diagram.
+4. Pull Requests:
+   - [PR #660](https://github.com/bounswe/bounswe2025group6/pull/660): [BACKEND] Automate recipeCount updates in RegisteredUser model
+   - [PR #670](https://github.com/bounswe/bounswe2025group6/pull/670): BACKEND: Implement User-Created Content ID Endpoints
+   - [PR #681](https://github.com/bounswe/bounswe2025group6/pull/681): BACKEND: Implement Activity Stream Endpoint
+   -  [PR #703](https://github.com/bounswe/bounswe2025group6/pull/703): BACKEND: Add Question & Answer as Reportable Content Types
+
 ## 6. Final Software Release & Setup
 
 - Release Tag: `customer-milestone-3_cmpe451-fall2025`
