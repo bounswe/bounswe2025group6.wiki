@@ -1404,6 +1404,28 @@ Standard:
 ***
 
 
+## Ali Gökçek (Mobile)
+1. **Responsibilities:**
+Implemented recipe sharing, portion adjustments, and meal planner filtering features of the mobile app. Managed requirement updates based on the feedback gained from MVP.
+2. **Main Contributions:**
+For the mobile app, delivered direct recipe sharing, portion logic for shopping lists, and dietary/allergen filters. Authored the Lab 8 report and updated requirements based on MVP feedback.
+3. **Significant Issues (Top 3 per category):**
+* **Code-Related:**
+  - [#688](https://github.com/bounswe/bounswe2025group6/issues/688): Implemented direct recipe sharing UI and logic.
+  - [#689](https://github.com/bounswe/bounswe2025group6/issues/689): Developed portion feature for meal planner and shopping list.
+  - [#690](https://github.com/bounswe/bounswe2025group6/issues/690): Added dietary and allergen filtering logic.
+
+
+* **Non-Code-Related:**
+  - [#646](https://github.com/bounswe/bounswe2025group6/issues/646): Created Lab 8 Requirements & Acceptance report.
+  - [#648](https://github.com/bounswe/bounswe2025group6/issues/648): Refined requirements based on MVP feedback.
+  - [#667](https://github.com/bounswe/bounswe2025group6/issues/667): Contributed to Milestone 3 presentation flow planning.
+
+4. **Pull Requests:**
+  - [#696](https://github.com/bounswe/bounswe2025group6/pull/696): MOBILE - Portion feature for shopping list & recipe details.
+  - [#698](https://github.com/bounswe/bounswe2025group6/pull/698): MOBILE - Direct recipe sharing implementation.
+  - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
+
 ## 6. Final Software Release & Setup
 
 - Release Tag: `customer-milestone-3_cmpe451-fall2025`
