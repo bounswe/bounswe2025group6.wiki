@@ -191,6 +191,22 @@
   - [Mobile Meeting 2 (27.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-2-(27.10.2025))
   - [Mobile Meeting 3 (08.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Mobile-Subgroup-Meeting-3-(08.12.2025))
 
+### Customer Meeting Notes
+  - [Customer Meeting Notes 1 (10.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-1)
+  - [Customer Meeting Notes 2 (MVP) (25.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Customer-Meeting-Notes-2-(MVP-presentation))
+
+### Lab Meeting Notes
+  - [Lab 1 Meeting Notes (23.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-1-Meeting-Notes)
+  - [Lab 2 Meeting Notes (30.09.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-2-Meeting-Notes)  
+  - [Lab 3 Meeting Notes (07.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-3-Meeting-Notes)
+  - [Lab 4 Meeting Notes (14.10.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-4-Meeting-Notes)
+  - [Lab 5 Meeting Notes (04.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-5-Meeting-Notes-(04.11.2025))
+  - [Lab 6 Meeting Notes (11.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-6-Meeting-Notes)
+  - [Lab 7 Meeting Notes (18.11.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-7-Meeting-Notes)
+  - [Lab 8 Meeting Notes (02.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-8-Meeting-Notes)
+  - [Lab 9 Meeting Notes (09.12.2025)](https://github.com/bounswe/bounswe2025group6/wiki/Lab-9-Meeting-Notes)
+
+
 ***
 
 
