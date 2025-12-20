@@ -1334,6 +1334,46 @@ Standard:
 
 5. Additional Information:
 
+## Ahmet Selçuk Ersoy (Frontend)
+
+1. Responsibilities:
+   - Frontend developer responsible for implementing new UI features for Profile, Recipe, Meal Planner, and Shopping List modules. Tasked with adding accessibility improvements, performance optimizations through caching mechanisms, bug fixes, and maintaining test coverage for frontend components.
+
+2. Main Contributions:
+   - Implemented dynamic nutrition icons with size-scaled visualization and pulse animations for recipe nutritional content
+   - Developed profile photo management system with upload, preview, change, and delete functionality
+   - Added username change feature with availability checking and error handling
+   - Created caching mechanism to reduce redundant API calls for user data
+   - Implemented diet info filters and portion size multiplier for meal planner and shopping list
+   - Extended report system to include Q&A questions and answers
+   - Fixed authentication handling for recipe pages and updated admin panel functionality
+
+3. Significant Issues:
+
+   - **Code-Related:**
+     - [Issue #653](https://github.com/bounswe/bounswe2025group6/issues/653): Profile Photo and Username Update Feature - Implemented complete profile photo management with upload, preview, change, delete functionality and username change with availability validation
+     - [Issue #686](https://github.com/bounswe/bounswe2025group6/issues/686): Fix QA Bugs - Identified and resolved multiple bugs in the Q&A module to ensure stable functionality
+     - [Issue #717](https://github.com/bounswe/bounswe2025group6/issues/717): Test Coverage Fixes - Addressed gaps in frontend test coverage to improve code reliability
+
+   - **Non-Code-Related:**
+     - [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647): Analyzed and determined missing and covered requirements for Milestone 2
+     - [Issue #667](https://github.com/bounswe/bounswe2025group6/issues/667): Contributed to the Demo Plan by helping structure and refine key parts of the presentation flow—specifically clarifying scenario transitions, adjusting time allocations, and improving the coherence of actions within the student and dietitian segments
+
+4. **Pull Requests:**
+
+   - [PR #652](https://github.com/bounswe/bounswe2025group6/pull/652): Add Dynamic Nutrition Icons with Pulse Animation and Sharing Feature
+   - [PR #654](https://github.com/bounswe/bounswe2025group6/pull/654): Add profile photo upload/change/delete and username change
+   - [PR #692](https://github.com/bounswe/bounswe2025group6/pull/692): Add Cache Mechanism
+   - [PR #687](https://github.com/bounswe/bounswe2025group6/pull/687): Fix QA Bugs
+   - [PR #695](https://github.com/bounswe/bounswe2025group6/pull/695): Add Diet Info and Portion Size
+   - [PR #714](https://github.com/bounswe/bounswe2025group6/pull/714): Add question&answer to report type
+   - [PR #701](https://github.com/bounswe/bounswe2025group6/pull/701): Handle Unauth for RecipePage
+   - [PR #716](https://github.com/bounswe/bounswe2025group6/pull/716): Admin Panel Update
+   - [PR #718](https://github.com/bounswe/bounswe2025group6/pull/718): Test Coverage Fixes
+
+5. **Additional Information:**
+   - Beyond my assigned tasks, I actively supported teammates on their features—particularly the Q&A module implementation. I took an active role in fixing unplanned bugs that emerged during development and testing. At the start of the milestone, I contributed to task distribution planning and created detailed task lists to ensure clear responsibilities. Throughout the milestone, I maintained active communication with backend and mobile teams to coordinate on bug fixes and address missing features or integration issues.
+
 ### Muhammed Ekinci (Mobile)
 
 1. Responsibilities:
