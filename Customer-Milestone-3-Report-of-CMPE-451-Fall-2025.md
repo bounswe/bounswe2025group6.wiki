@@ -376,7 +376,7 @@ Despite these areas for improvement, the FitHub project successfully delivered a
 
 #### API Documentation
 
-- \[Link to your live API documentation]
+- [API Documentation](https://fithubmp.xyz:8000/swagger/)
 
 
 #### Sample Usage Scenarios
