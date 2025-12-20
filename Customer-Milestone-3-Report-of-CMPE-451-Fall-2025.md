@@ -314,10 +314,12 @@ Despite these areas for improvement, the FitHub project successfully delivered a
 
 ### 4.1 Team Contribution Summary
 
-| Team Member | Contributions (Summary) | Major PRs/Issues       |
-| ----------- | ----------------------- | ---------------------- |
-| \[Name]     | \[Summary]              | \[Link #1], \[Link #2] |
-| \[Name]     | \[Summary]              | \[Link #1], \[Link #2] |
+
+| Team Member | Contributions (Summary) | Major PRs/Issues |
+|-------------|------------------------|------------------|
+| Ahmet Selçuk Ersoy | Implemented profile photo management, dynamic nutrition icons, caching mechanism, diet info filters, portion size multiplier, Q&A bug fixes, and test coverage improvements for frontend | [PR #718](https://github.com/bounswe/bounswe2025group6/pull/718), [PR #716](https://github.com/bounswe/bounswe2025group6/pull/716), [PR #714](https://github.com/bounswe/bounswe2025group6/pull/714), [PR #701](https://github.com/bounswe/bounswe2025group6/pull/701), [PR #695](https://github.com/bounswe/bounswe2025group6/pull/695), [PR #692](https://github.com/bounswe/bounswe2025group6/pull/692), [PR #687](https://github.com/bounswe/bounswe2025group6/pull/687), [PR #654](https://github.com/bounswe/bounswe2025group6/pull/654), [PR #652](https://github.com/bounswe/bounswe2025group6/pull/652) |
+| [Name] | [Summary] | [Link #1], [Link #2] |
+| [Name] | [Summary] | [Link #1], [Link #2] |
 
 
 
@@ -1374,7 +1376,7 @@ Standard:
 5. **Additional Information:**
    - Beyond my assigned tasks, I actively supported teammates on their features—particularly the Q&A module implementation. I took an active role in fixing unplanned bugs that emerged during development and testing. At the start of the milestone, I contributed to task distribution planning and created detailed task lists to ensure clear responsibilities. Throughout the milestone, I maintained active communication with backend and mobile teams to coordinate on bug fixes and address missing features or integration issues.
 
-## Muhammed Ekinci (Mobile)
+### Muhammed Ekinci (Mobile)
 
 1. Responsibilities:
    - Focused on the implementation and maintenance of the Q&A page within the mobile application.
@@ -1401,28 +1403,7 @@ Standard:
    - Actively collaborated with backend and frontend teams to ensure consistent behavior across platforms.
 ***
 
-## Ali Gökçek (Mobile)
-1. **Responsibilities:**
-Implemented recipe sharing, portion adjustments, and meal planner filtering features of the mobile app. Managed requirement updates based on the feedback gained from MVP.
-2. **Main Contributions:**
-For the mobile app, delivered direct recipe sharing, portion logic for shopping lists, and dietary/allergen filters. Authored the Lab 8 report and updated requirements based on MVP feedback.
-3. **Significant Issues (Top 3 per category):**
-* **Code-Related:**
-  - [#688](https://github.com/bounswe/bounswe2025group6/issues/688): Implemented direct recipe sharing UI and logic.
-  - [#689](https://github.com/bounswe/bounswe2025group6/issues/689): Developed portion feature for meal planner and shopping list.
-  - [#690](https://github.com/bounswe/bounswe2025group6/issues/690): Added dietary and allergen filtering logic.
 
-
-* **Non-Code-Related:**
-  - [#646](https://github.com/bounswe/bounswe2025group6/issues/646): Created Lab 8 Requirements & Acceptance report.
-  - [#648](https://github.com/bounswe/bounswe2025group6/issues/648): Refined requirements based on MVP feedback.
-  - [#667](https://github.com/bounswe/bounswe2025group6/issues/667): Contributed to Milestone 3 presentation flow planning.
-
-4. **Pull Requests:**
-  - [#696](https://github.com/bounswe/bounswe2025group6/pull/696): MOBILE - Portion feature for shopping list & recipe details.
-  - [#698](https://github.com/bounswe/bounswe2025group6/pull/698): MOBILE - Direct recipe sharing implementation.
-  - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
- 
 ## 6. Final Software Release & Setup
 
 - Release Tag: `customer-milestone-3_cmpe451-fall2025`
