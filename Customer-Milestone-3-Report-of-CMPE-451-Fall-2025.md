@@ -1179,18 +1179,87 @@ curl -X GET "https://fithubmp.xyz:8000/forum/posts/<POST_ID>/comments/<COMMENT_I
 
 #### Artifacts
 
-- Link to Frontend Code: \[Link]
+**Link to Frontend Code:** [practice-app/frontend/src/](https://github.com/bounswe/bounswe2025group6/tree/main/practice-app/frontend/src)
 
-- Screenshots:
+**Link to Mobile Code:** [mobile/lib/](https://github.com/bounswe/bounswe2025group6/tree/main/mobile/lib)
 
-  - \[Link] & \[Description]
-  - \[Link] & \[Description]
+**Screenshots (Web):**
 
+- **Q&A Page** - [QAPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/qa/QAPage.jsx): Community Q&A page where users can ask nutrition-related questions and get answers from verified dietitians. Features include question search, tag-based filtering, sorting by recent/popular/most answers, upvote/downvote system, and report functionality.
+
+  <img width="974" alt="Q&A Page" src="https://github.com/user-attachments/assets/35a3d84b-1e92-4c2b-af9a-405d54d810ad" />
+
+- **Dynamic Nutrition Icons** - [nutritionIcons.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/utils/nutritionIcons.js) | [RecipeDetailPage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/recipes/RecipeDetailPage.jsx): Dynamic nutrition visualization with size-scaled icons (small/medium/large) based on nutritional value thresholds, providing instant visual feedback about recipe content.
+
+  <img width="377" alt="Nutrition Icons" src="https://github.com/user-attachments/assets/ce5fe744-38a1-48e7-b379-097ff6799eb9" />
+
+- **Profile Photo** - [ProfilePage.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/pages/profile/ProfilePage.jsx): Profile photo management with upload, preview, and delete functionality. Clicking avatar opens popup modal with enlarged photo and edit/delete buttons.
+
+  <img width="417" alt="Profile Photo" src="https://github.com/user-attachments/assets/71688d9f-7fe3-4a57-81a6-0ba859421d27" />
+
+- **Meal Planner Filter** - [MealPlanFilters.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/components/meal-planner/MealPlanFilters.jsx): Advanced filtering for meal planning including dietary preferences, allergen exclusions, meal type selection, calorie limits, and budget constraints.
+
+  <img width="597" alt="Meal Planner Filter" src="https://github.com/user-attachments/assets/012c3f87-aa86-4910-8ea0-8ca694f03ba8" />
+
+**Screenshots (Mobile):**
+
+- **Q&A Page** - [qa_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/qa/qa_screen.dart): Mobile Q&A interface with question cards, author badges, vote counts, upvote/downvote with visual feedback, and pull-to-refresh functionality.
+
+- **Dynamic Nutrition Icons** - [recipe_detail_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/recipe_detail_screen.dart): Recipe detail screen with dynamic nutrition display showing calories, protein, carbs, and fat with proportionally sized icons based on Wikidata-linked ingredient data.
+
+- **Profile Photo** - [profile_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/profile_screen.dart): User profile with avatar display, photo upload/change via camera or gallery, follower/following counts, recipe statistics, and badge display.
+
+- **Meal Planner Filter** - [meal_planner_screen.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/lib/screens/meal_planner_screen.dart): Mobile meal planning with dietary filters, allergen exclusions, collapsible filter sections, recipe grid display, and summary view with cost/nutrition calculations.
+
+---
 
 #### UX & Accessibility Analysis (New Work Only)
 
-- Accessibility & Inclusivity:
-- Ethical Considerations:
+**Accessibility & Inclusivity:**
+- **Q&A Dietitian-Only Answers:** Role-based permissions ensure only verified dietitians can respond, providing reliable professional health information and protecting users from unverified nutritional advice.
+- **Dynamic Nutrition Icons:** Size-scaled visual indicators (small/medium/large) for nutrition values provide instant comprehension without reading exact numbers, benefiting users who prefer visual information processing.
+- **Serving Size Multiplier:** Shopping list generator includes serving count selector that recalculates quantities, calories, and costs automatically, helping families plan meals regardless of household size.
+- **Profile Photo Popup:** Accessible modal with clearly visible edit/delete buttons; closes via close button or clicking outside, giving users full control over personal image data.
+- **Search and Filter Improvements:** Search bar on Q&A and Community pages with sort options (date/votes), tag-based filtering with localized names, and explicit "Apply Filters" and "Reset" buttons.
+
+**Ethical Considerations:**
+- **Profile Photo Management:**
+  - Users have explicit upload, preview confirmation, and delete capabilities
+  - Photo popup shows edit/delete options giving users full control
+  - Delete action requires confirmation preventing accidental removal
+  - No automatic image processing or facial recognition
+
+- **Username Change with Availability Check:**
+  - Clear error feedback when username is already taken by another user
+  - Confirmation dialog before finalizing username change
+  - Transparent communication about why a change might fail
+
+- **Content Moderation (Q&A):**
+  - All questions and answers can be reported by any user
+  - Reports go to admin panel for human review
+  - Transparent moderation rules displayed on Q&A page:
+    - Verified Dietitians Only for answers
+    - Content Moderation with clear guidelines
+    - Fair & Non-Discriminatory treatment
+    - Multilingual Support
+  - Same reporting system extended to Community posts maintaining consistency
+
+- **Voting System Transparency:**
+  - Upvote/downvote counts visible to all users
+  - Users can change or remove their votes at any time
+  - No hidden manipulation of vote rankings
+  - Sorting by votes is explicit user choice, not forced algorithm
+
+- **Recipe Sharing:**
+  - Share functionality uses native platform sharing (Web Share API)
+  - User explicitly chooses where to share (WhatsApp, Twitter, etc.)
+  - No automatic posting or hidden data collection during sharing
+
+- **Shopping List Data:**
+  - Shopping list history stored locally in browser (localStorage)
+  - Users can delete individual shopping lists from their history
+  - Serving size multiplier calculations done client-side
+  - No server tracking of shopping patterns
 
 
 ### 4.5 Utilized Standards
