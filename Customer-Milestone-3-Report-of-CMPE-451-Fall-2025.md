@@ -1336,6 +1336,33 @@ Standard:
 
 5. Additional Information:
 
+### Bahadır Demirel (Frontend)
+
+1. Responsibilities: I am a frontend developer with Ahmet Selçuk, Taha Ensar and Ahmet Ertuğrul. Frontend teams build new UI features for several modules. In our project, these modules include the Profile, Recipe, Meal Planner and Shopping List sections. We make the website accessible for all users.
+
+2. Main Contributions: My main contribution focused on frontend development. After Milestone 2, I updated the existent badge fething system according to  new endpoint. This helped us to get a faster response time while uploading the web page. I also reviewed Selçuk's PRs such as test files, uploading photo and dynamic nutirion icons. 
+
+3. Significant Issues:
+
+   - Code-Related:
+     - [Issue #653](https://github.com/bounswe/bounswe2025group6/issues/653): [FRONTEND] Profile Photo and Username Update Feature
+     - [Issue #651](https://github.com/bounswe/bounswe2025group6/issues/651): [FRONTEND] Add Dynamic Nutrition Icons with Pulse Animation and Sharing Feature
+     - [Issue #671](https://github.com/bounswe/bounswe2025group6/issues/671): [FRONTEND] Update Fetching System of Badges
+
+   - Non-Code-Related:
+     - [Issue #665](https://github.com/bounswe/bounswe2025group6/issues/665): Adding Demo Data Strategy to Milestone Report
+     - [Issue #646](https://github.com/bounswe/bounswe2025group6/issues/646): Discussed "User Experience Assessment" with Ali during lab session
+     - [Issue #648](https://github.com/bounswe/bounswe2025group6/issues/648): Discussed and updated user requirements with Ali during lab session
+
+4. Pull Requests:
+   - [PR #672](https://github.com/bounswe/bounswe2025group6/pull/672): [FRONTEND] Update Fetching System of Badges
+   - [PR #654](https://github.com/bounswe/bounswe2025group6/pull/654): [FRONTEND] Reviewed code for uploading profile photo and updating username from Selçuk
+   - [PR #652](https://github.com/bounswe/bounswe2025group6/pull/652): [FRONTEND] Reviewed code for dynamic nutrition icons with pulse animation and sharing feature from Selçuk
+   - [PR #718](https://github.com/bounswe/bounswe2025group6/pull/718): [FRONTEND] Reviewed frontend test files according to updates on web pages
+
+5. Additional Information:
+   - In this project, I believe that we did our best and succeded the requirements for this lecture. Supporting inside the team was amazing. Each of team member was opened to communicate, knowing their responsibilites and capability of getting the job done. But I need to emphasize that Ahmet Selçuk was our superstar. He helped each of us in frontend team, handled some of our tasks in addition to his. I think he deserved the highest grade for this lecture.
+
 ## Ahmet Selçuk Ersoy (Frontend)
 
 1. Responsibilities:
