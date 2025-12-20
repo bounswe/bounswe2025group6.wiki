@@ -3,7 +3,7 @@
 | Deliverable  | Status                 |
 | ------------ | ---------------------- |
 | Report Date  | 21.12.2025, 17:00      |
-| Group Number | \[Insert Group Number] |
+| Group Number | 6 |
 
 
 ## 1. Weekly Reports and Meeting Notes
