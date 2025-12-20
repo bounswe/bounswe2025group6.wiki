@@ -1028,6 +1028,31 @@ Standard:
 
 5. Additional Information:
 
+### Muhammed Ekinci (Mobile)
+
+1. Responsibilities:
+   - Focused on the implementation and maintenance of the Q&A page within the mobile application.
+   - Reviewed pull requests, resolved merge conflicts, and ensured smooth integration of mobile features.
+   - Managed and improved dietitian-specific flows, including registration and Q&A interactions.
+
+2. Main Contributions:
+   - Implemented the Q&A page functionality on the mobile application.
+   - Integrated dietitian-specific flows within the mobile application.
+   - Contributed to documentation efforts for the Customer Milestone 3 report.
+
+3. Significant Issues:
+
+   - **Code-Related:**
+     - [Issue #704](https://github.com/bounswe/bounswe2025group6/issues/704): Implemented the Q&A page for the mobile application, enabling users and dietitians to interact through the Q&A feature.
+
+   - **Non-Code-Related:**
+     - [Issue #726](https://github.com/bounswe/bounswe2025group6/issues/726): Contributed to documenting and organizing the Customer Milestone 3 report.
+
+4. **Pull Requests:**
+   - [PR #705](https://github.com/bounswe/bounswe2025group6/pull/705): Implemented the Q&A page for mobile and fixed the dietitian registration flow.
+
+5. **Additional Information:**
+   - Actively collaborated with backend and frontend teams to ensure consistent behavior across platforms.
 ***
 
 
