@@ -1376,7 +1376,7 @@ Standard:
 5. **Additional Information:**
    - Beyond my assigned tasks, I actively supported teammates on their features—particularly the Q&A module implementation. I took an active role in fixing unplanned bugs that emerged during development and testing. At the start of the milestone, I contributed to task distribution planning and created detailed task lists to ensure clear responsibilities. Throughout the milestone, I maintained active communication with backend and mobile teams to coordinate on bug fixes and address missing features or integration issues.
 
-### Muhammed Ekinci (Mobile)
+## Muhammed Ekinci (Mobile)
 
 1. Responsibilities:
    - Focused on the implementation and maintenance of the Q&A page within the mobile application.
