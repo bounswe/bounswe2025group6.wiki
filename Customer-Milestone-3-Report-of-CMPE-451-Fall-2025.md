@@ -1353,8 +1353,8 @@ This implementation enables users to stay informed about activities from people 
 **Integration Tests (API and Service Interactions):**
 - Backend Authentication & User Flows: [test_integration.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Complete user registration, verification, login, password reset workflows
 - Backend Edge Cases: [test_integration_edge_cases.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration_edge_cases.py) - Duplicate registration, invalid credentials, expired tokens
-- Recipe Workflow Integration: [test_integration.py#RecipeWorkflowIntegrationTests](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Recipe CRUD, ingredient relationships, search/filtering
-- Forum & Report Integration: [test_integration.py#ForumWorkflowIntegrationTests](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Post lifecycle, voting, comment management, report resolution
+- Recipe Workflow Integration: [test_integration.py #RecipeWorkflowIntegrationTests](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Recipe CRUD, ingredient relationships, search/filtering
+- Forum & Report Integration: [test_integration.py #ForumWorkflowIntegrationTests](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Post lifecycle, voting, comment management, report resolution
 - Activity Stream: [test_activity_stream.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_activity_stream.py) - Activity tracking endpoints
 - User Content IDs: [test_user_ids_endpoints.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_user_ids_endpoints.py) - User-created content ID endpoints
 
