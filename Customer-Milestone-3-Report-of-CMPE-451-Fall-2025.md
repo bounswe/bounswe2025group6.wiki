@@ -1277,16 +1277,66 @@ curl -X GET "https://fithubmp.xyz:8000/forum/posts/<POST_ID>/comments/<COMMENT_I
 
 #### Compliance Summary
 
--
 
+The following W3C standards and web standards are currently implemented in the v1.0.0 release of the FitHub platform:
 
-#### Deep Dive (New Implementations)
+1. **Web Content Accessibility Guidelines (WCAG) 2.1 Level AA** - Implemented in Milestone 1  
+   Ensures minimum color contrast ratios (4.5:1 for normal text, 3:1 for large text) and accessible UI components across all platforms.
 
-Standard:
+2. **W3C Internationalization (i18n) Guidelines** - Implemented in Milestone 1  
+   Supports multiple languages (English/Turkish) with locale-aware formatting for dates, numbers, and currency, with user-controlled language selection.
 
-- Evidence:
-- Reasoning:
+3. **Semantic HTML5 / Web Standards** - Implemented in Milestone 1  
+   Uses semantic HTML5 elements (`header`, `main`, `section`, etc.) and ARIA roles to provide meaningful document structure and screen reader compatibility.
 
+4. **Progressive Web App (PWA) Principles** - Architecture compatible (Milestone 1)  
+   Responsive design and cache-oriented architecture that is compatible with future PWA implementation (service workers and manifest integration).
+
+5. **RESTful API Design Principles** - Implemented throughout backend development (Milestone 1)  
+   Backend endpoints follow REST conventions using proper HTTP verbs (GET, POST, PUT/PATCH, DELETE) and meaningful status codes with JSON responses.
+
+6. **Activity Streams 2.0** - Implemented in Milestone 3 (NEW)  
+   Unified activity feed aggregating social activities (recipes, posts, comments, questions, answers) from followed users in a standardized, queryable format.
+
+---
+
+#### Deep Dive (New Work)
+
+### Activity Streams 2.0
+
+**Standard:** W3C Activity Streams 2.0  
+**Reference:** https://www.w3.org/TR/activitystreams-core/  
+**Implementation:**
+
+- **Backend API Endpoint:** `GET /api/activity-stream/`
+- **Frontend Implementation:** Activity Stream page and dashboard widget
+- **Documentation:** `practice-app/backend/docs/api_documentations/activity_stream/activity_stream.md`
+
+**Development Artifacts:**
+
+- **Issue/PR:** [Link to Activity Stream implementation issue/PR - to be added]
+- **Backend Implementation:** `practice-app/backend/fithub/api/views.py` (activity_stream view)
+- **Backend Serializer:** `practice-app/backend/fithub/api/serializers.py` (ActivityStreamSerializer)
+- **Backend Tests:** `practice-app/backend/fithub/api/tests/test_activity_stream.py` (40+ test cases)
+- **Frontend Service:** `practice-app/frontend/src/services/activityStreamService.js`
+- **Frontend Page:** `practice-app/frontend/src/pages/activity-stream/ActivityStreamPage.jsx`
+- **Frontend Widget:** `practice-app/frontend/src/components/activity-stream/ActivityStreamWidget.jsx`
+
+**Reasoning:**
+
+Our implementation fulfills the Activity Streams 2.0 standard by providing a unified, structured feed of social activities that adheres to the specification's core requirements:
+
+**Activity Aggregation and Structure:** The implementation aggregates activities from multiple sources (recipes, forum posts, comments, questions, answers) into a single chronological stream. Each activity follows the Activity Streams 2.0 object model, including actor information (user who performed the activity), target object (recipe, post, etc.), ISO 8601 formatted timestamps, and type-specific metadata.
+
+**Collection Model Compliance:** Activities are returned as a paginated collection following the Activity Streams Collection specification, with support for standard pagination parameters (`page`, `page_size` up to 100 items). Activities are sorted by timestamp in descending order (most recent first), as recommended by the standard.
+
+**Queryable and Filterable:** The implementation supports filtering by `activity_type`, enabling users to query specific categories of activities. This fulfills the standard's requirement for queryable activity collections that can be filtered and paginated efficiently.
+
+**Actor-Object Relationships:** Each activity clearly identifies the actor (user) who performed the action and the target object (recipe, post, comment, etc.) that the activity relates to, maintaining the standard's actor-object relationship model.
+
+**Interoperability:** The API returns JSON responses with consistent activity type vocabulary and structure, enabling potential integration with other Activity Streams 2.0 compatible systems. The implementation includes comprehensive backend testing (40+ test cases) validating functionality, filtering, pagination, and edge cases.
+
+This implementation enables users to stay informed about activities from people they follow, enhancing social engagement within the FitHub platform while adhering to the W3C Activity Streams 2.0 specification for standardization and interoperability.
 
 ### 4.6 Testing & Quality Assurance
 
