@@ -59,9 +59,9 @@
 
 - Final SRS: [Requirements](https://github.com/bounswe/bounswe2025group6/wiki/Requirements)
 - Final Design: [UML Class Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Class-Diagram) - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Use-Case-Diagram) - [UML Sequence Diagram](https://github.com/bounswe/bounswe2025group6/wiki/UML-Sequence-Diagram)
-- API Documentation: \[Link to Swagger/OpenAPI]
+- API Documentation: [Swagger](https://fithubmp.xyz:8000/swagger/)
 - Deployed Web App: [FitHub](https://fithubmp.xyz/)
-- Mobile Release: \[Link to GitHub Release with .apk]
+- Mobile Release: [Android APK](https://github.com/bounswe/bounswe2025group6/releases/download/customer-milestone-3_cmpe451-fall2025/app_release.apk)
 
 ***
 
@@ -1709,7 +1709,7 @@ As in Milestone 2, I served as a presenter together with Talha. Although the fin
 ## 6. Final Software Release & Setup
 
 - Release Tag: `customer-milestone-3_cmpe451-fall2025`
-- Live Deployment: https://fithubmp.xyz
-- README Instructions: https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/README.md
-- Docker Setup: https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/docker-compose.yml
-- Mobile APK: https://github.com/bounswe/bounswe2025group6/releases/download/customer-milestone-3_cmpe451-fall2025/app_release.apk
+- Live Deployment: [Web URL](https://fithubmp.xyz)
+- README Instructions: [README](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/README.md)
+- Docker Setup: [Compose configuration](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/docker-compose.yml)
+- Mobile APK: [Android APK](https://github.com/bounswe/bounswe2025group6/releases/download/customer-milestone-3_cmpe451-fall2025/app_release.apk)
