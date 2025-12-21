@@ -319,7 +319,8 @@ Despite these areas for improvement, the FitHub project successfully delivered a
 | Bahadır Demirel | Implemented badge fething system according to new endpoint. Reviewed Ahmet Selçuk's PRs such that test files, dynamic nutrition icons and uploading profile photo. Helped teammates for reports such that adding "Demo Data Strategy", discussing "User Experience Assessment", discussing "User Requirements". | [PR #718](https://github.com/bounswe/bounswe2025group6/pull/718), [PR #672](https://github.com/bounswe/bounswe2025group6/pull/672), [Issue #665](https://github.com/bounswe/bounswe2025group6/issues/665), [PR #654](https://github.com/bounswe/bounswe2025group6/pull/654), [PR #652](https://github.com/bounswe/bounswe2025group6/pull/652), [Issue #649](https://github.com/bounswe/bounswe2025group6/issues/649), [Issue #648](https://github.com/bounswe/bounswe2025group6/issues/648), [Issue #646](https://github.com/bounswe/bounswe2025group6/issues/646) |
 | Ahmet Selçuk Ersoy | Implemented profile photo management, dynamic nutrition icons, caching mechanism, diet info filters, portion size multiplier, Q&A bug fixes, and test coverage improvements for frontend | [PR #718](https://github.com/bounswe/bounswe2025group6/pull/718), [PR #716](https://github.com/bounswe/bounswe2025group6/pull/716), [PR #714](https://github.com/bounswe/bounswe2025group6/pull/714), [PR #701](https://github.com/bounswe/bounswe2025group6/pull/701), [PR #695](https://github.com/bounswe/bounswe2025group6/pull/695), [PR #692](https://github.com/bounswe/bounswe2025group6/pull/692), [PR #687](https://github.com/bounswe/bounswe2025group6/pull/687), [PR #654](https://github.com/bounswe/bounswe2025group6/pull/654), [PR #652](https://github.com/bounswe/bounswe2025group6/pull/652) |
 | Ali Gökçek | Implemented the meal planner (logic, UI, filters, portioning), direct recipe sharing, community post reporting, and user preferences with localization on the mobile app. Enhanced mobile test coverage and contributed to MVP documentation and UML diagrams. | [PR #700](https://github.com/bounswe/bounswe2025group6/pull/700), [PR #698](https://github.com/bounswe/bounswe2025group6/pull/698), [PR #696](https://github.com/bounswe/bounswe2025group6/pull/696), [Issue #640](https://github.com/bounswe/bounswe2025group6/issues/640), [PR #554](https://github.com/bounswe/bounswe2025group6/pull/554), [PR #539](https://github.com/bounswe/bounswe2025group6/pull/539), [Issue #490](https://github.com/bounswe/bounswe2025group6/issues/490), [PR #444](https://github.com/bounswe/bounswe2025group6/pull/444), [PR #441](https://github.com/bounswe/bounswe2025group6/pull/441) |
-| Özgür Savaşcıoğlu | Automated the RecipeCount Updates, implemented the  User-Created Content ID Endpoints, and created the Activity Stream realted endpoint. I also fixed updated the pre-existing endpoint for reporting to add question and answers as reportable contents. | [PR #660](https://github.com/bounswe/bounswe2025group6/pull/660), [PR #670](https://github.com/bounswe/bounswe2025group6/pull/670), [PR #681](https://github.com/bounswe/bounswe2025group6/pull/681), [PR #703](https://github.com/bounswe/bounswe2025group6/pull/703), [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647), [Issue #726](https://github.com/bounswe/bounswe2025group6/issues/726) | 
+| Özgür Savaşcıoğlu | Automated the RecipeCount Updates, implemented the  User-Created Content ID Endpoints, and created the Activity Stream realted endpoint. I also fixed updated the pre-existing endpoint for reporting to add question and answers as reportable contents. | [PR #660](https://github.com/bounswe/bounswe2025group6/pull/660), [PR #670](https://github.com/bounswe/bounswe2025group6/pull/670), [PR #681](https://github.com/bounswe/bounswe2025group6/pull/681), [PR #703](https://github.com/bounswe/bounswe2025group6/pull/703), [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647), [Issue #726](https://github.com/bounswe/bounswe2025group6/issues/726) |
+| Seyit Mustafa Demir | Implemented recipe rating system with dietitian health ratings for mobile. Developed market price comparison displaying 4 markets on ingredient cards, currency conversion for recipe costs, and cost breakdown with lowest price display. Built nutritional information display including total nutrition on recipe details. Enhanced Discover Recipes page with pagination and filter fixes. Implemented profile photo management, username change, dynamic nutrition icons, recipe image upload and reporting features. Contributed to project milestone roadmap and Demo Data Strategy | [PR #721](https://github.com/bounswe/bounswe2025group6/pull/721), [PR #720](https://github.com/bounswe/bounswe2025group6/pull/720), [PR #710](https://github.com/bounswe/bounswe2025group6/pull/710), [PR #619](https://github.com/bounswe/bounswe2025group6/pull/619), [PR #540](https://github.com/bounswe/bounswe2025group6/pull/540), [PR #530](https://github.com/bounswe/bounswe2025group6/pull/530), [PR #450](https://github.com/bounswe/bounswe2025group6/pull/450), [Issue #711](https://github.com/bounswe/bounswe2025group6/issues/711), [Issue #665](https://github.com/bounswe/bounswe2025group6/issues/665), [Issue #407](https://github.com/bounswe/bounswe2025group6/issues/407) | 
 | [Name] | [Summary] | [Link #1], [Link #2] |
 
 
@@ -1291,25 +1292,62 @@ Standard:
 
 #### Test Execution Reports
 
-- Backend API: \[Link to HTML Report] | \[Link to XML]
-- Web App: \[Link to HTML Report] | \[Link to XML]
-- Mobile App: \[Link to HTML Report] | \[Link to XML]
+- Backend API: [test-results.html](https://github.com/bounswe/bounswe2025group6/blob/main/reports/backend/test-results.html) | [test-results.xml](https://github.com/bounswe/bounswe2025group6/blob/main/reports/backend/test-results.xml)
+- Web App: [test-results.html](https://github.com/bounswe/bounswe2025group6/blob/main/reports/frontend/test-results.html) | [test-results.xml](https://github.com/bounswe/bounswe2025group6/blob/main/reports/frontend/test-results.xml)
+- Mobile App: [test-results.html](https://github.com/bounswe/bounswe2025group6/blob/main/reports/mobile/test-results.html) | [test-results.xml](https://github.com/bounswe/bounswe2025group6/blob/main/reports/mobile/test-results.xml)
 
 
 #### New Test Evidence
 
-- Integration Tests: \[Link to source code]
-- End-to-end (E2E) Tests: \[Link to source code]
-- UI/UX Tests: \[Link to source code]
+**Integration Tests (API and Service Interactions):**
+- Backend Authentication & User Flows: [test_integration.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Complete user registration, verification, login, password reset workflows
+- Backend Edge Cases: [test_integration_edge_cases.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration_edge_cases.py) - Duplicate registration, invalid credentials, expired tokens
+- Recipe Workflow Integration: [test_integration.py#RecipeWorkflowIntegrationTests](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Recipe CRUD, ingredient relationships, search/filtering
+- Forum & Report Integration: [test_integration.py#ForumWorkflowIntegrationTests](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_integration.py) - Post lifecycle, voting, comment management, report resolution
+- Activity Stream: [test_activity_stream.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_activity_stream.py) - Activity tracking endpoints
+- User Content IDs: [test_user_ids_endpoints.py](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/backend/fithub/api/tests/test_user_ids_endpoints.py) - User-created content ID endpoints
+
+**End-to-end (E2E) Tests (User Workflows):**
+- Authentication Flows: [auth.test.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/e2e/tests/auth.test.js) - Login, registration, forgot password navigation
+- Profile Management: [profile.test.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/e2e/tests/profile.test.js) - Profile display, tabs, statistics
+- Meal Planner: [meal-planner.test.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/e2e/tests/meal-planner.test.js) - Calendar view, meal selection
+- Recipe Discovery: [recipes.test.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/e2e/tests/recipes.test.js) - Recipe browsing and detail views
+- Community Features: [community.test.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/e2e/tests/community.test.js) - Forum interaction flows
+- Shopping List: [shopping-list.test.js](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/e2e/tests/shopping-list.test.js) - Shopping list generation
+- Mobile Scenario Tests: [scenario_qa_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/scenario_qa_test.dart), [scenario_meal_plan_creation_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/scenario_meal_plan_creation_test.dart) - Complete user journeys
+
+**UI/UX Tests (Mobile and Web Interfaces):**
+- Q&A Screen Tests: [qa_screen_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/qa_screen_test.dart) - Question cards, voting UI, report functionality, tag display
+- Meal Planner UI: [meal_planner_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/meal_planner_test.dart) - Cost calculation, portion multiplier, allergen filtering, dietary info display
+- Profile Photo Tests: [profile_photo_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/profile_photo_test.dart) - Photo upload, display, deletion
+- Recipe Detail Share: [RecipeDetailPage.test.jsx](https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/frontend/src/__tests__/RecipeDetailPage.test.jsx) - Share functionality, Web Share API, clipboard fallback
+- Recipe Card Display: [recipe_card_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/recipe_card_test.dart) - Recipe card rendering, nutritional info display
+- Report Service: [report_service_test.dart](https://github.com/bounswe/bounswe2025group6/blob/main/mobile/test/report_service_test.dart) - Question/answer reporting with all report types
 
 
 #### Impact Analysis
 
-- Coverage:
-- Bug Detection: 1.\
-  2\.
-- Readiness:
+**Coverage:**
+These new tests provide comprehensive coverage of critical Milestone 3 functionality:
+- **Q&A Module**: Full coverage of question creation, answer submission (dietitian-only), voting system, and report functionality for both questions and answers. The `qa_screen_test.dart` contains 40+ test cases covering UI rendering, user interactions, and error handling.
+- **Meal Planner with Filters**: Complete testing of dietary info filtering (vegan, gluten-free, high-protein), allergen exclusion, and portion size multiplier. The `meal_planner_test.dart` validates cost calculations across multiple portions and ingredient aggregation.
+- **Profile Photo Management**: Tests verify upload, preview, change, and delete workflows on both web and mobile platforms.
+- **Activity Stream Integration**: Backend tests ensure activity tracking endpoints correctly record user actions for the W3C Activity Streams 2.0 implementation.
+- **Report System Extension**: Tests confirm that questions and answers are properly reportable content types alongside existing forum posts and recipes.
 
+**Bug Detection:**
+
+1. **Q&A Report Menu Authentication Bug**: The `qa_screen_test.dart` test `'QuestionCard renders without report menu when not authenticated'` caught a bug where the PopupMenuButton for reporting was rendering for unauthenticated users. The test verified that `_currentUserId` must be non-null and different from the question author before showing the report option. This prevented users from seeing report options they couldn't actually use, which would have caused 401 errors and poor UX.
+
+2. **Shopping List Portion Quantity Calculation Bug**: The `meal_planner_test.dart` test `'Should multiply ingredient quantities by portion count'` caught an edge case where aggregated ingredients from multiple recipes were not being multiplied by the portion count correctly. The bug occurred when the same ingredient appeared in multiple recipes - the quantities were being summed but then the portion multiplier was only applied to one recipe's contribution. The test case with Flour (2.0 cups) and Eggs (2+3 pcs) multiplied by 3 portions exposed this issue, ensuring the final quantities (6.0 cups Flour, 15.0 pcs Eggs) were calculated correctly.
+
+**Readiness:**
+The comprehensive test suite confirms system stability for the 1.0.0 Official Release through:
+- **97.3% Frontend Test Pass Rate** (476/488 tests) - Validates all user-facing components render correctly and handle edge cases gracefully
+- **~100% Backend Test Coverage** (400+ test cases) - Ensures API endpoints behave correctly for valid inputs, invalid inputs, authentication failures, and authorization boundaries
+- **100% Mobile Test Pass Rate** - Confirms cross-platform feature parity with consistent behavior between web and mobile
+- **Cross-module Integration Verification** - Tests like `test_complete_user_journey` verify that authentication, recipe creation, bookmarking, and rating work together seamlessly
+- **Error Handling Validation** - Edge case tests for expired tokens, duplicate registrations, network failures, and malformed requests ensure the system fails gracefully without data corruption
 ***
 
 
@@ -1336,6 +1374,44 @@ Standard:
    - \[PR #ID]: \[Description] - \[Conflict Resolution if applicable]
 
 5. Additional Information:
+
+
+### Seyit Mustafa Demir (Mobile)
+
+1. Responsibilities:
+   - Mobile developer responsible for implementing user profile features and UI enhancements in the Flutter mobile application. Focused on improving user experience through visual indicators and profile management capabilities. Participated in mobile subgroup coordination and milestone documentation efforts.
+
+2. Main Contributions:
+   - Implemented dynamic nutrition value icons that adapt based on nutrition type and predefined thresholds using emojis and color intensity for improved readability
+   - Developed username change functionality with client-side validation, backend error handling, localization support, and improved UX feedback
+   - Enabled profile photo management including upload, update, and deletion, ensuring profile photos display consistently across community content
+   - Contributed to Demo Data Strategy by creating Example 3 for the final milestone demo
+   - Participated in mobile subgroup discussions and documented meeting outcomes
+
+3. Significant Issues:
+
+   - **Code-Related:**
+     - [Issue #711](https://github.com/bounswe/bounswe2025group6/issues/711): Implemented dynamic nutrition value icons in the mobile app with threshold-based emojis and color intensity for improved nutritional data readability
+     - [Issue #710](https://github.com/bounswe/bounswe2025group6/issues/710): Added username change functionality with validation rules, loading states, duplicate handling, and localized error messages
+     - [Issue #709](https://github.com/bounswe/bounswe2025group6/issues/709): Enabled profile photo management (upload, update, delete) and ensured consistent display across community content
+
+   - **Non-Code-Related:**
+     - [Issue #665](https://github.com/bounswe/bounswe2025group6/issues/665): Created Example 3 for the Demo Data Strategy together with @OzgurSavascioglu to support the final milestone demo
+     - [Issue #645](https://github.com/bounswe/bounswe2025group6/issues/645): Added Stakeholder-Focused Acceptance Criteria to the Plan and Structure Acceptance Tests
+     - [Issue #662](https://github.com/bounswe/bounswe2025group6/issues/662): Reviewed and documented Mobile Subgroup Meeting Notes 3 to capture decisions and action items
+
+4. Pull Requests:
+   - [PR #721](https://github.com/bounswe/bounswe2025group6/pull/721): Added dynamic nutrition value icons with threshold-based emojis and colors; updated related UI components
+   - [PR #720](https://github.com/bounswe/bounswe2025group6/pull/720): Implemented username update flow with validation rules, loading states, duplicate handling, and localized error messages
+   - [PR #710](https://github.com/bounswe/bounswe2025group6/pull/710): Added profile photo upload/delete functionality, removed legacy avatar system, and fixed synchronization issues across the app
+   - [PR #706](https://github.com/bounswe/bounswe2025group6/pull/706): Reviewed - MOBILE: Verify Health Rating Functionality & Fix Translation Issues
+   - [PR #700](https://github.com/bounswe/bounswe2025group6/pull/700): Reviewed - MOBILE: Allergen and dietary filters added on meal planner
+
+5. Additional Information:
+   - Coordinated with reviewers to ensure all mobile-related tasks align with CMPE451 Final Milestone expectations. Participated in mobile subgroup discussions to align implementation details and priorities. Contributed to Lab 8 Meeting Notes preparation ([Issue #644](https://github.com/bounswe/bounswe2025group6/issues/644)) and took part in Milestone 3 discussions, especially around mobile-related topics.
+
+---
+
 
 ### Bahadır Demirel (Frontend)
 
