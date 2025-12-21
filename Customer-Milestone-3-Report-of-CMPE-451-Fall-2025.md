@@ -1470,7 +1470,7 @@ The comprehensive test suite confirms system stability for the 1.0.0 Official Re
 5. Additional Information:
    - In this project, I believe that we did our best and succeded the requirements for this lecture. Supporting inside the team was amazing. Each of team member was opened to communicate, knowing their responsibilites and capability of getting the job done. But I need to emphasize that Ahmet Selçuk was our superstar. He helped each of us in frontend team, handled some of our tasks in addition to his. I think he deserved the highest grade for this lecture.
 
-## Muhammed Ekinci (Mobile)
+### Muhammed Ekinci (Mobile)
 
 1. Responsibilities:
    - Focused on the implementation and maintenance of the Q&A page within the mobile application.
@@ -1501,7 +1501,7 @@ The comprehensive test suite confirms system stability for the 1.0.0 Official Re
    - Actively collaborated with backend and frontend teams to ensure consistent behavior across platforms.
 
 
-## Ahmet Selçuk Ersoy (Frontend)
+### Ahmet Selçuk Ersoy (Frontend)
 
 1. Responsibilities:
    - Frontend developer responsible for implementing new UI features for Profile, Recipe, Meal Planner, and Shopping List modules. Tasked with adding accessibility improvements, performance optimizations through caching mechanisms, bug fixes, and maintaining test coverage for frontend components.
@@ -1543,7 +1543,7 @@ The comprehensive test suite confirms system stability for the 1.0.0 Official Re
 
 
 
-## Ali Gökçek (Mobile)
+### Ali Gökçek (Mobile)
 1. **Responsibilities:**
 Implemented recipe sharing, portion adjustments, and meal planner filtering features of the mobile app. Managed requirement updates based on the feedback gained from MVP.
 2. **Main Contributions:**
