@@ -1404,30 +1404,6 @@ The comprehensive test suite confirms system stability for the 1.0.0 Official Re
 
 
 ## 5. Individual Contributions
-
-### \[Member Name] (\[Subgroup])
-
-1. Responsibilities:
-
-2. Main Contributions:
-
-3. Significant Issues (Top 3 per category):
-
-   - Code-Related:
-
-     - \[Issue #ID]: \[Brief explanation]
-     - \[Issue #ID]: \[Brief explanation]
-
-   - Non-Code-Related:
-     - \[Issue #ID]: \[Brief explanation]
-
-4. Pull Requests:
-
-   - \[PR #ID]: \[Description] - \[Conflict Resolution if applicable]
-
-5. Additional Information:
-
-
 ### Seyit Mustafa Demir (Mobile)
 
 1. Responsibilities:
