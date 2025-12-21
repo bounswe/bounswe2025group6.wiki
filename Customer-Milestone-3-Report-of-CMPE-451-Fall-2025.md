@@ -1581,7 +1581,7 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
   - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
 
 
-### Talha Ozdogan (Mobile)
+### Talha Özdoğan (Mobile)
 
 1. **Responsibilities:**
 
