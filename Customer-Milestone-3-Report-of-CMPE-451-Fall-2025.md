@@ -1315,7 +1315,7 @@ The following W3C standards and web standards are currently implemented in the v
 
 **Development Artifacts:**
 
-- **Issue/PR:** [Link to Activity Stream implementation issue/PR - to be added]
+- **Issue/PR:** [PR #697](https://github.com/bounswe/bounswe2025group6/pull/697) [Issue #682](https://github.com/bounswe/bounswe2025group6/pull/682)
 - **Backend Implementation:** `practice-app/backend/fithub/api/views.py` (activity_stream view)
 - **Backend Serializer:** `practice-app/backend/fithub/api/serializers.py` (ActivityStreamSerializer)
 - **Backend Tests:** `practice-app/backend/fithub/api/tests/test_activity_stream.py` (40+ test cases)
