@@ -1561,6 +1561,35 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
   - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
   - [#684](https://github.com/bounswe/bounswe2025group6/pull/684): MOBILE – Recipe Count Endpoint Discussion (Reviewed).
 
+### Ahmet Ertuğrul Hacıoğlu (Frontend)
+
+1. **Responsibilities:**
+   Frontend developer responsible for implementing the comprehensive Q&A system, ensuring W3C standards compliance documentation, and maintaining project milestone reporting. Tasked with creating professional nutrition consultation features, integrating dietitian verification systems, and supporting team coordination through documentation and code reviews.
+
+2. **Main Contributions:**
+   Implemented the complete Q&A system as the core feature for Milestone 3, including question creation, answer management, voting mechanisms, and dietitian-only answer restrictions. Developed qaService.js for all Q&A API operations with full internationalization support and mobile-responsive design. Created comprehensive W3C standards compliance documentation and initiated milestone reporting processes. Contributed to project coordination by reviewing critical bug fixes and performance improvements from team members.
+
+3. **Significant Issues (Top 3 per category):**
+
+   - **Code-Related:**
+     - [Issue #678](https://github.com/bounswe/bounswe2025group6/issues/678): Comprehensive Q&A System Implementation - Designed and implemented the complete Q&A platform with dietitian-only answers, voting functionality, search/filtering, and seamless integration with existing FitHub systems
+     - [Issue #676](https://github.com/bounswe/bounswe2025group6/issues/676): Q&A Migration Implementation - Created and deployed database migrations for the Q&A system to ensure proper data structure and Docker workflow integration
+     - Review of [Issue #686](https://github.com/bounswe/bounswe2025group6/issues/686): Q&A Bug Fixes - Provided code review and testing feedback for critical Q&A module stability improvements
+
+   - **Non-Code-Related:**
+     - [Issue #650](https://github.com/bounswe/bounswe2025group6/issues/650): Current Compliance Status Documentation - Conducted comprehensive assessment of W3C standards compliance, documented testing coverage metrics, and created action plan for achieving full compliance before final delivery
+     - [Issue #642](https://github.com/bounswe/bounswe2025group6/issues/642): Initial Draft of Milestone Report 2 - Created the foundational structure and content for the Customer Milestone 2 report, establishing documentation framework for team use
+     - Review of [Issue #691](https://github.com/bounswe/bounswe2025group6/issues/691): Cache Mechanism Analysis - Evaluated and provided feedback on frontend performance optimization strategies to reduce API call redundancy
+
+4. **Pull Requests:**
+   - [PR #679](https://github.com/bounswe/bounswe2025group6/pull/679): Complete Q&A System Implementation - Delivered full-featured Q&A platform with 4 main pages, responsive design, internationalization, and professional dietitian integration
+   - [PR #677](https://github.com/bounswe/bounswe2025group6/pull/677): Q&A Migration Fixes - Resolved database migration issues and updated Docker workflow to support Q&A system deployment
+   - Reviewed [PR #687](https://github.com/bounswe/bounswe2025group6/pull/687): Q&A Bug Fixes - Provided thorough code review for critical stability improvements
+   - Reviewed [PR #692](https://github.com/bounswe/bounswe2025group6/pull/692): Cache Mechanism - Evaluated performance optimization implementation for frontend data management
+
+5. **Additional Information:**
+   My primary focus for Milestone 3 was delivering the Q&A system as a cornerstone feature that transforms FitHub from a meal planning tool into a comprehensive nutrition consultation platform. The Q&A implementation required careful integration with existing authentication, reporting, and user management systems while maintaining the professional standards expected for nutrition guidance. Beyond development, I took responsibility for ensuring project documentation quality and standards compliance, contributing to the team's overall success through milestone reporting and technical coordination. The Q&A system now enables verified dietitians to provide evidence-based nutrition guidance, significantly enhancing FitHub's value proposition and user trust.
+
 ### Taha Ensar Kukul (Frontend)
 
 1. **Responsibilities:**
