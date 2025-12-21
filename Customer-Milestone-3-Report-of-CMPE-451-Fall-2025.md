@@ -98,7 +98,7 @@ FitHub has successfully evolved from a basic meal planning concept into a compre
 
 #### 3. Final Release Notes
 
-**Release Version**: 1.0.0-final (customer-milestone-3_cmpe451-fall2025)
+**Release Version**: 1.0.0 (customer-milestone-3_cmpe451-fall2025)
 
 **Major Features Delivered in Final Release:**
 
