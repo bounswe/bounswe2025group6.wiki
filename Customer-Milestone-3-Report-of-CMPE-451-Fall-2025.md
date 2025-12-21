@@ -1595,20 +1595,17 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
 
    - **Code-Related:**
 
-     - [Issue #XXX]: [FRONTEND] Implement Activity Stream Feature - Created complete Activity Stream implementation including service, page component, dashboard widget, routing, and comprehensive styling with pagination and filtering capabilities
-     - [Issue #XXX]: [FRONTEND] Update Dashboard Page Layout and Styling - Restructured dashboard layout, removed redundant text labels, implemented dynamic height matching between analytics and activity stream sections, and fixed styling issues
-     - [Issue #XXX]: [FRONTEND] Fix Dashboard Analytics Card Stretching - Resolved analytics card stretching issue by removing `flex: 1` from grid container, ensuring cards only take the space they need
+     - [#682](https://github.com/bounswe/bounswe2025group6/issues/682): [FRONTEND] Implement Activity Stream Feature - Created complete Activity Stream implementation including service, page component, dashboard widget, routing, and comprehensive styling with pagination and filtering capabilities
+     - [#673](https://github.com/bounswe/bounswe2025group6/issues/673): [FRONTEND] Update Dashboard Page Layout and Styling - Restructured dashboard layout, removed redundant text labels, implemented dynamic height matching between analytics and activity stream sections, and fixed styling issues
 
    - **Non-Code-Related:**
-     - [Issue #XXX]: [Documentation] Activity Stream Implementation Documentation - Contributed to documenting the Activity Stream feature implementation and W3C Activity Streams 2.0 compliance
-     - [Issue #XXX]: [Planning] Activity Stream Feature Planning - Participated in planning discussions for Activity Stream implementation and dashboard redesign
-     - [Issue #XXX]: [Review] Reviewed Activity Stream related code and provided feedback on implementation approach
+     - [#650](https://github.com/bounswe/bounswe2025group6/issues/650): Current Compliance Status Documentation  -  Documented the current compliance status of implemented W3C standards and web standards in the project, including WCAG 2.1 Level AA, i18n guidelines, semantic HTML5, PWA principles, RESTful API design, and Activity Streams 2.0, with detailed explanations of how each standard is fulfilled
+     - [#665](https://github.com/bounswe/bounswe2025group6/issues/665): Adding Demo Data Strategy to Milestone Report - Adding Demo Data Strategy to Milestone Report - Contributed to adding the demo data strategy section to the milestone report, outlining the approach for demonstrating features during milestone presentations
 
 4. **Pull Requests:**
 
-   - [PR #XXX]: [FRONTEND] Implement Activity Stream Feature - Complete implementation of Activity Stream page, widget, service, routing, and styling
-   - [PR #XXX]: [FRONTEND] Update Dashboard Layout and Integrate Activity Stream Widget - Dashboard layout restructuring, Activity Stream widget integration, and styling improvements
-   - [PR #XXX]: [FRONTEND] Fix Dashboard Styling Issues - Resolved analytics card stretching, height matching, and visual consistency improvements
+   - [#697](https://github.com/bounswe/bounswe2025group6/pull/697): [FRONTEND] Implement Activity Stream Feature - Complete implementation of Activity Stream page, widget, service, routing, and styling
+   - [#697](https://github.com/bounswe/bounswe2025group6/pull/697): [FRONTEND] Update Dashboard Layout and Integrate Activity Stream Widget - Dashboard layout restructuring, Activity Stream widget integration, and styling improvements. I merged the dashboard developments with the Activity Stream developments later, so both developments are in the same PR.
 
 5. **Additional Information:**
    The Activity Stream implementation was a significant undertaking that required understanding the W3C Activity Streams 2.0 specification and ensuring our implementation adheres to its requirements. I worked closely with the backend team to ensure proper API integration and data structure alignment. The dashboard updates required careful consideration of layout, user experience, and visual consistency with the rest of the application. Throughout the implementation, I maintained focus on accessibility, responsive design, and integration with existing standards (WCAG 2.1 AA, i18n, semantic HTML5).
