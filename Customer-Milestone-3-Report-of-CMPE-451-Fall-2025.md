@@ -1588,20 +1588,7 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
    I am a frontend developer working alongside Ahmet Selçuk, Bahadır Demirel, and Ahmet Ertuğrul Hacıoğlu. After Milestone 2, my primary focus was implementing the Activity Stream feature to comply with W3C Activity Streams 2.0 standard and updating the dashboard page layout and styling. I was responsible for creating the complete frontend implementation of the Activity Stream, including the full page view, dashboard widget, service layer, routing, and comprehensive styling that matches the application's design system.
 
 2. **Main Contributions:**
-   My main contribution after Milestone 2 centered on implementing the Activity Stream feature, which was identified as a critical requirement for standards compliance. I developed the complete frontend implementation including:
-
-   - **Activity Stream Service** (`activityStreamService.js`): Created the service layer to handle API calls to the `/api/activity-stream/` endpoint with support for pagination and activity type filtering
-   - **Activity Stream Page** (`ActivityStreamPage.jsx`): Implemented a full-featured page with pagination controls (10, 20, 50, 100 items per page), activity type filtering (All, Recipes, Posts, Comments, Questions, Answers), activity cards displaying user information, timestamps, content, and metadata, with proper error and empty states
-   - **Activity Stream Widget** (`ActivityStreamWidget.jsx`): Created a compact dashboard widget component showing the last 10 activities with scrollable content area and "View All" link to the full page
-   - **Routing Integration**: Added the `/activity-stream` route as a protected route in the application routing system
-   - **Comprehensive Styling**: Created CSS files (`ActivityStreamPage.css` and `ActivityStreamWidget.css`) matching the application's design system with gradient backgrounds, rounded corners, shadows, and responsive design
-
-   Additionally, I significantly updated the Dashboard page:
-
-   - **Layout Restructuring**: Redesigned the dashboard into clear sections (Greetings, Analytics & Activity Stream side-by-side, Quick Paths below)
-   - **UI Simplification**: Removed redundant "dashboard" text labels from three locations and removed "Live" status indicator from analytics section
-   - **Height Matching**: Implemented dynamic height matching between analytics section and activity stream widget using JavaScript
-   - **Styling Improvements**: Fixed analytics card stretching issues, added background to greetings section for better readability, and enhanced visual consistency
+  My main contribution after Milestone 2 focused on implementing the Activity Stream feature to comply with W3C Activity Streams 2.0 standard. I developed the complete frontend implementation including the Activity Stream service layer, full-featured page with pagination and filtering capabilities, dashboard widget component, routing integration, and comprehensive styling that matches the application's design system. Additionally, I significantly updated the Dashboard page by restructuring the layout into clear sections, implementing dynamic height matching between analytics and activity stream sections, and fixing styling issues including analytics card stretching and greetings section readability.
 
 3. **Significant Issues:**
 
