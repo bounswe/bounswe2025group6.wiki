@@ -1683,6 +1683,33 @@ The mobile team maintained strong internal communication and managed task distri
 
 As in Milestone 2, I served as a presenter together with Talha. Although the final demo encountered deployment issues and some bugs, we managed these problems during the presentation and delivered an acceptable and coherent demo overall.
 
+### Cem Sarpkaya (DEVOPS/BACKEND)
+
+**1. Responsibilities:**
+
+ - I was responsible with all the tasks related to the infrastructure, mainly ensuring smooth integration and deployment. 
+ 
+**2. Main Contributions**
+ 
+ - I ensured the whole system can be ran by anyone and built on any host machine. I handled the integration errors between components and wrote the configuration for production build. Updated the mobile dockerfile and codebase so that API URL can be specified at build time. Provided the example environment variables that can readily be used by anyone to deploy the project locally. Also included pre-created users to populate the database without registering. I especially put effort into making the project easily configurable and testable.
+
+**3. Significant Issues:**
+
+- **Code related:**
+
+  - [#693](https://github.com/bounswe/bounswe2025group6/issues/693): Big PR, updated the whole compose configuration for production build (Nginx with internal reverse proxy), updated the build instructions thoroughly, and fixed several small issues with integration.
+  - [#712](https://github.com/bounswe/bounswe2025group6/issues/712): Updated the mobile codebase so that the API URL can be specified at build time.
+
+- **Non code related:**
+
+  - [#665](https://github.com/bounswe/bounswe2025group6/issues/665): Contributed to the demo data strategy.
+  - [#666](https://github.com/bounswe/bounswe2025group6/issues/666): Documented meeting notes of Lab 9.
+  - [#726](https://github.com/bounswe/bounswe2025group6/issues/726): Contributed to the Milestone 3 Report.
+
+**4. Pull Requests:**
+
+  - [#725](https://github.com/bounswe/bounswe2025group6/pull/725): Production build configuration, related to issue #693
+  - [#724](https://github.com/bounswe/bounswe2025group6/pull/724): Specify API URL for mobile, related to issue #712
 
 ### Özgür Savaşcıoğlu (BACKEND)
 
