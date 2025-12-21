@@ -88,7 +88,7 @@ FitHub has successfully evolved from a basic meal planning concept into a compre
 
 #### 2. Deliverable Status
 
-** Completed Deliverables:**
+**Completed Deliverables:**
 
 **Core Platform Features (100% Complete):**
 - Intelligent meal planner with advanced filtering (dietary preferences, budget, nutrition goals)
@@ -321,7 +321,6 @@ Despite these areas for improvement, the FitHub project successfully delivered a
 | Ali Gökçek | Implemented the meal planner (logic, UI, filters, portioning), direct recipe sharing, community post reporting, and user preferences with localization on the mobile app. Enhanced mobile test coverage and contributed to MVP documentation and UML diagrams. | [PR #700](https://github.com/bounswe/bounswe2025group6/pull/700), [PR #698](https://github.com/bounswe/bounswe2025group6/pull/698), [PR #696](https://github.com/bounswe/bounswe2025group6/pull/696), [Issue #640](https://github.com/bounswe/bounswe2025group6/issues/640), [PR #554](https://github.com/bounswe/bounswe2025group6/pull/554), [PR #539](https://github.com/bounswe/bounswe2025group6/pull/539), [Issue #490](https://github.com/bounswe/bounswe2025group6/issues/490), [PR #444](https://github.com/bounswe/bounswe2025group6/pull/444), [PR #441](https://github.com/bounswe/bounswe2025group6/pull/441) |
 | Seyit Mustafa Demir | Implemented recipe rating system with dietitian health ratings for mobile. Developed market price comparison displaying 4 markets on ingredient cards, currency conversion for recipe costs, and cost breakdown with lowest price display. Built nutritional information display including total nutrition on recipe details. Enhanced Discover Recipes page with pagination and filter fixes. Implemented profile photo management, username change, dynamic nutrition icons, recipe image upload and reporting features. Contributed to project milestone roadmap and Demo Data Strategy | [PR #721](https://github.com/bounswe/bounswe2025group6/pull/721), [PR #720](https://github.com/bounswe/bounswe2025group6/pull/720), [PR #710](https://github.com/bounswe/bounswe2025group6/pull/710), [PR #619](https://github.com/bounswe/bounswe2025group6/pull/619), [PR #540](https://github.com/bounswe/bounswe2025group6/pull/540), [PR #530](https://github.com/bounswe/bounswe2025group6/pull/530), [PR #450](https://github.com/bounswe/bounswe2025group6/pull/450), [Issue #711](https://github.com/bounswe/bounswe2025group6/issues/711), [Issue #665](https://github.com/bounswe/bounswe2025group6/issues/665), [Issue #407](https://github.com/bounswe/bounswe2025group6/issues/407) | 
 | Özgür Savaşcıoğlu | Across the milestones, my contributions were largely centered on backend development. In Milestone 1, I implemented key features including the reporting and admin system, session timeout and login attempt security mechanisms, and registered user model updates, while also contributing to documentation, milestone planning, and reviewing backend-related pull requests. In Milestone 2, I focused on developing the badge system, user recipe count functionality, unbookmark feature, and health rating calculation, alongside implementing comprehensive unit tests and required documentation; during this phase, I also resolved several critical bugs such as the deleted-user login issue and errors in health rating calculations. In Milestone 3, I automated recipe count updates, implemented user-created content ID endpoints, developed the activity stream–related endpoint, and updated the existing reporting endpoint to support questions and answers as reportable content. | [Issue #726](https://github.com/bounswe/bounswe2025group6/issues/726), [PR #703](https://github.com/bounswe/bounswe2025group6/pull/703), [PR #681](https://github.com/bounswe/bounswe2025group6/pull/681), [PR #670](https://github.com/bounswe/bounswe2025group6/pull/670),[PR #660](https://github.com/bounswe/bounswe2025group6/pull/660), [Issue #647](https://github.com/bounswe/bounswe2025group6/issues/647) , [PR #606](https://github.com/bounswe/bounswe2025group6/pull/606), [PR #536](https://github.com/bounswe/bounswe2025group6/pull/536),[PR #518](https://github.com/bounswe/bounswe2025group6/pull/518), [Issue #486](https://github.com/bounswe/bounswe2025group6/issues/486) , [PR #438](https://github.com/bounswe/bounswe2025group6/pull/438), [PR #436](https://github.com/bounswe/bounswe2025group6/pull/416), [Issue #365](https://github.com/bounswe/bounswe2025group6/issues/365) |
-| [Name] | [Summary] | [Link #1], [Link #2] |
 
 
 
@@ -1352,29 +1351,6 @@ The comprehensive test suite confirms system stability for the 1.0.0 Official Re
 
 
 ## 5. Individual Contributions
-
-### \[Member Name] (\[Subgroup])
-
-1. Responsibilities:
-
-2. Main Contributions:
-
-3. Significant Issues (Top 3 per category):
-
-   - Code-Related:
-
-     - \[Issue #ID]: \[Brief explanation]
-     - \[Issue #ID]: \[Brief explanation]
-
-   - Non-Code-Related:
-     - \[Issue #ID]: \[Brief explanation]
-
-4. Pull Requests:
-
-   - \[PR #ID]: \[Description] - \[Conflict Resolution if applicable]
-
-5. Additional Information:
-
 
 ### Seyit Mustafa Demir (Mobile)
 
