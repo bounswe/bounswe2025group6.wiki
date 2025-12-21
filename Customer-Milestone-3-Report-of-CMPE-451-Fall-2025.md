@@ -1492,6 +1492,10 @@ The comprehensive test suite confirms system stability for the 1.0.0 Official Re
 
 4. **Pull Requests:**
    - [PR #705](https://github.com/bounswe/bounswe2025group6/pull/705): Implemented the Q&A page for mobile and fixed the dietitian registration flow.
+   - [PR #720](https://github.com/bounswe/bounswe2025group6/pull/720): MOBILE: Add username change functionality with validation (reviewed)
+   - [PR #723](https://github.com/bounswe/bounswe2025group6/pull/723): MOBILE - Fix User Profile Navigation (reviewed)
+   - [PR #708](https://github.com/bounswe/bounswe2025group6/pull/708): MOBILE – Add Report Functionality for QA Page (reviewed)
+   - [PR #696](https://github.com/bounswe/bounswe2025group6/pull/696): MOBILE: Portion feature for shopping list generation + recipe detail page (reviewed)
 
 5. **Additional Information:**
    - Actively collaborated with backend and frontend teams to ensure consistent behavior across platforms.
