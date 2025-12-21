@@ -1580,7 +1580,7 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
   - [#696](https://github.com/bounswe/bounswe2025group6/pull/696): MOBILE - Portion feature for shopping list & recipe details.
   - [#698](https://github.com/bounswe/bounswe2025group6/pull/698): MOBILE - Direct recipe sharing implementation.
   - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
-
+  - [#684](https://github.com/bounswe/bounswe2025group6/pull/684): MOBILE – Recipe Count Endpoint Discussion (Reviewed).
 
 ### Talha Özdoğan (Mobile)
 
