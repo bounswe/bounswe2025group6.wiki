@@ -190,7 +190,7 @@ Our final milestone demo successfully showcased FitHub's evolution into a mature
 **Key Lessons Learned:**
 
 **1. Importance of Realistic Demo Data:**
-Creating comprehensive, realistic demo data with authentic user histories and professional interactions was crucial for demonstrating platform maturity. The investment in detailed user personas (Dr. Ayşe Kaya, Elif Yılmaz, Kevin Thompson) with complete activity histories made the demo compelling and credible.
+Creating comprehensive, realistic demo data with authentic user histories and professional interactions was crucial for demonstrating platform maturity. The investment in detailed user personas with complete activity histories made the demo compelling and credible.
 
 **2. Cross-Platform Integration Complexity:**
 Maintaining feature parity and data synchronization between web and mobile platforms while ensuring consistent user experience required significant coordination. Future projects should establish shared component libraries and API contracts earlier in development.
