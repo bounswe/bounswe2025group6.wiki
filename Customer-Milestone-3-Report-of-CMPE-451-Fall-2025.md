@@ -1580,6 +1580,57 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
   - [#698](https://github.com/bounswe/bounswe2025group6/pull/698): MOBILE - Direct recipe sharing implementation.
   - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
 
+
+### Talha Ozdogan (Mobile)
+
+1. **Responsibilities:**
+
+   I was primarily responsible for developing and maintaining features in the FitHub mobile application. My role focused on implementing backend-driven changes on the mobile side, improving existing features to stay aligned with backend updates, and ensuring the app remained consistent, performant, and usable. This included working on badges, ratings, QA functionality, reporting flows, localization fixes, and profile-related features.
+
+   In addition to development, I actively contributed to milestone planning and scenario design, particularly for Milestone 3. I presented the dietitian-related scenario flow, participated in acceptance planning and requirements review, and helped align frontend and backend implementations with documented flows. 
+
+2. **Main Contributions:**
+
+   A major part of my contribution involved adapting the mobile app to backend changes and completing missing or partially implemented features. I updated how user badges and levels are fetched after a backend API change, replacing the old recipe-count-based logic with a more efficient approach using the updated user endpoint ([Issue #683](https://github.com/bounswe/bounswe2025group6/issues/683), [PR #684](https://github.com/bounswe/bounswe2025group6/pull/684)).
+
+   I fixed and finalized the health rating feature so that recipes can now be rated exclusively by verified dietitians, resolving both logic flaws and translation issues that previously made the feature unreliable ([Issue #685](https://github.com/bounswe/bounswe2025group6/issues/685), [PR #706](https://github.com/bounswe/bounswe2025group6/pull/706)). I also helped implmenting the QA page and adding reporting functionality there, enabling users to report QA posts and answers and allowing these reports to be accessed through the admin dashboard ([Issue #707](https://github.com/bounswe/bounswe2025group6/issues/707), [PR #708](https://github.com/bounswe/bounswe2025group6/pull/708)).
+
+   I also handled smaller but important fixes that improved usability and consistency. This included fixing broken user profile navigation in the QA and QA detail screens by aligning the navigation logic with the community page pattern and preventing navigation when users click on their own usernames ([Issue #722](https://github.com/bounswe/bounswe2025group6/issues/722), [PR #723](https://github.com/bounswe/bounswe2025group6/pull/723)). 
+
+   I also addressed minor but important localization issues such as correcting dietary information translation bugs ([Issue #630](https://github.com/bounswe/bounswe2025group6/issues/630), [PR #631](https://github.com/bounswe/bounswe2025group6/pull/631)).
+
+   On the planning and documentation side, I contributed to Lab 8 by contributing to the structure and planning sections of the Requirements Review & Acceptance Planning document ([Issue #645](https://github.com/bounswe/bounswe2025group6/issues/645)). I reviewed other sections of the document for consistency and clarity and reviewed Lab 8 meeting notes documentation ([Issue #644](https://github.com/bounswe/bounswe2025group6/issues/644)).
+
+   For Lab 9 and Milestone 3, I worked closely with the team to design milestone scenario flows, focusing mainly on the dietitian flow that I will present in the demo. I also provided suggestions for other scenario paths and mapped implemented frontend and backend endpoints into the scenario flow to ensure alignment ([Issue #667](https://github.com/bounswe/bounswe2025group6/issues/667)).
+
+3. **Significant Issues (Top 3 per category):**
+
+   - **Code-Related:**
+
+     - [Issue #683](https://github.com/bounswe/bounswe2025group6/issues/683): Updated badge and user level fetching logic to align with backend API changes that improves performance and simplifies data flow.
+     - [Issue #685](https://github.com/bounswe/bounswe2025group6/issues/685): Fixed and completed the health rating feature so that only verified dietitians can rate recipes, resolving a previously broken core feature.
+     - [Issue #707](https://github.com/bounswe/bounswe2025group6/issues/707): Implemented reporting functionality for the QA page, enabling moderation and admin visibility for reported content.
+
+   - **Non-Code-Related:**
+     - [Issue #645](https://github.com/bounswe/bounswe2025group6/issues/645): Authored planning and structure sections of the Lab-8 Requirements Review & Acceptance Planning document, including acceptance suites and non-functional criteria.
+     - [Issue #667](https://github.com/bounswe/bounswe2025group6/issues/667): Designed and documented the Milestone 3 scenario flow with a focus on the dietitian role and endpoint-level alignment.
+     - [Issue #640](https://github.com/bounswe/bounswe2025group6/issues/640): Collected and documented TA feedback after the Milestone 2 demo to guide Milestone 3 planning.
+
+4. **Pull Requests:**
+
+   - [PR #684](https://github.com/bounswe/bounswe2025group6/pull/684): Updated badge and user level fetching logic based on the new backend user endpoint – no major conflicts.
+   - [PR #706](https://github.com/bounswe/bounswe2025group6/pull/706): Fixed health rating feature for dietitians and resolved related translation issues – no conflicts.
+   - [PR #708](https://github.com/bounswe/bounswe2025group6/pull/708): Added reporting functionality to the QA page in the mobile app – no conflicts.
+   - [PR #723](https://github.com/bounswe/bounswe2025group6/pull/723): Fixed user profile navigation in QA and QA detail screens by aligning navigation logic with the community page and preventing self-navigation – small hotfix, no conflicts.
+   - [PR #631](https://github.com/bounswe/bounswe2025group6/pull/631): Fixed dietary information translation tags – minor fix, no conflicts.
+
+5. **Additional Information:**
+   - Reviewed multiple mobile PRs, including QA page development, share recipe functionality, dynamic nutrition icons, and profile photo features.
+   - Presented the dietitian role in the Milestone 3 demo and contributed to scenario design with that presentation in mind.
+
+
+
+
 ### Celil Özkan (BACKEND)
 
 1. Responsibilities: 
