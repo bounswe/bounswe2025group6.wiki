@@ -1709,7 +1709,7 @@ As in Milestone 2, I served as a presenter together with Talha. Although the fin
 ## 6. Final Software Release & Setup
 
 - Release Tag: `customer-milestone-3_cmpe451-fall2025`
-- Live Deployment: \[URL]
-- README Instructions: \[Link to README.md]
-- Docker Setup: \[Link to docker-compose.yml]
-- Mobile APK: \[Link to release asset]
+- Live Deployment: https://fithubmp.xyz
+- README Instructions: https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/README.md
+- Docker Setup: https://github.com/bounswe/bounswe2025group6/blob/main/practice-app/docker-compose.yml
+- Mobile APK: https://github.com/bounswe/bounswe2025group6/releases/download/customer-milestone-3_cmpe451-fall2025/app_release.apk
