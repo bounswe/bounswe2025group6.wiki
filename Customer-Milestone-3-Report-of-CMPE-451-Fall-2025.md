@@ -1530,6 +1530,55 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
   - [#698](https://github.com/bounswe/bounswe2025group6/pull/698): MOBILE - Direct recipe sharing implementation.
   - [#700](https://github.com/bounswe/bounswe2025group6/pull/700): MOBILE - Allergen and dietary filters for meal planner.
 
+### Celil Özkan (BACKEND)
+
+1. Responsibilities: 
+
+I was a member of the backend team, working primarily with Özgür on implementing and maintaining core backend functionalities, while Cem handled deployment-related tasks. Due to the small size of the backend team, this role involved a higher workload. In addition to development, I supported coordination by setting task deadlines, monitoring progress, and ensuring backend tasks were completed on time to avoid blocking other teams.
+
+2. Main Contributions: 
+
+My main contributions focused on backend feature development, including implementing Cloudinary-based profile photo uploads, building the full backend for the Q/A page, and adding diet-based filtering to the meal planner. These features expanded core user functionality and improved backend flexibility.
+I also reviewed multiple backend and frontend pull requests to ensure code quality and consistency, and supported team communication by monitoring progress and deadlines. Additionally, I served as a presenter with Talha during the final milestone demo, managing deployment issues and delivering a coherent presentation despite minor setbacks.
+
+3. Significant Issues (Top 3 per category):
+
+  - Code-Related:
+    - [Issue #655](https://github.com/bounswe/bounswe2025group6/issues/655): BACKEND: Implement Cloudinary-based profile photo upload and update endpoint
+    - [Issue #656](https://github.com/bounswe/bounswe2025group6/issues/656): BACKEND: Implement Q/A page with role-based question and answer logic
+    - [Issue #674](https://github.com/bounswe/bounswe2025group6/issues/674): BACKEND: Add diet information filtering support to the Meal Planner
+
+  - Non-Code-Related:
+    - [Issue #663](https://github.com/bounswe/bounswe2025group6/issues/663): Created the Lab 9 Report page, including structure and required content for Milestone 3 documentation.
+    - [Issue #667](https://github.com/bounswe/bounswe2025group6/issues/667): Contributed to the Milestone 3 presentation flow by designing the user interaction scenario, suggesting backend and frontend flow points, and coordinating the overall demo structure with the team.
+    - [Issue #645](https://github.com/bounswe/bounswe2025group6/issues/645): Authored and reviewed Acceptance Test Planning documentation, including writing core sections, validating teammate contributions, and ensuring alignment with milestone requirements.
+
+4. Pull Requests:
+
+   -  [PR #657](https://github.com/bounswe/bounswe2025group6/pull/657): BACKEND: Adds Cloudinary-based profile photo upload support to the create and update user endpoints, enabling secure image storage and management. Also fixes Swagger documentation inconsistencies for user-related APIs to accurately reflect the updated behavior.
+   - [PR #658](https://github.com/bounswe/bounswe2025group6/pull/658): BACKEND: Implements the Q/A page backend with comprehensive endpoints to support a community-style forum where users can ask questions and only dietitians can provide answers. 
+   - [PR #675](https://github.com/bounswe/bounswe2025group6/pull/675): BACKEND: Adds diet information filtering to the meal planner, enabling users to generate plans based on dietary preferences such as vegan or healthy-fat.
+   - [PR #612](https://github.com/bounswe/bounswe2025group6/pull/612): Reviewed - FRONTEND: Reviewed and confirmed the UI/UX fixes, covering footer adjustments, rating and dashboard layout improvements and community page loading fix.
+   - [PR #634](https://github.com/bounswe/bounswe2025group6/pull/634): Reviewed - FRONTEND: Reviewed and verified frontend test fixes and UI hotfixes, ensuring stable test coverage, correct i18n usage, and improved pagination and layout behavior.
+   - [PR #641](https://github.com/bounswe/bounswe2025group6/pull/641): Reviewed - BACKEND: Reviewed the backend testing documentation updates.
+   - [PR #654](https://github.com/bounswe/bounswe2025group6/pull/654):  Reviewed - FRONTEND: Reviewed the frontend profile photo and username update features, confirming correct UX, API integration, and cross-page profile photo display.
+   - [PR #660](https://github.com/bounswe/bounswe2025group6/pull/660): Reviewed - BACKEND: Reviewed the backend automation for updating recipeCount via Django signals, confirming correctness.
+   - [PR #670](https://github.com/bounswe/bounswe2025group6/pull/670): Reviewed - BACKEND: Reviewed the user-created content ID endpoints, verifying endpoint behavior.
+   - [PR #681](https://github.com/bounswe/bounswe2025group6/pull/681): Reviewed - BACKEND: Reviewed the Activity Stream endpoint, confirming correct aggregation logic, pagination and filtering behavior.
+   
+Conflicts:
+During this milestone, backend development was carried out only by me and Özgür, and since we did not work on the same code simultaneously, no major merge conflicts occurred. Minor issues such as outdated branches or small dependency mismatches were resolved by merging the latest `main` before development or PR creation. Clear task separation and regular communication helped keep conflicts minimal.
+
+
+5. Additional Information
+
+For this milestone, I was less involved in direct team-wide coordination compared to Milestone 2, where Özgür and Selçuk were more active in frontend–backend integrations. Nevertheless, I continued to define task deadlines, monitor overall progress, and regularly check in with team members, especially given the increased workload from other courses (e.g., 443 PI3), which made this milestone more challenging.
+
+The mobile team maintained strong internal communication and managed task distribution independently, completing their responsibilities on time without major issues.
+
+As in Milestone 2, I served as a presenter together with Talha. Although the final demo encountered deployment issues and some bugs, we managed these problems during the presentation and delivered an acceptable and coherent demo overall.
+
+
 ### Özgür Savaşcıoğlu (BACKEND)
 
 1. Responsibilities: I was a member of the backend team along with Celil and Cem. Cem was responsible for deployment related tasks. Celil and I were responsible for implementing and maintaining the backend functionalities of the project. Since we have a relatively small backend team, we had a higher workload compared to other teams.
