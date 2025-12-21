@@ -6,7 +6,6 @@
 | Finalized Project Documentation  | Completed, see below |
 | Project Review  | Completed, see below |
 | Individual Contributions  | Completed, see below |
-| Individual Contributions  | Completed, see below |
 | Final Release  | Completed, see below |
 
 **Report Date:** 21.12.2025, 17:00
