@@ -1621,6 +1621,11 @@ For the mobile app, delivered direct recipe sharing, portion logic for shopping 
    - [PR #708](https://github.com/bounswe/bounswe2025group6/pull/708): Added reporting functionality to the QA page in the mobile app – no conflicts.
    - [PR #723](https://github.com/bounswe/bounswe2025group6/pull/723): Fixed user profile navigation in QA and QA detail screens by aligning navigation logic with the community page and preventing self-navigation – small hotfix, no conflicts.
    - [PR #631](https://github.com/bounswe/bounswe2025group6/pull/631): Fixed dietary information translation tags – minor fix, no conflicts.
+   - [PR #721](https://github.com/bounswe/bounswe2025group6/pull/721): Reviewed - MOBILE: Add dynamic nutrition value icons
+   - [PR #719](https://github.com/bounswe/bounswe2025group6/pull/719): Reviewed - MOBILE: Add profile photo upload feature and display in community
+   - [PR #705](https://github.com/bounswe/bounswe2025group6/pull/705): Reviewed - MOBILE - Implement Q&A Page
+   - [PR #698](https://github.com/bounswe/bounswe2025group6/pull/698): Reviewed - MOBILE - Direct recipe sharing is implemented 
+
 
 5. **Additional Information:**
    - Reviewed multiple mobile PRs, including QA page development, share recipe functionality, dynamic nutrition icons, and profile photo features.
